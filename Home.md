@@ -5,7 +5,10 @@
 
 
 
-* Content
+* Desarrollo
   * [Comenzando](https://github.com/MutakamwoyoCloud/MCloud/wiki/Comenzando...)
+* Investigación
+  * [Posibles recursos] (investigacion/posibles-recursos)
+ 
 
 
