@@ -1,2 +1,6 @@
-* [Inicio](home)
-  * [Empezando] (https://github.com/MutakamwoyoCloud/MCloud/wiki/Comenzando...)
+* Desarrollo
+  * [Comenzando](https://github.com/MutakamwoyoCloud/MCloud/wiki/Comenzando...)
+  * [Trabajando en el proyecto] (Desarrollo/working)
+* Investigación
+  * [Posibles recursos] (Investigacion/posibles-recursos)
+ 
