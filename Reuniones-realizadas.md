@@ -17,10 +17,8 @@ Se realizará un parseo de las peticiones de descargas realizadas y estas se des
 
 # Reunion (11-11-2016)
 Realizaremos un unico Package.json para todos los ordenadores de tal forma que todos los dispositivos tengan instalados los mismos paquetes con las mismas versiones.
+
 ## Procedimiento de recepcion de datos en Madrid
 Para la recepcion de datos utilizaremos watchdog programado con python, de tal forma que este escuchando en una carpeta si algo ha cambiado y si entra un archivo, reaccione de una manera programada.
 Separaremos las peticiones de descarga segun el tipo.
 Lenguaje de Programacion: PYTHON.
-
-## Prioridad segun el tipo de petición
-Se realizará un parseo de las peticiones de descargas realizadas y estas se descargarán y enviarán a el Congo segun un orden de prioridad, en el Congo se realizará el mismo procedimiento para dar prioridad de red a ciertos datos
