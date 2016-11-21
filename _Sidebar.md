@@ -3,4 +3,4 @@
   * [Trabajando en el proyecto] (Desarrollo)
 * Investigación
   * [Posibles recursos] (Investigacion)
-  * [Reuniones realizadas] (Reuniones-realizadas)
+  * [Reuniones] (Reuniones-realizadas)
