@@ -22,11 +22,12 @@ Ramas:
   * Tiempo de vida: infinito
 
 
-* **rama individual**
-  * Rama donde trabajas, de nombre puede ser el tuyo propio o el que quieras
-  * Es la rama donde realizará todo su trabajo una determinada persona
+* **rama individual o FORK**
+  * Rama o REMOTO donde trabajas, de nombre puede ser el tuyo propio o el que quieras
+  * Es la rama/remoto donde realizará todo su trabajo una determinada persona
   * La interacción de cada persona con su rama es directa y puede tener el proyecto en el estado que quiera (errores de compilación)
-  *  Una vez la rama este "limpia" y con todos los cambios ok se procedera un mergeo para actualizar tus cambios individuales a develop
+  * Una vez la rama este "limpia" y con todos los cambios ok se procedera un mergeo para actualizar tus cambios individuales a develop
+  * En caso de trabajar con un remoto en lugar de con una rama se procedera a hacer un pull request en vez del punto anterior.
   * Tiempo de vida: infinito o temporal
 
 ej:
