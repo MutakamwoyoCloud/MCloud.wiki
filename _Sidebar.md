@@ -2,5 +2,5 @@
   * [Comenzando](https://github.com/MutakamwoyoCloud/MCloud/wiki/Comenzando...)
   * [Trabajando en el proyecto] (Desarrollo)
 * Investigación
-  * [Posibles recursos] (Investigacion)
+  * [Librerias] (Investigacion)
   * [Reuniones] (Reuniones-realizadas)
