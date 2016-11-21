@@ -1,5 +1,5 @@
 * Desarrollo
-  * [Comenzando](https://github.com/MutakamwoyoCloud/MCloud/wiki/Comenzando...)
+  * [Comenzando](Comenzando...)
   * [Trabajando en el proyecto] (Desarrollo)
 * Investigación
   * [Librerias] (Investigacion)
