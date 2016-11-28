@@ -3,7 +3,7 @@
 
 Forkea el proyecto desde este mismo repositorio de git.
 
-opcional : bajate el [Script](https://drive.google.com/file/d/0B3U8mjzmUP4dZzhmNjZrOUNVX3M/view?usp=sharing) hecho por Juan si usas Linux y quieres que se configure todo automaticamente.
+_opcional : bajate el [Script](https://drive.google.com/file/d/0B3U8mjzmUP4dZzhmNjZrOUNVX3M/view?usp=sharing) hecho por Juan si usas Linux y quieres que se configure todo automaticamente._
 
 Si quieres hacerlo tu manualmente estos son los pasos que realiza el script:
 
