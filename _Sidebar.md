@@ -1,6 +1,7 @@
 * Desarrollo
   * [Comenzando](Comenzando...)
   * [Trabajando en el proyecto] (Desarrollo)
+    * [Resolviendo Merges](merging)
 * Investigación
   * [Librerias] (Investigacion)
   * [Reuniones] (Reuniones-realizadas)
