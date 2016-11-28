@@ -1,6 +1,7 @@
 * Desarrollo
   * [Comenzando](Comenzando...)
   * [Trabajando en el proyecto] (Desarrollo)
+    * [Configurando tu workspace](workspace)
     * [Resolviendo Merges](merging)
 * Investigación
   * [Librerias] (Investigacion)
