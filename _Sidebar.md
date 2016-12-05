@@ -9,12 +9,12 @@
 * [Reuniones] (Reuniones-realizadas)
 
 ## Documentación
-* _Frondend_
+* **Frondend**
   * [App] (react-app)
-* _Backend_
+* **Backend**
   * [FTP] (ftp)
   * [Peticiones] (peticiones)
-* _Inetside_ 
+* **Inetside** 
   * [Servidor proftp] (proftp)
 
 ## Concursos
