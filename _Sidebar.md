@@ -1,18 +1,18 @@
-* Desarrollo
+* **Desarrollo**
   * [Comenzando](Comenzando...)
   * [Trabajando en el proyecto] (Desarrollo)
     * [Configurando tu workspace](workspace)
     * [Resolviendo Merges](merging)
-* Investigación
+* **Investigación**
   * [Librerias] (Investigacion)
   * [Reuniones] (Reuniones-realizadas)
-* Documentación
-   * FrondEnd
+* **Documentación**
+   * _Frondend_
       * [App] (react-app)
-   * BackEnd
+   * _Backend_
       * [FTP] (ftp)
       * [Peticiones] (peticiones)
-   * InetSide 
+   * _Inetside_ 
       * [Servidor proftp] (proftp)
-* Concursos
+* **Concursos**
    * [Concurso Universitario de Software Libre] (concursoSL)
