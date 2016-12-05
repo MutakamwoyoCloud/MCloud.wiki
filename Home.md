@@ -14,10 +14,10 @@ Los estudiantes que trabajan de forma voluntaria en el proyecto «Mutoka Mwoyo C
 
 Contamos con la asistencia y asesoramiento de los siguientes profesores universitarios para ejecutar el proyecto:
 
-Departamento de Arquitectura de Computadores y Automática en la Universidad Complutense de Madrid:
 * [José Luis Vázquez Poletti] (https://www.ucm.es/directorio?id=19623) 
 * [José Manuel Velasco Cabo] (https://www.ucm.es/dacya/directorio?id=9690)
 
+_Departamento de Arquitectura de Computadores y Automática en la Universidad Complutense de Madrid_.
 
 
 
