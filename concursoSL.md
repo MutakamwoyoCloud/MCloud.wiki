@@ -69,3 +69,5 @@ Servicio global en todo el área con la posibilidad de añadir maquinas que exti
 
 ### Licencia del proyecto 
 GNU Affero General Public License (AGPL) version 3. 
+
+#### [Link del concurso] (http://www.concursosoftwarelibre.org/1617/)
