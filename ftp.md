@@ -1,6 +1,7 @@
 # FTwrapper.js
 
 Dependencia: modulo FTP.
+localizacion: ./MCloud/src/core
 
 Funcionalidad de la parte backend del servidor (node) que se encargará de la parte cliente-servidor relativa al protocolo FTP necesario para enviar los paquetes con peticiones.
 
