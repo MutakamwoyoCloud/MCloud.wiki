@@ -2,6 +2,8 @@
 
 Dependencia: modulo FTP.
 
+Funcionalidad de la parte backend del servidor (node) que se encargará de la parte cliente-servidor relativa al protocolo FTP necesario para enviar los paquetes con peticiones.
+
 
 ## Reference
 ```javascript
@@ -11,7 +13,6 @@ function make_operations(list){
 }
 ```
 Función que se llamará una vez la petición de **entrada** ftp tenga exito, en este caso lo único que haría es listar el contenido del sistema de ficheros de entrada de nuestro servidor ftp.
-
 
 
 
