@@ -9,6 +9,9 @@
 * [Reuniones] (Reuniones-realizadas)
 
 ## Documentación
+
+* [Arquitectura] (Arquitectura)
+
 #### Frontend
   * [App] (react-app)
 
