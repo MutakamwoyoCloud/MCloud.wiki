@@ -29,7 +29,7 @@ Algunos de los aspectos principales de MCloud son:
 ***
 
 
-![](https://lh3.googleusercontent.com/V_JLUIOoBakxskK6_aAUeBHtIs1A8tW_yWyFDoCcuNADsxdT9gWauZ9-EpfM_ngz59kpyOnZiqE4g1g=w1920-h913)
+![](http://i.imgur.com/HLYUJVc.png)
 
 ***
 
