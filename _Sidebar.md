@@ -16,6 +16,7 @@
   * [App] (react-app)
 
 #### Backend
+  * [Server] (server)
   * [FTP] (ftp)
   * [Peticiones] (peticiones)
 
