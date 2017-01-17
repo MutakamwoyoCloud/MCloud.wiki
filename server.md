@@ -23,5 +23,6 @@ app.get('/api', (req, res) => {
     alert("Hola mundo");
 });
 
+```
 **req** es un objeto que contiene información sobre las peticiones HTTP generadas en ese evento, **res** Es el objeto que vas a construir en respuesta a esa petición.
 
