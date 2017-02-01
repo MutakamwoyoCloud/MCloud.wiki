@@ -16,3 +16,18 @@ El frontend se realizará en _ReactJS_ este librería de diseño basada en compo
 * Fixed-data-table
 * jQuery
 
+##Estructura de la aplicacion.
+
+* **index**: Punto de entrada de la aplicacion.
+* **Principal**: Pantalla principal donde se encuentran los botones iniciales.
+* **Peticiones**: Pantalla de solicitud de una nueva busqueda en el sistema o al servidor, esta pantalla esta compuesta de dos paneles:
+  1. **NameForm**: Panel donde se encuentra el formulario de peticion de nuevas busquedas.
+      * Metodos: 
+          1. `Render`: Devuelve el codigo HTML relacionado con el panel.
+          2. `handleSubmit`:Realiza la peticion post de una nueva busqueda.
+          3. `Constructor`: Realiza la creacion de la clase del panel.
+  2. **Table**: Panel que muestra los datos almacenados en el sistema en referencia al elemento que se esta buscando.
+      * Métodos:
+          1. `Render`: Devuelve el codigo HTML relacionado con el panel.
+          2. `Constructor`: Realiza la creacion de la clase del panel.
+
