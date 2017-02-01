@@ -11,6 +11,7 @@
 ## Documentación
 
 * [Arquitectura] (Arquitectura)
+* [Watchdog] (Watchdog)
 
 #### Frontend
   * [App] (react-app)
