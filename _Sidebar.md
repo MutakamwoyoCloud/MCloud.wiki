@@ -11,6 +11,7 @@
 ## Documentación
 
 * [Arquitectura] (Arquitectura)
+* [Peticiones] (Peticiones)
 
 
 #### Frontend
