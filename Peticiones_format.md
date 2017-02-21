@@ -1,6 +1,11 @@
 {
- name: ...,
+ 
+name: ...,
+
  url:  ...,
+
  content: ...,
+
  links: [..., ... ]
+
 }
