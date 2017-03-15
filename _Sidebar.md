@@ -19,7 +19,7 @@
 
 #### Backend
   * [Server](server)
-  * [FTP] (ftp)
+  * [FTP](ftp)
   * [Peticiones](peticiones)
 
 #### Inetside 
