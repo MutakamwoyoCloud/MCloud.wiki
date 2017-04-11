@@ -10,7 +10,7 @@
 </p>
 
 
-<p align="center">[TRABAJO FIN DE GRADO EN ESPECIALIDAD EN INGENIERÍA INFORMÁTICA] </p>
+<p align="center"> <b>TRABAJO FIN DE GRADO EN ESPECIALIDAD EN INGENIERÍA INFORMÁTICA</b> </p>
 <p align="center"> 6/6/6666
 <p align="center">Director: Jose Luis Vazquez Poletti </p>
 <p align="center">Colaborador: Jose Manel </p>
