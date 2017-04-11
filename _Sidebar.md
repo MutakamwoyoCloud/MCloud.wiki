@@ -1,5 +1,5 @@
 # Memoria
-* [portada_memoria](Portada)
+* [Portada](portada_memoria)
 ## Desarrollo
 * [Comenzando](Comenzando...)
 * [Trabajando en el proyecto](Desarrollo)
