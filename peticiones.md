@@ -127,13 +127,15 @@ function receive_package(self){
           json_insert["name"] = json["name"];
           json_insert["data"] = json;
           self.data.do(_model.op.insert,{}, json_insert, self.emitter, 1);
+          fs.unlinkSync(pull_folder+'dist_'+file.split("_")[0]+"/"+file_decompress.path);
         });
+        fs.unlinkSync(pull_folder+file);
       });
     });
   });
 }
 ```
-Función estatica de la clase que se encarga de descomprimir todo lo que se encuentre en la ./pull/ y almacenar todos los json resultantes con los datos en la base de datos.
+Función estatica de la clase que se encarga de descomprimir todo lo que se encuentre en la ./pull/ y almacenar todos los json resultantes con los datos en la base de datos. Elimina todos los archivos descargados y descomprimidos cuando estos se han guardado en la base de datos.
 
 ## EXAMPLE
 
