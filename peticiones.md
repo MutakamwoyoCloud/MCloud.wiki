@@ -112,6 +112,28 @@ function create_package(petitions, id){
 ```
 Función estatica de la clase que se encarga de generar un paquete con el identificador (id) de la petición pasado por parametros y la referencia a memoria (petitions) donde se encuentren nuestras peticiones almacenadas.
 
+### receive_package
+```javascript
+function receive_package(self){
+  var pull_folder = './pull/';
+  fs.readdir(pull_folder, (err, files) => {
+    files.forEach(file => {
+      decompress(pull_folder+file, pull_folder+'dist_'+file.split("_")[0]).then(files_decompress => {
+        files_decompress.forEach(file_decompress => {
+          var type = file_decompress.path.split("_")[0];
+          var name_search = file_decompress.path.split("_")[1].split(".")[0];
+          var json = require(pull_folder+'dist_'+file.split("_")[0]+"/"+file_decompress.path);
+          var json_insert = {};
+          json_insert["name"] = json["name"];
+          json_insert["data"] = json;
+          self.data.do(_model.op.insert,{}, json_insert, self.emitter, 1);
+        });
+      });
+    });
+  });
+}
+```
+Función estatica de la clase que se encarga de descomprimir todo lo que se encuentre en la ./pull/ y almacenar todos los json resultantes con los datos en la base de datos.
 
 ## EXAMPLE
 
