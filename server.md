@@ -8,6 +8,9 @@ Path: ./MCloud/src/core
 
 Clase principal del backend de la aplicación, en ella se encuentra el punto de entrada del motor node, y manejaremos todo lo relacionado a la infraestructura web, ayudandonos para ello de la libreria Express.
 
+### Puntos de entrada del servidor:
+* /api/search : Realiza una búsqueda sobre la base de datos.
+* /api/form : Realiza una nueva petición de descarga.
 
 ### Ejemplo de uso
 
