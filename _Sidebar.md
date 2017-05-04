@@ -10,10 +10,10 @@
 
 ### Client zone
 * [Arquitectura](Arquitectura)
-* [App_GUI](react-app)
+* [GUI](react-app)
 * [REST API](server)
 * [Comunicacion](ftp)
-* [Peticiones](peticiones)
+* [Manejador principal](peticiones)
   * [Formato peticiones](Peticiones_format)
 
 ### Provider zone
