@@ -17,13 +17,12 @@
   * [Formato peticiones](Peticiones_format)
 
 ### Provider zone
-  * [Arquitectura basica](provider_architecture)
-  * [FS Daemon](iside)
-    * [Watchdog](Watchdog)
-    * [Servidor proftp conf](proftp)
-
-  * [Modulo Wikipedia](wikipedia)
-  * [Modulo Vademecum](vademecum)
+* [Arquitectura basica](provider_architecture)
+* [FS Daemon](iside)
+  * [Watchdog](Watchdog)
+  * [Servidor proftp conf](proftp)
+* [Modulo Wikipedia](wikipedia)
+* [Modulo Vademecum](vademecum)
   
      
 
