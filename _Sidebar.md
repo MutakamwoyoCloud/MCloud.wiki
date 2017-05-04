@@ -8,6 +8,7 @@
 
 ## Documentación
 
+* [Directorio](directorio)
 ### Client zone
 * [Arquitectura](Arquitectura)
 * [GUI](react-app)
