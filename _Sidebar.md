@@ -1,28 +1,25 @@
-### Desarrollo
+## Desarrollo
 * [Comenzando](Comenzando...)
 * [Trabajando en el proyecto](Desarrollo)
+  * [Instalando](Installing)
   * [Configurando tu workspace](workspace)
   * [Resolviendo Merges](merging)
 
-### Investigación
+### Estudio y investigacion
 * [Librerias](Investigacion)
 * [Reuniones](Reuniones-realizadas)
 
-### Documentación
+## Documentación
 
+### Client zone
 * [Arquitectura](Arquitectura)
-* [Formato peticiones](Peticiones_format)
+* [App_GUI](react-app)
+* [REST API](server)
+* [Comunicacion](ftp)
+* [Peticiones](peticiones)
+  * [Formato peticiones](Peticiones_format)
 
-
-#### Frontend
-  * [App](react-app)
-
-#### Backend
-  * [Server](server)
-  * [FTP](ftp)
-  * [Peticiones](peticiones)
-
-#### Inetside 
+### Provider zone
   * [Servidor proftp](proftp)
   * [Watchdog](Watchdog)
 
