@@ -26,7 +26,7 @@
   
      
 
-### Estudio y investigacion
+## Estudio
 * [Librerias](Investigacion)
 * [Entornos de pruebas](Testing)
 * [Reuniones](Reuniones-realizadas)
