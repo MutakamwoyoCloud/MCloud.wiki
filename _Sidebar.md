@@ -29,6 +29,7 @@
 
 ## Estudio
 * [Librerias](Investigacion)
+* [Memoria](Memoria)
 * [Entornos de pruebas](Testing)
 * [Reuniones](Reuniones-realizadas)
 * [Concurso Universitario de Software Libre](concursoSL)
