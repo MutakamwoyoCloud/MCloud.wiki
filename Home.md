@@ -14,10 +14,21 @@ Los estudiantes que trabajan de forma voluntaria en el proyecto «Mutoka Mwoyo C
 
 Contamos con la asistencia y asesoramiento de los siguientes profesores universitarios para ejecutar el proyecto:
 
-* [José Luis Vázquez Poletti] (http://dsa-research.org/jlvazquez/) 
-* [José Manuel Velasco Cabo] (https://www.ucm.es/dacya/directorio?id=9690)
+* [José Luis Vázquez Poletti](http://dsa-research.org/jlvazquez/) 
+* [José Manuel Velasco Cabo](https://www.ucm.es/dacya/directorio?id=9690)
 
 _Departamento de Arquitectura de Computadores y Automática en la Universidad Complutense de Madrid_.
+***
+
+### [Mutoka Mwoyo](http://mutokamwoyo.org/about/mutokamwoyo/)
+Organización no gubernamental que intenta ayudar con pequeñas acciones de ayuda al Congo que contribuyan a mejorar la delicada situación que vive el país.
+
+_MUTOKA MWOYO_  significa “hola blanco” y son las primeras palabras que aprende cada nuevo viajero al pisar por primera vez la tierra donde se habla tshiluba. Todos los niños lo gritan en cuanto nos ven pasar cerca de ellos, es su primera forma de dirigirse ante esos extranjeros que han venido a visitarles. Y eso es lo primero que nosotros queremos también hacer, saludar a todo el mundo occidental!
+
+[![Everything Is AWESOME](http://i.imgur.com/3tIuF8P.png)](https://www.youtube.com/watch?v=t-wwIiXR20c?t=35s "Everything Is AWESOME")
+
+
+
 
 
 
