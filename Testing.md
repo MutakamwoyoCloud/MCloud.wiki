@@ -1,0 +1,28 @@
+# Entorno de pruebas
+Para el entorno de pruebas utilizaremos **VirtualBox** en el cual crearemos 3 maquinas virtuales.
+* Maquina del Congo:
+   * Xubuntu 16.04 con 1024 MB de RAM.
+* Maquina de Madrid:
+   * Xubuntu 16.04 con 2048 MB de RAM.
+* Maquina Router (Satélite):
+   * Xubuntu 16.04 con 512 MB de RAM.
+   * Se le aplicará una reducción del ancho de banda para simular la velocidad del satelite
+
+# Pasos a realizar
+## NodeJS
+1. Crear un servidor de prueba donde podramos comprobar la conexion entre la maquina del congo y la maquina de madrid a traves del satelite.
+2. Tratar de enviar paquetes de un tamaño mayor entre las dos maquina.
+3. Descargar algun contenido desde la maquina de madrid a traves de `wget` , parsear el contenido y comprimir el mismo lo maximo posible.
+4. Enviar el contenido parseado y comprimido a la maquina del Congo.
+5. Prueba de recepcion del paquete en el Congo y posterior descompresion y almacenamiento.
+
+## ReactJS
+1. Realizar una primera interfaz visual de envio de peticiones.
+2. Realizar una segunda interfaz visual de recepcion de datos y mostrado.
+   * Incluir la libreria datatable para mostrar los datos recibidos.
+3. Realizar la interfaz visual global que contendra todos los accesos a los modulos.
+4. Realizar los modulos necesarios:
+   * Wikipedia.
+   * Vademecum.
+   * Youtube.
+   * Mensajeria.
