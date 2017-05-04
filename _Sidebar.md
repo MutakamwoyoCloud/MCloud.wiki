@@ -11,14 +11,21 @@
 ### Client zone
 * [Arquitectura](Arquitectura)
 * [GUI](react-app)
-* [REST API](server)
+* [Web REST API](server)
 * [Comunicacion](ftp)
 * [Manejador principal](peticiones)
   * [Formato peticiones](Peticiones_format)
 
 ### Provider zone
-  * [Servidor proftp](proftp)
-     * [Watchdog](Watchdog)
+  * [Arquitectura basica](provider_architecture)
+  * [FS Daemon](iside)
+    * [Watchdog](Watchdog)
+    * [Servidor proftp conf](proftp)
+
+  * [Modulo Wikipedia](wikipedia)
+  * [Modulo Vademecum](vademecum)
+  
+     
 
 ### Estudio y investigacion
 * [Librerias](Investigacion)
