@@ -6,7 +6,7 @@
 <p><b>Consulta el indice para informarte sobre el proyecto o colaborar!</b><br><img width="1000" height="70" src=http://i.imgur.com/CNTro0u.png/></p>
 
 
-#### ¿Quiénes somos?
+### ¿Quiénes somos?
 Los estudiantes que trabajan de forma voluntaria en el proyecto «Mutoka Mwoyo Cloud son los siguientes:
 
 * Sergio Alfonso Semedi Barranco (4º de Grado en Ingeniería Informática).
