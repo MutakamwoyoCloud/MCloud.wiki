@@ -5,9 +5,6 @@
   * [Configurando tu workspace](workspace)
   * [Resolviendo Merges](merging)
 
-### Estudio y investigacion
-* [Librerias](Investigacion)
-* [Reuniones](Reuniones-realizadas)
 
 ## Documentación
 
@@ -23,5 +20,7 @@
   * [Servidor proftp](proftp)
   * [Watchdog](Watchdog)
 
-### Concursos
+### Estudio y investigacion
+* [Librerias](Investigacion)
+* [Reuniones](Reuniones-realizadas)
 * [Concurso Universitario de Software Libre](concursoSL)
