@@ -22,6 +22,7 @@
 * [FS Daemon](iside)
   * [Watchdog](Watchdog)
   * [Servidor proftp conf](proftp)
+* [Manejador](scheduler)
 * [Modulo Wikipedia](wikipedia)
 * [Modulo Vademecum](vademecum)
   
