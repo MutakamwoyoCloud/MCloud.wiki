@@ -3,7 +3,7 @@
 Este componente es el manejador principal del sistema, realiza las tareas de encolado y desencolado de las peticiones de descarga sobre un array de elementos, posteriormente permite procesar estas peticiones de una en una, en este proceso, realiza una serie de comprobaciones y tratamientos sobre el path del archivo, para posteriormente pasar a descomprimir el archivo, solicitar los datos necesarios al modulo especificado en el nombre del archivo y volver a comprimir los resultados en la carpeta ../out/.
 
 ## Funciones
-### process
+### Process
 función mas importante del componente, esta funcion realiza la descompresion, tratamiento y compresion de todas las peticiones, eliminando los archivos de la carpeta `../received/` una vez han sido utilizados. LLama a un modulo distinto dependiendo del tipo de meticion de informacion que venga marcado en el path del archivo.
 ``` python
 def process(self):
@@ -41,7 +41,7 @@ def enqueue(self, x):
             self.insertOrderListPetition(priority[typePetition], x)
 ```
 
-### dequeue
+### Dequeue
 Desencola la ultima peticion almacenada en el array de peticiones
 ``` python
 def dequeue(self):
@@ -51,7 +51,7 @@ def dequeue(self):
             raise ValueError("there are no petitions!")
 ```
 
-### splitPath
+### Split Path
 recibe un path de peticion y realiza las acciones necesarias para devolver unicamente la informacion importante del path de la peticion
 ``` python
 
@@ -61,7 +61,7 @@ recibe un path de peticion y realiza las acciones necesarias para devolver unica
         return names
 ```
 
-### remove_files
+### Remove files
 Elimina todos los archivos nombrados en el archivo `remove` de la carpeta `../out/` comprobando siempre que el archivo exista, por ultimo, elimina el archivo `remove` de la carpeta `../received/`.
 ``` python
 def remove_files(self, petition):
@@ -73,14 +73,14 @@ def remove_files(self, petition):
         os.remove(petition);
 ```
 
-### isEmpty
+### Is Empty
 devuelve True si la lista de peticiones no tiene ningun elemento.
 ``` python
 def isEmpty(self):
         return self.items == []
 ```
 
-### insertOrderListPetition
+### Insert Order List Petition
 realiza una inserccion en la lista de forma ordenada, esta ordenacion depende del tipo de modulo al que vaya destinado, estos modulos tienen una prioridad, la wikipedia es el modulo que mas prioridad tiene, seguido del vademecum y por ultimo el modulo youtube.
 ``` python
 def insertOrderListPetition(self, num, petition):
