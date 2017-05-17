@@ -3,6 +3,31 @@
 Este componente es el manejador principal del sistema, realiza las tareas de encolado y desencolado de las peticiones de descarga sobre un array de elementos, posteriormente permite procesar estas peticiones de una en una, en este proceso, realiza una serie de comprobaciones y tratamientos sobre el path del archivo, para posteriormente pasar a descomprimir el archivo, solicitar los datos necesarios al modulo especificado en el nombre del archivo y volver a comprimir los resultados en la carpeta ../out/.
 
 ## Funciones
+### process
+función mas importante del componente, esta funcion realiza la descompresion, tratamiento y compresion de todas las peticiones, eliminando los archivos de la carpeta `../received/` una vez han sido utilizados. LLama a un modulo distinto dependiendo del tipo de meticion de informacion que venga marcado en el path del archivo.
+``` python
+def process(self):
+        petition = self.dequeue()
+        names = self.splitPath(petition)
+        list = decompress(names[0], petition)
+        os.remove(petition);
+        listOut = []
+        os.mkdir(list['dir']+"/result/")
+        for l in list['listDir']:
+            if names[0].split("_")[1] == "wiki":
+                params = self.wiki.search(l, names[0], list['dir']+"/result/")
+            else if names[0].split("_")[1] == "youtube":
+                print "youtube";
+                #params = self.youtube.search()
+            if params and len(params) > 0:
+                for d in params:
+                    listOut.append(d)
+        compress_file = names[0]+"_out.tar.gz"
+        compress(listOut,list['dir']+"/result/", list['dir']+"/../"+compress_file)
+        os.chdir(self.path)
+        shutil.rmtree(list['dir'])
+```
+
 ### Enqueue
 Encola la peticion en el array de peticiones, si el archivo es de eliminacion (remove) llama a la eliminación de archivos.
 ``` python
@@ -24,4 +49,58 @@ def dequeue(self):
             return self.items.pop(0)
         except:
             raise ValueError("there are no petitions!")
+```
+
+### splitPath
+recibe un path de peticion y realiza las acciones necesarias para devolver unicamente la informacion importante del path de la peticion
+``` python
+
+    def splitPath(self,petition):
+        names = petition.split("/")
+        names = names[len(names)-1].split(".")
+        return names
+```
+
+### remove_files
+Elimina todos los archivos nombrados en el archivo `remove` de la carpeta `../out/` comprobando siempre que el archivo exista, por ultimo, elimina el archivo `remove` de la carpeta `../received/`.
+``` python
+def remove_files(self, petition):
+        with open(petition) as f:
+            elem = f.readlines()
+        for e in elem:
+            if os.path.isfile("../out/"+e.strip()+"_out.tar.gz"):
+                os.remove("../out/"+e.strip()+"_out.tar.gz");
+        os.remove(petition);
+```
+
+### isEmpty
+devuelve True si la lista de peticiones no tiene ningun elemento.
+``` python
+def isEmpty(self):
+        return self.items == []
+```
+
+### insertOrderListPetition
+realiza una inserccion en la lista de forma ordenada, esta ordenacion depende del tipo de modulo al que vaya destinado, estos modulos tienen una prioridad, la wikipedia es el modulo que mas prioridad tiene, seguido del vademecum y por ultimo el modulo youtube.
+``` python
+def insertOrderListPetition(self, num, petition):
+        i = 0
+        if(len(self.items)>0):
+            name = self.splitPath(self.items[i])[0]
+            splitPetition = name.split("_")
+            typePetition = splitPetition[len(splitPetition)-1]
+            numType = priority[typePetition]
+            i+=1
+            while i < len(self.items) and numType <= num:
+                name = self.splitPath(self.items[i])[0]
+                splitPetition = name.split("_")
+                typePetition = splitPetition[len(splitPetition)-1]
+                numType = priority[typePetition]
+                i+=1
+
+            lenA = len(self.items)
+            for j, val in self.items:
+                self.items.insert(lenA-j, self.items[lenA-j-1])
+
+        self.items.insert(i, petition)
 ```
