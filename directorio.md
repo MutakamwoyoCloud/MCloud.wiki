@@ -1,0 +1,1 @@
+![esquema_principal](http://i.imgur.com/vCjKuwz.png)
