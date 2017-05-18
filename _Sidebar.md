@@ -15,6 +15,7 @@
 * [Web REST API](server)
 * [Comunicacion](ftp)
 * [Manejador principal](peticiones)
+  * [Formato resputas](Peticiones_format)
   * [Formato peticiones](Peticiones_format)
 
 ### Provider zone
