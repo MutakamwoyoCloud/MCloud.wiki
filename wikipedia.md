@@ -33,4 +33,4 @@ def search(self, name, dir, dirOut):
 ```
 En esta función, el modulo leerá el archivo de entrada, realizará una búsqueda en la wikipedia del termino y por ultimo almacenará los resultados obtenidos en un array de parámetros en los que cada parámetro contiene el nombre de la búsqueda, el contenido de la wikipedia, la url de la búsqueda y los links asociados.
 
-Modulo externo utilizado: [https://pypi.python.org/pypi/wikipedia/](wikipedia)
+Modulo externo utilizado: [https://wikipedia.readthedocs.io/en/latest/code.html](wikipedia)
