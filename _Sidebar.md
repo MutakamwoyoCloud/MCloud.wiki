@@ -1,3 +1,4 @@
+# Memoria
 ## Desarrollo
 * [Comenzando](Comenzando...)
 * [Trabajando en el proyecto](Desarrollo)
@@ -32,7 +33,6 @@
 
 ## Estudio
 * [Librerias](Investigacion)
-* [Memoria](Memoria)
 * [Entornos de pruebas](Testing)
 * [Reuniones](Reuniones-realizadas)
 * [Concurso Universitario de Software Libre](concursoSL)
