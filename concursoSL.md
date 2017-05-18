@@ -62,7 +62,17 @@ Extensión del prototipo funcional a zonas de gran importancia como el Hospital 
 Servicio global en todo el área con la posibilidad de añadir maquinas que extiendan el servicio a otros lugares, dependiendo del nivel de expansión del servicio necesitaremos presupuesto para más clientes (máquinas) además de la infraestructura necesaria para extender la red.
 
 ### Bibliotecas externas 
-"archiver", "babel", "concurrently", "express", "fixed-data-table, "foundation-sites", "fs", "ftp", "jquery", "node", "react"
+* archiver
+* babel 
+* concurrently
+* express
+* fixed-data-table
+* foundation-sites
+* fs
+* ftp
+* jquery
+* node
+* react
 
 ### Lenguajes de programación
 "python", javaScript
