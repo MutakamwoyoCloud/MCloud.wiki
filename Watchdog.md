@@ -26,5 +26,5 @@ Para crear un script sencillo de monitorización de directorio simple necesitare
 
 Un [ejemplo](https://pythonhosted.org/watchdog/quickstart.html#a-simple-example) sencillo de watchdog.
 
-###Documentación complementaria.
+### Documentación complementaria.
 [Documentación](https://pythonhosted.org/watchdog/) sobre la última versión liberada.
