@@ -77,8 +77,8 @@ Servicio global en todo el área con la posibilidad de añadir maquinas que exti
 ### Lenguajes de programación
 * python
 * javaScript:
-1. nodejs
-2. reactjs
+    1. nodejs
+    2. reactjs
 
 ### Licencia del proyecto 
 GNU Affero General Public License (AGPL) version 3. 
