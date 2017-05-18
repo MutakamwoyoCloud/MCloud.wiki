@@ -104,3 +104,9 @@ def insertOrderListPetition(self, num, petition):
 
         self.items.insert(i, petition)
 ```
+## Fichero de eliminado (remove)
+Este fichero es enviado desde el servidor, contiene una lista de nombres de archivos que deben ser eliminados de la carpeta `../out/`, ya que estos archivos ya se encuentran almacenados en el sistema del servidor.
+El formato de este archivo es:
+`hashPetition_typePetition`
+ejemplo:
+`0891w12e2sqd299291_wiki`
