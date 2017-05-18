@@ -32,7 +32,7 @@ Cuando estas dos estructuras estén completamente abastecidas y estables, se pod
 pueda dar soporte también a las escuelas y centros cercanos que tenga la ONG.
 
 
-####Conexión:
+#### Conexión:
 Esta conexión se realiza a través de un satélite, este satélite tiene una baja velocidad tanto de subida como de bajada,  en su mayoría, el cibercafé es el principal consumidor de este servicio de Internet, pero también es importante para los médicos, para que estos puedan consultar informaciones referentes con su trabajo.
 Toda esta demanda de información no puede ser sostenida por el sistema actual, debido a su baja capacidad y a la cantidad de demandantes. Este es el gran problema que pretende resolver este proyecto.
 Dado el gran problema de capacidad que tiene la red proporcionada por el satélite, el sistema se dedicará a guardar, durante el día, todas las peticiones que realicen los usuarios del sistema, de esta forma, todas las peticiones que no sean urgentes, podrán guardarse y no saturan el sistema, dejando así todo el ancho de red a las peticiones urgentes que puedan surgir durante el día. 
