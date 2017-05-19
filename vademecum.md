@@ -69,7 +69,7 @@ class Post(Item):
         f.write("<!DOCTYPE html>\
            <html>\
            <head>\
-           <meta http-equiv='Content-Type' content='text/html; charset=utf-8' />\
+           <meta http-equiv='Content-Type' content='text/html; charset=utf-8'/>\
            </head>\
            <body>")
         f.write(str(div))
