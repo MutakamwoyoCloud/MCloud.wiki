@@ -77,3 +77,8 @@ class Post(Item):
             </html>")
         f.close()
 ```
+
+## librerías externas
+
+* [Scrapy](https://scrapy.org/)
+* [goslate](https://pypi.python.org/pypi/goslate)
