@@ -104,6 +104,35 @@ def insertOrderListPetition(self, num, petition):
 
         self.items.insert(i, petition)
 ```
+
+### Call Thread
+Esta funcion crea un thread y le manda a ejecutar un comando enviado por el parametro popenArgs, la llamada `subprocess.call(popenArgs)` se queda bloqueada hasta que el comando ha terminado, cuando el comando ha terminado, llama al callback enviado en el parámetro `onExit`.
+``` python
+def callThread(self, onExit, popenArgs):
+        def runInThread(onExit, popenArgs):
+            proc = subprocess.call(popenArgs)
+            #proc.wait()
+            onExit()
+            return
+        thread = threading.Thread(target=runInThread,args=(onExit, popenArgs))
+        thread.start()
+        return thread
+```
+
+### Job
+Esta funcion define un callback a ejecutar cuando el comando se termine de ejecutar y manda crear un thread con el comando `scrapy runspider vademecum/medicamentos.py`.
+``` python
+def job(self):
+        print "executing job"
+        def onExit():
+            compress_file = "medicamentos_vademecum_out.tar.gz"
+            listOut = os.listdir("./vademecum/resultsMedicamentos/")
+            compress(listOut,"./vademecum/resultsMedicamentos/", "./vademecum/resultsTar/"+compress_file)
+            #shutil.rmtree("./vademecum/resultsMedicamentos/")
+        self.callThread(onExit,["scrapy", "runspider", "vademecum/medicamentos.py"])
+```
+
+
 ## Fichero de eliminado (remove)
 Este fichero es enviado desde el servidor, contiene una lista de nombres de archivos que deben ser eliminados de la carpeta `../out/`, ya que estos archivos ya se encuentran almacenados en el sistema del servidor.
 
