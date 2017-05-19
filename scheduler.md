@@ -23,7 +23,8 @@ def process(self):
                 for d in params:
                     listOut.append(d)
         compress_file = names[0]+"_out.tar.gz"
-        compress(listOut,list['dir']+"/result/", list['dir']+"/../"+compress_file)
+        compress(listOut,list['dir']+"/result/", list['dir']
+                  +"/../"+compress_file)
         os.chdir(self.path)
         shutil.rmtree(list['dir'])
 ```
@@ -127,7 +128,8 @@ def job(self):
         def onExit():
             compress_file = "medicamentos_vademecum_out.tar.gz"
             listOut = os.listdir("./vademecum/resultsMedicamentos/")
-            compress(listOut,"./vademecum/resultsMedicamentos/", "./vademecum/resultsTar/"+compress_file)
+            compress(listOut,"./vademecum/resultsMedicamentos/"
+                      ,"./vademecum/resultsTar/"+compress_file)
             #shutil.rmtree("./vademecum/resultsMedicamentos/")
         self.callThread(onExit,["scrapy", "runspider", "vademecum/medicamentos.py"])
 ```
