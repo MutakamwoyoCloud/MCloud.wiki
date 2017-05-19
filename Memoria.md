@@ -7,6 +7,7 @@
   * [zona cliente](zona_cliente)
      * [Arquitectura](arquitectura_cliente)
   * [zona proovedor](zona_provider)
+     * [Arquitectura basica](provider_architecture)
      * [Modelo de ejecución](execution_flow)
      * [Iside](Watchdog)
      * [Manejador](scheduler)
