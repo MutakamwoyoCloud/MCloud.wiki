@@ -27,7 +27,7 @@
 * [Manejador](scheduler)
 * [Modulos](modulos)
   * [Modulo Wikipedia](wikipedia)
-  * [Modulo Vademecum](vademecum)
+  * [Modulo Vademecum medicamentos](vademecum_medicamentos)
   * [Modulo Youtube](youtube)
   
      
