@@ -21,8 +21,8 @@ class mySpider(Spider):
     except IOError:
         f = open("config.txt", 'w')
         exit = 0
-    name, start_urls = 'mySpider', 
-                      ["http://www.vademecum.es/medicamentos-"+ABECEDARIO[num]+"_1"]
+    name = 'mySpider'
+    start_urls = ["http://www.vademecum.es/medicamentos-"+ABECEDARIO[num]+"_1"]
     print (num)
     num = num + 1
     if num > 24:
