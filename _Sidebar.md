@@ -22,9 +22,8 @@
 ### Provider zone
 * [Arquitectura basica](provider_architecture)
 * [Modelo de ejecución](execution_flow)
-* [FS Daemon](iside)
-  * [Watchdog](Watchdog)
-  * [Servidor proftp conf](proftp)
+* [Servidor proftp conf](proftp)
+* [Iside](Watchdog)
 * [Manejador](scheduler)
 * [Modulo Wikipedia](wikipedia)
 * [Modulo Vademecum](vademecum)
