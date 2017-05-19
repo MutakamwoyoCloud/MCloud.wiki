@@ -33,9 +33,11 @@ def search(self, name, dir, dirOut):
                     yt = YouTube(urlVideo)
                     yt.set_filename('youtube_'+links['search']+str(i+1))
                     video = -1
-                    if len(yt.filter(resolution='240p')) > 0 and len(yt.filter('3gp')) > 0:
+                    if len(yt.filter(resolution='240p')) > 0 
+                           and len(yt.filter('3gp')) > 0:
                         video = yt.get('3gp', '240p')
-                    elif len(yt.filter(resolution='480p')) > 0 and len(yt.filter('flv')) > 0:
+                    elif len(yt.filter(resolution='480p')) > 0 
+                           and len(yt.filter('flv')) > 0:
                         video = yt.get('flv', '420p')
                     print dirOut
                     if video != -1:
