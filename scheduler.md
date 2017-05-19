@@ -131,7 +131,8 @@ def job(self):
             compress(listOut,"./vademecum/resultsMedicamentos/"
                       ,"./vademecum/resultsTar/"+compress_file)
             #shutil.rmtree("./vademecum/resultsMedicamentos/")
-        self.callThread(onExit,["scrapy", "runspider", "vademecum/medicamentos.py"])
+        self.callThread(onExit,["scrapy", "runspider"
+                        , "vademecum/medicamentos.py"])
 ```
 
 
