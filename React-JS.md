@@ -13,6 +13,8 @@ El frontend está desarrollado con _ReactJS_ una librería  _JavaScript_ para el
 Las [_SPA_](https://es.wikipedia.org/wiki/Single-page_application) no sólo permiten mejorar la experiencia de usuario si no que permiten un mantenimiento más sencillo y una reducción significativa en cuanto al almacenamiento de datos.
 
 **_VIRTUAL DOM_** La manipulación del [_DOM_](https://es.wikipedia.org/wiki/Document_Object_Model) (Document Object Model) es la arteria principal de las web interactivas. Desgraciadamente es también mucho más lento que la mayoría de las operaciones _JavaScript_ ya que la mayoría de _frameworks_ lo actualizan más de lo necesario. Aquí es donde React hace su magia. Podríamos considerar el _DOM VIRTUAL_ de React como una copia ligera del _DOM_. Cuando un elemento se renderiza el VIRUTAL DOM se actualiza completamente y React lo compara con el DOM real actualizando únicamente los elementos del _DOM_ que han cambiado.
+
+**_ROUTING_** Cuando desarrollamos una _SPA_ la parte difícil llega cuando hablamos del enrutado ya que sólo existe una página y lo único que cambia es el contenido, debemos asegurarnos de que la url que mostramos en barra de direcciones se corresponde con el contenido y el botón de atrás de la navegación funciona correctamente. Necesitamos mapear las url a páginas que no son físicas, si no a componentes de vista. Para ello hacemos uso de _ReactRouer_ librería de _JavaScript_
  
 ## Instalaciones necesarias.
 
@@ -42,18 +44,25 @@ Las [_SPA_](https://es.wikipedia.org/wiki/Single-page_application) no sólo perm
 
 
 
-* **index**: Punto de entrada de la aplicación.
+* **Index**: Punto de entrada de la aplicación. (SPA)
 * **Principal**: Pantalla principal donde se encuentran los botones iniciales.
 * **Peticiones**: Pantalla de solicitud de una nueva búsqueda en el sistema o al servidor, esta pantalla esta compuesta de dos paneles:
   1. **NameForm**: Panel donde se encuentra el formulario de petición de nuevas búsquedas.
       * Métodos: 
-          1. `Render`: Devuelve el codigo HTML relacionado con el panel.
-          2. `handleSubmit`:Realiza la peticion post de una nueva busqueda.
-          3. `Constructor`: Realiza la creacion de la clase del panel.
+          1. `render`: Devuelve el codigo HTML relacionado con el componente.
+          2. `handleSubmit`:Realiza la peticion post de una nueva búsqueda.
+          3. `constructor`: Realiza la creacion de la clase del componente.
+          4.  componentDidMount`: Muestra notificaciones sobre el éxito o fracaso de la solicitud de nuevas peticiones.
   2. **Table**: Panel que muestra los datos almacenados en el sistema en referencia al elemento que se esta buscando.
       * Métodos:
-          1. `Render`: Devuelve el codigo HTML relacionado con el panel.
-          2. `Constructor`: Realiza la creacion de la clase del panel.
+          1. `render`: Devuelve el codigo HTML relacionado con el componente.
+          2. `constructor`: Realiza la creacion de la clase del componente.
+          3. `handleSubmit`: Carga el contenido de la fila seleccionada de la tabla y direcciona a la ventana _Result_. 
   3. **Result**: Pantalla que muestra el contenido de resultado seleccionado de la tabla.
+      * Métodos:
+          1. `render`: Devuelve el codigo HTML relacionado con el componente.
+          2. `constructor`:  Realiza la creación de la clase del componente.
 
 * **Correo**: Pantalla en la que podemos visualizar la bandeja de correos y enviar uno nuevo.
+     
+  
