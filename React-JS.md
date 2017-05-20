@@ -16,7 +16,6 @@ Las [_SPA_](https://es.wikipedia.org/wiki/Single-page_application) no sólo perm
  
 ## Instalaciones necesarias.
 
-
 * Lo primero, un sistema de gestión de paquetes, en este caso hemos instalado [_npm_](https://www.npmjs.com/), este gestionador de paquetes nos permitirá instalar tanto librerías externas, como componentes externos de React.
 
 * Por otro lado, para poder gestionar el enrutado de paquetes, hemos decidido instalar [_Browserify_](http://browserify.org/), este paquete nos permite realizar _require_ de cualquier modulo que tengamos instalado de forma rapida.
@@ -36,7 +35,11 @@ Las [_SPA_](https://es.wikipedia.org/wiki/Single-page_application) no sólo perm
 * Fixed-data-table
 * jQuery
 
-##Estructura de la aplicación.
+## Estructura de la aplicación.
+
+
+![architecture](http://i.imgur.com/3fe2Q4k.png)
+
 
 
 * **index**: Punto de entrada de la aplicación.
@@ -51,4 +54,6 @@ Las [_SPA_](https://es.wikipedia.org/wiki/Single-page_application) no sólo perm
       * Métodos:
           1. `Render`: Devuelve el codigo HTML relacionado con el panel.
           2. `Constructor`: Realiza la creacion de la clase del panel.
+  3. **Result**: Pantalla que muestra el contenido de resultado seleccionado de la tabla.
 
+* **Correo**: Pantalla en la que podemos visualizar la bandeja de correos y enviar uno nuevo.
