@@ -6,6 +6,13 @@
 
 ## Desarrollo
 ### Frontend
+  * [ReactJS](https://facebook.github.io/react/docs/hello-world.html)
+  * [nodeJS](https://nodejs.org/es/docs/)
+  * [expressJS](http://expressjs.com/es/guide/routing.html)
+  * [fixed-data-table](https://facebook.github.io/fixed-data-table/getting-started.html)
+  * [react-bootstrap](https://react-bootstrap.github.io/)
+  * [react-foundation](https://react.foundation/)
+
 ### Server
 ### Provider
   * [scrapy](https://docs.scrapy.org/en/latest/)
