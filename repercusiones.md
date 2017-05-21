@@ -11,15 +11,5 @@ La idea que se mencionó en la introducción de este documento era llevar Intern
 
 *  **2. Extensión del servicio al hospital y la zona de la escuela.** Una vez el sistema básico este funcionando correctamente planteamos la posibilidad de extender el servicio de forma inalámbrica por medio de antenas _WiFi_ de gran alcance.
 
-### Componentes Hardware y Presupuesto.
 
-A continuación presentamos una lista con los componentes _Hardware_ necesarios para llevar a cabo este despliegue:
-
-**Implantación en el cibercafé**
-
-![presupuesto1](http://i.imgur.com/DYEk2Ij.png)
-
-**Extensión del servicio**
-
-![](http://i.imgur.com/w5icv69.png)
 
