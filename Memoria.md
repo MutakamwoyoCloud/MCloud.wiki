@@ -9,6 +9,7 @@
      * [Arquitectura](arquitectura_cliente)
      * [Gui](React-JS)
        * [Peticiones](peticiones_component)
+         *[NameForm](nameForm)
      * [Core](core)
        * [Servidor web](rest_web)
        * [Modulo principal](petition_handler)
