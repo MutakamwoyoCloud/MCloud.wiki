@@ -20,6 +20,7 @@
 * [Hardware](hardware)
   * [Material y consideraciones](material)
   * [Intranet](mats_memoria)
+* [Manual de uso](manual)
 ###### [Casos de uso](casos_de_uso)
 ###### [Repercusiones](repercusiones)
 ###### [Bibliografia](bibliografia)
