@@ -10,6 +10,7 @@
      * [Gui](React-JS)
        * [Peticiones](peticiones_component)
          * [NameForm](nameForm)
+         * [Table](Table)
      * [Core](core)
        * [Servidor web](rest_web)
        * [Modulo principal](petition_handler)
