@@ -8,7 +8,7 @@
   * [zona cliente](zona_cliente)
      * [Arquitectura](arquitectura_cliente)
      * [Gui](React-JS)
-       * [Peticiones](peticiones)
+       * [Peticiones](peticiones_component)
      * [Core](core)
        * [Servidor web](rest_web)
        * [Modulo principal](petition_handler)
