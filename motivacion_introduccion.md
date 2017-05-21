@@ -1,4 +1,6 @@
 # Introducción
+.![Mutokamwoyo](http://mutokamwoyo.org/wp-content/uploads/2014/09/mutokaMowoyo-Logo_v1-e1411895212905.png)
+
 
 Internet, una de las herramientas más populares y de mayor capacidad de comunicación e información que existen. La riqueza de Internet en contenidos es mucho mayor que la de cualquier bilioteca del mundo, además de estar actualizándose continuamente y lo mejor de todo al alcance de nuestra mano, lo único que necesitamos es un ordenador con conexión.
 Pero quién hoy en día no da por supuesto algo así, tener conexión a Internet se considera igual de necesario que la electricidad o el consumo de agua en nuestras casas.
@@ -27,6 +29,7 @@ _Departamento de Arquitectura de Computadores y Automática en la Universidad Co
 ## Motivaciones
 
 Actualmente en el poblado _Ngandanjika_ consiguen un acceso a Internet muy limitado y caro, accesible solo desde un edificio aislado, en el que debido al alto precio de la conexión, el acceso a Internet solo puede estar activo a altas horas de la madrugada. Esto hace que la conexión además de ser mala no sea muy útil debido a que solo funciona en las horas de sueño.
+
 
 [_Projet Ditunga_](http://mutokamwoyo.org/about/projet-ditunga/) es una Organización no gubernamental que intenta ayudar con pequeñas acciones de ayuda al Congo que contribuyan a mejorar la delicada situación que vive el país. ha sido la encargada de implantar y gestionar las instalaciones mencionadas anteriormente. Contamos con su colaboración para poner en marcha nuestra udea y conocer las condiciones del entorno donde implantar nuestro sistema.
 
