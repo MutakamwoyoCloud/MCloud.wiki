@@ -7,7 +7,13 @@
 * [Software](software)
   * [zona cliente](zona_cliente)
      * [Arquitectura](arquitectura_cliente)
-     * [GUI](React-JS)
+     * [Gui](React-JS)
+     * [Core](core)
+       * [Servidor web](rest_web)
+       * [Modulo principal](petition_handler)
+       * [Modulo ftp](ftp)
+       * [Modulo almacenamiento](storage)
+ 
   * [zona proovedor](zona_provider)
      * [Arquitectura basica](provider_architecture)
      * [Modelo de ejecución](execution_flow)
@@ -17,6 +23,7 @@
        * [Modulo Wikipedia](wikipedia)
        * [Modulo Vademecum medicamentos](vademecum_medicamentos)
        * [Modulo Youtube](youtube)
+
   * [comunicacion](comunicacion_zonas)
 * [Hardware](hardware)
   * [Material y consideraciones](material)
