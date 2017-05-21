@@ -11,6 +11,7 @@
        * [Peticiones](peticiones_component)
          * [NameForm](nameForm)
          * [Table](Table)
+       * [Result](result)
      * [Core](core)
        * [Servidor web](rest_web)
        * [Modulo principal](petition_handler)
