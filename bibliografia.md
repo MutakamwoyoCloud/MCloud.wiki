@@ -12,6 +12,7 @@
   * [fixed-data-table](https://facebook.github.io/fixed-data-table/getting-started.html)
   * [react-bootstrap](https://react-bootstrap.github.io/)
   * [react-foundation](https://react.foundation/)
+  * [react-router](https://reacttraining.com/react-router/web/guides/quick-start)
 
 ### Server
 ### Provider
