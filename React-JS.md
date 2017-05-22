@@ -21,10 +21,10 @@ Las [_SPA_](https://es.wikipedia.org/wiki/Single-page_application) no sólo perm
 * Lo primero, un sistema de gestión de paquetes, en este caso hemos instalado [_npm_](https://www.npmjs.com/), este gestionador de paquetes nos permitirá instalar tanto librerías externas, como componentes externos de React.
 
 * Por otro lado, para poder gestionar el enrutado de paquetes, hemos decidido instalar [_Browserify_](http://browserify.org/), este paquete nos permite realizar _require_ de cualquier modulo que tengamos instalado de forma rapida.
-
-    `var [nombre] = require('nombreModulo');`
-    `var [nombreComponente] = require('[nombreModulo]').[componente];`
-
+```javascript
+    var [nombre] = require('nombreModulo');
+    var [nombreComponente] = require('[nombreModulo]').[componente];
+```
 * Por ultimo, como compilador, es necesario instalar [_Babel_](http://babeljs.io/), como hemos mencionado anteriormente necesitamos traducir el código JSX a JavaScript para que pueda ser interpretado por el navegador.
 
 ## Componentes externos utilizados
