@@ -13,3 +13,10 @@ Cuando el usuario entra en la aplicación se encuentra con una ventana principal
 * Wikipedia ![Wikipedia](http://i.imgur.com/0nqjneh.png)
 * YouTube ![YouTube](http://i.imgur.com/KQdeyZy.png)
 * Vademecum ![Vademecum](http://i.imgur.com/llJ40Vn.png)
+
+El usuario al seleccionar cualquiera de los modulos posibles, pasará a otra ventana donde se le mostrarán una serie de campos a rellenar, el campo principal que se muestra es un campo donde este podrá introducir unos terminos de busqueda, automáticamente, en cuanto que el usuario empiece a teclear cualquier palabra en el campo de busqueda, el sistema iniciará una busqueda de esas palabras clave sobre el sistema de almacenamiento y mostrará las coincidencias encontradas en la base de datos en relación a esas palabras, en la tabla de muestra de los resultados se le dará la posibilidad de acceder a la informacion que ya se encuentra en la base de datos.
+Si ninguno de las coincidencias encontradas coinciden con lo contenidos que el usuario quiere buscar, este puede realizar la petición de una búsqueda nueva al sistema pulsando sobre el botón con el icono ![](http://i.imgur.com/U8UgV9C.png).
+
+Si el usuario pulsa sobre el botón de nueva petición, el sistema registrará su petición y cuando llegue la hora de comunicación con el sistema de Madrid, el sistema enviará la petición empaquetada para que pueda ser procesada y descargada la información.
+
+Cuando el proceso este completado, el usuario no tendrá mas que volver al día siguiente y realizar la misma búsqueda, lo cual le reportará los nuevos datos almacenados en el sistema y podrá acceder a la información.
