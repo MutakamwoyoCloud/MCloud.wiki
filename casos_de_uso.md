@@ -10,7 +10,6 @@ Este perfil de usuario es que realizará las acciones principales con la aplicac
 
 ### Ejemplo de uso
 Cuando el usuario entra en la aplicación se encuentra con una ventana principal donde se le muestran cuales son los módulos de los cuales puede obtener información, en este momento el usuario puede seleccionar cualquiera de estos módulos simplemente haciendo click sobre los iconos representativos de cada modulo, estos iconos representativos son:
-
-     * Wikipedia ![](http://i.imgur.com/0nqjneh.png)
-     * YouTube ![](http://i.imgur.com/KQdeyZy.png)
-     * Wikipedia ![](http://i.imgur.com/llJ40Vn.png)
+* ![Wikipedia](http://i.imgur.com/0nqjneh.png)
+* ![YouTube](http://i.imgur.com/KQdeyZy.png)
+* ![Vademecum](http://i.imgur.com/llJ40Vn.png)
