@@ -6,7 +6,7 @@
 <p align="center"> Adrian Martinez Jimenez </p>
 
 <p align="center">
-<img https://github.com/MrSlide22/TFG/blob/master/memoria/figures/escudo.jpg />
+<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Escudo_de_la_Universidad_Complutense_de_Madrid.svg/296px-Escudo_de_la_Universidad_Complutense_de_Madrid.svg.png />
 </p>
 
 
