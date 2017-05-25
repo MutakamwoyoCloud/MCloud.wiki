@@ -6,27 +6,44 @@ Este componente es el manejador principal del sistema, realiza las tareas de enc
 ### Process
 función mas importante del componente, esta funcion realiza la descompresion, tratamiento y compresion de todas las peticiones, eliminando los archivos de la carpeta `../received/` una vez han sido utilizados. LLama a un modulo distinto dependiendo del tipo de meticion de informacion que venga marcado en el path del archivo.
 ``` python
-def process(self):
-        petition = self.dequeue()
+def process(self, p = None):
+        petition = self.dequeue() if p is None else p
         names = self.splitPath(petition)
-        list = decompress(names[0], petition)
-        os.remove(petition);
+        try:
+            list = decompress(names[0], petition)
+        except OSError as osE:
+            os.chdir(self.path)
+            shutil.rmtree("../out/"+names[0])
+            self.process(petition)
         listOut = []
         os.mkdir(list['dir']+"/result/")
-        for l in list['listDir']:
-            if names[0].split("_")[1] == "wiki":
-                params = self.wiki.search(l, names[0], list['dir']+"/result/")
-            else if names[0].split("_")[1] == "youtube":
-                print "youtube";
-                #params = self.youtube.search()
-            if params and len(params) > 0:
-                for d in params:
-                    listOut.append(d)
-        compress_file = names[0]+"_out.tar.gz"
-        compress(listOut,list['dir']+"/result/", list['dir']
-                  +"/../"+compress_file)
+        try:
+            for l in list['listDir']:
+                if names[0].split("_")[1] == "wiki":
+                    params = self.wiki.search(l, names[0], list['dir']+"/result/")
+                    if params and len(params) > 0:
+                        for d in params:
+                            listOut.append(d)
+                        compress_file = names[0]+"_out.tar.gz"
+                        compress(listOut,list['dir']+"/result/", list['dir']+"/../"+compress_file)
+                elif names[0].split("_")[1] == "youtube":
+                    self.youtube.search(l, names[0], list['dir']+"/result/", names[0])
+        except OSError as osE:
+            os.chdir(self.path)
+            shutil.rmtree(list['dir'])
+        except Exception as eEx:
+            os.chdir(self.path)
+            shutil.rmtree(list['dir'])
+            time.sleep(15)
+            self.process(petition)
+        except e: 
+            print "cannot get resources, check internet connection!"
+            os.chdir(self.path)
+            shutil.rmtree(list['dir'])
+            time.sleep(15)
+            self.process(petition)
+        os.remove(petition);
         os.chdir(self.path)
-        shutil.rmtree(list['dir'])
 ```
 
 ### Enqueue
