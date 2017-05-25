@@ -1,4 +1,4 @@
-# Vademecum Medicamentos
+## Vademecum Medicamentos
 Este modulo es distinto a los demás, ya que no es una api a la que llamar para que realize las operaciones, sino que necesita ser llamado como un script a través de la llamada **scrapy**.
 Para poder ejecutar este modulo se necesita realizar el siguiente comando: `scrapy runspider <fileSider.p>`, esta llamada activará el sistema y se pondrá a realizar la descarga de los contenidos.
 Como el vademecum es un archivo demasiado grande de medicamentos, se ha optado por descargar letra a letra cada vez que se le llame al script, el numero de la letra se decide a través de un fichero de configuración llamado `config.txt` este fichero contiene únicamente el numero de letra que se debe descargar, aumenta cada vez que se descarga una letra.
@@ -6,8 +6,8 @@ Para realizar la descarga total de los contenidos por nombres, el sistema consta
 * Post
 * MySpider
 
-## Clases
-### MySpider
+### Clases
+#### MySpider
 Esta clase, es la clase principal que realiza la mayor parte de la logica del modulo. Consta de una seccion principal en la que se realizan las lecturas y escrituras del fichero `config.txt` y configura el spider.
 ``` python
 class mySpider(Spider):
@@ -49,7 +49,7 @@ def parse(self, response):
         return items
 ```
 
-### Post
+#### Post
 Esta clase auxiliar del modulo es la encargada de realizar la descarga de los contenidos y almacenarlos en documentos.html, para ello utiliza los datos proporcionados por la funcion `parse` de la clase MySpider. Estos datos son:
 * url: necesaria para la descarga
 * title: nombre del medicamento a descargar, este nombre es el que tomará el documento .hmtl.
@@ -78,7 +78,7 @@ class Post(Item):
         f.close()
 ```
 
-## librerías externas
+### librerías externas
 
 * [Scrapy](https://scrapy.org/)
 * [goslate](https://pypi.python.org/pypi/goslate)
