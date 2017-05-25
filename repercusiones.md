@@ -16,4 +16,6 @@ La idea que se mencionó en la introducción de este documento era llevar Intern
 *  **2. Extensión del servicio al hospital y la zona de la escuela.** Una vez el sistema básico este funcionando correctamente planteamos la posibilidad de extender el servicio de forma inalámbrica por medio de antenas _WiFi_ de gran alcance.
 
 
+## Repercusiones.
 
+### Concurso sofware libre 2017
