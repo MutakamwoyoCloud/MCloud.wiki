@@ -27,12 +27,8 @@ Algunos de los aspectos principales del cliente de MCloud son:
   * En nuestros esquemas se usa el satelite como el medio de conexion de alto coste y bajo rendimiento
 
 
-### Esquema Basico
-
 ***
 ![esquema02](https://github.com/MutakamwoyoCloud/DocsMCloud/blob/master/images/client_scheme.png)
-
-
 
 ***
 
