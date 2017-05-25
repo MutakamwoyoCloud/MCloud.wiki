@@ -1,0 +1,1 @@
+![Esquema_principal](https://github.com/MutakamwoyoCloud/DocsMCloud/blob/master/images/Complete%20system.png)
