@@ -5,7 +5,8 @@
   * [free basics](https://info.internet.org/es/story/free-basics-from-internet-org/)
 
 ## Desarrollo
-### Frontend
+### Client
+#### Frontend
   * [ReactJS](https://facebook.github.io/react/docs/hello-world.html)
   * [nodeJS](https://nodejs.org/es/docs/)
   * [expressJS](http://expressjs.com/es/guide/routing.html)
@@ -14,12 +15,15 @@
   * [react-foundation](https://react.foundation/)
   * [react-router](https://reacttraining.com/react-router/web/guides/quick-start)
 
-### Server
+#### Backend
 ### Provider
   * [scrapy](https://docs.scrapy.org/en/latest/)
   * [wikipedia API](https://pypi.python.org/pypi/wikipedia/)
   * [pytube API](https://github.com/nficano/pytube)
   * [Watchdog API](https://pypi.python.org/pypi/watchdog)
 
+## Imagenes
+
+npm & github: https://www.npmjs.com/package/gitbook-start-ericlucastania
 
 
