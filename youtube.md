@@ -36,7 +36,7 @@ def search(self, name, dir, dirOut, hash):
                     yt.set_filename(links["search"]+"_youtube"+str(self.i+1))
                     self.i += 1
                     video = -1
-                    ext = "";
+                    ext = ""
                     if len(yt.filter(resolution="240p")) > 0 and len(yt.filter("3gp")) > 0:
                         video = yt.get("3gp", "240p")
                         ext = ".3gp"
@@ -48,7 +48,8 @@ def search(self, name, dir, dirOut, hash):
                         self.dirOut = "./youtube/"
                         self.name = links["search"]+"_youtube"+str(self.i+1)+ext
                         self.dirFinish = "../out/"
-                        video.download("./youtube/", on_finish=self.finish)
+                        if not os.path.exists("./youtube/"+links["search"]+"_youtube"+str(self.i+1)+ext):
+                            video.download("./youtube/", on_finish=self.finish)
 ```
 Esta función realiza el siguiente proceso, empieza leyendo el archivo proporcionado, a través de este archivo, consigue todos los términos que debe buscar, posteriormente, a través de la url del sistema de búsqueda de la pagina YouTube, recibimos todas las urls de videos asociadas a los términos de búsqueda. Seleccionamos solo las `num` primeras urls de la búsqueda, esta variable `num` nos la proporciona el usuario en la búsqueda.
 Con todas las urls almacenadas, pasamos a crear objectos del tipo YouTube con cada una de las urls, a través de una sistemas de filtros accedemos a la calidad del video que nosotros buscamos, si no existen las dos calidades de video que nosotros queremos, la función no descargará el video. Por último, almacenaremos los videos en la carpeta indicada.
@@ -58,7 +59,8 @@ Esta función es llamada cuando la descarga ha sido completada, posteriormente r
 ``` python
 def finish(self, path):
         compress_file = self.hash+"_out.tar.gz"
-        compress([self.name],self.dirOut, self.dirFinish+compress_file);
+        compress([self.name],self.dirOut, self.dirFinish+compress_file)
+        os.chdir(self.path)
         os.remove(self.dirOut+self.name)
 ```
 
