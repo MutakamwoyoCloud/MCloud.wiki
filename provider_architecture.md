@@ -1,5 +1,5 @@
 ## Esquema principal
-![](http://i.imgur.com/HVmtCRF.png)
+![](https://github.com/MutakamwoyoCloud/DocsMCloud/blob/master/images/inet_side%20(1).png)
 
 ## Componentes
 ### iside
