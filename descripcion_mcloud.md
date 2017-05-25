@@ -15,10 +15,28 @@ Una vez sabidos los conceptos básicos vamos a enumerar las zonas de nuestro sis
 
 En nuestro sistema, esta sera la zona que no disponga de banda ancha y su población no tenga acceso a internet, en nuestro caso esa zona es el Congo, en ella dispondremos como mínimo de una maquina con acceso a datos de forma satelital de una forma muy lenta con alto coste y a unas horas determinadas del día.
 
+El sistema operativo utilizado sera una distribucion GNU/Linux como Ubuntu, la maquina correra dos procesos para nuestra zona cliente, uno de interfaz grafica que permite a otros clientes conectarse remotamente a la GUI de la aplicacion y el proceso core que ejecutara las distintas acciones necesarias del sistema que corren por debajo (demonio).
+
+Para desarrollar el software de la zona cliente como ya hemos dicho Javascript sera nuestro lenguaje principal, la zona cliente ademas debera de tener algun tipo de conexion exterior por mala que sea, en nuestro caso usamos un satelite que ya se encuentra disponible y dispositivos hardware inalambricos que nos permitan extender una intranet de la capacidad deseada.
 
 #### Zona Proovedor
 
+Esta parte del sistema se instalara en una zona que tenga disponible banda ancha a internet como puede ser ADSL, VDSL o fibra optica, en nuestro caso la zona proovedor se encontrara en una empresa de Madrid con disponibilidad de internet, el despliegue en fase de produccion es recomendable de que se haga en una maquina virtual o container para conseguir una capa de abstraccion portable de esta parte de la aplicacion.
+
+El sistema operativo utilizado sera una distribucion de GNU/Linux como puede ser Debian o Ubuntu, sobre ella correremos un proceso de Python que se encargara de manejar el acceso real a los recursos solicitados por la zona cliente, aunque la zona cliente tenga una mala conexion y solo pueda acceder a internet a determinadas horas del dia, la zona proovedor sin embargo estara activa las 24h y no tendra ninguna restriccion a la hora de acceder al contenido.
+
 #### Protocolo comunicacion
 
+La clave para que funcione nuestro sistema con las dos zonas que acabamos de definir es la comunicacion, en nuestro caso hemos decdido definir una especie de protocolo por encima de FTP y un compresor binario como puede ser tar o gzip para enviar informacion con diferentes tipos de instrucciones:
+1. push
+2. fetch
+3. pull
+4. flush
+
+
+
+***
 
 ![Esquema_principal](https://github.com/MutakamwoyoCloud/DocsMCloud/blob/master/images/Complete%20system.png)
+
+***
