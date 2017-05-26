@@ -2,6 +2,6 @@ Internet, una de las herramientas más populares y de mayor capacidad de comunic
 Uno de los impactos más significativos de Internet es el que tiene sobre la educación, proporciona aprender con libertad, colaborar de forma interactiva con otros usuarios o estudiantes y compartir los recursos. Si a todo esto le añadimos la computación en la nube descubrimos un nuevo mundo de posibilidades. Las plataformas de educación como por ejemplo aulas virtuales para universidades a distancia han facilitado el acceso a la educación a nivel mundial.
 
 Hoy en día tener conexión a Internet se considera igual de necesario que la electricidad o el consumo de agua en nuestras casas.Pero como siempre sucede lo que nosotros damos por sentado y consideramos esencial en nuestro día a día no es así para las personas que viven en países con recursos limitados o subdesarrollados, en los que ni siquiera las necesidades realmente básicas y esenciales como la comida o el agua pueden garantizarse.
-Mutokamwoyo Cloud pretende solventar este problema gracias a estas dos herramientas: Internet y la nube.
+<<Mutokamwoyo Cloud>> pretende solventar esta falta de recursos educativos gracias a estas dos herramientas: Internet y la nube.
 
 #### *Palabras clave*: Cloud Computing, Educación, SaaS, Voluntariado, Proveedor de contenidos, Software Libre(poner maaas no se me ocurren).
