@@ -48,21 +48,11 @@ Las [_SPA_](https://es.wikipedia.org/wiki/Single-page_application) no sólo perm
 * **Principal**: Pantalla principal donde se encuentran los botones iniciales.
 * **Peticiones**: Pantalla de solicitud de una nueva búsqueda en el sistema o al servidor, esta pantalla esta compuesta de dos componentes:
   1. **NameForm**: Panel donde se encuentra el formulario de petición de nuevas búsquedas.
-      * Métodos: 
-          1. `render`: Devuelve el codigo HTML relacionado con el componente.
-          2. `handleSubmit`:Realiza la peticion post de una nueva búsqueda.
-          3. `constructor`: Realiza la creacion de la clase del componente.
-          4. `componentDidMount`: Muestra notificaciones sobre el éxito o fracaso de la solicitud de nuevas peticiones.
-  2. **Table**: Panel que muestra los datos almacenados en el sistema en referencia al elemento que se esta buscando.
-      * Métodos:
-          1. `render`: Devuelve el codigo HTML relacionado con el componente.
-          2. `constructor`: Realiza la creacion de la clase del componente.
-          3. `handleSubmit`: Carga el contenido de la fila seleccionada de la tabla y direcciona a la ventana _Result_. 
-  3. **Result**: Pantalla que muestra el contenido de resultado seleccionado de la tabla.
-      * Métodos:
-          1. `render`: Devuelve el codigo HTML relacionado con el componente.
-          2. `constructor`:  Realiza la creación de la clase del componente.
 
+  2. **Table**: Panel que muestra los datos almacenados en el sistema en referencia al elemento que se esta buscando.
+     
+  3. **Result**: Pantalla que muestra el contenido de resultado seleccionado de la tabla.
+     
 * **Correo**: Pantalla en la que podemos visualizar la bandeja de correos y enviar uno nuevo.
      
   
