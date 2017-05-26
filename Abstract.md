@@ -4,6 +4,6 @@ Internet usage in education has seen tremendous growth, not only because of the 
 
 Nowadays have an Internet connetion is considered as needed as electricity or current water in our homes. However, as always happens, things we take for granted or required, (from our point of view) are not for people who live in underdeveloped and limited resources countries, in witch even the truly and most basic essential needs like food or water can't be granted.
 
-<<Mutokamwoyo Cloud>> tries to solve these lack of education resorces thanks to these two tools: The Internet and Cloud Computing.
+_Mutokamwoyo Cloud_ tries to solve these lack of education resorces thanks to these two tools: The Internet and Cloud Computing.
 
 #### *Keywords*: Cloud Computing, Education, SaaS, Charity, Content Provider, Free Sofware.
