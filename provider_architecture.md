@@ -12,7 +12,7 @@ Este componente es el manejador principal del sistema, realiza las tareas de enc
 Este componente es simplemente un componente de utilidad que nos permite descomprimir y comprimir archivos.
 
 ### wiki
-El modulo wiki nos permite realizar una busqueda sobre el Api `wikipedia` y devuelve los resultados de esa busqueda.
+El modulo wiki nos permite realizar una búsqueda sobre el Api `wikipedia` y devuelve los resultados de esa búsqueda.
 
 ### youtube
 El modulo youtube realiza una búsqueda a través de unas palabras clave, posteriormente realiza la descarga de los videos con esas palabras clave y devuelve los resultados
