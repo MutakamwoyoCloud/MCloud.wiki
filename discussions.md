@@ -2,7 +2,8 @@
 The main goal of this project, as we said in the introduction section of this document, is to provide access to information and be able to carry knowledge to places with limited resources.
 This project will make inhabitants' lifes much easier, in a directly way by using Internet services provided by our system, or in an indirectly way, because doctors and teachers of the area can use it to improve and extend their abilities making their duties more efficient and profitable.
 
-Is essential in our human being condition to have access to information in order to learn, develop know about everything around us. Sadly it is not a privilege for everyone even though nowadays information and internet access are considered as universal rights.
+Is essential in our human being condition to have access to information in order to learn, develop ourselves and know about everything around us. Sadly it is not a privilege for everyone even though nowadays information and internet access are considered as universal rights.
+
 _Mutokamwoyo Cloud_ is a project that tries to offer this privilege to every single person no matter his condition to be able to apply all these knowledge in basic areas in order to improve coexistence and human development.
 
 
