@@ -22,4 +22,4 @@ Todos estos componentes están almacenados en el sistema proveedor con la siguie
 
 ![](https://github.com/MutakamwoyoCloud/DocsMCloud/blob/master/images/directorio_proveedor.png)
 
-Esta estructura tiene en su raíz los archivos y módulos principales que realizan la mayor parte de las tareas del sistema, por otro lado, se encuentran las carpetas de utilidades del sistema (`utils/`), la carpeta de almacenamiento temporaneo de los videos que descargará el modulo de youtube (`youtube/`) y como ultima carpeta se encuentra la carpeta del vademécum que como se comentó anteriormente y se comenta ahora es un módulo con un corportamiento diferente (`vademecum/`).
+Esta estructura tiene en su raíz los archivos y módulos principales que realizan la mayor parte de las tareas del sistema, por otro lado, se encuentran las carpetas de utilidades del sistema (`utils/`), la carpeta de almacenamiento temporaneo de los videos que descargará el modulo de youtube (`youtube/`) y como ultima carpeta se encuentra la carpeta del vademécum que ,como se comentará mas adelante, es un módulo con un comportamiento diferente (`vademecum/`).
