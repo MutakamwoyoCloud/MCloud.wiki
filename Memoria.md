@@ -38,5 +38,6 @@
 ###### [Casos de uso](casos_de_uso)
 ###### [Resultados](resultados)
 ###### [Conclusiones && Repercusiones](repercusiones)
+###### [Conclusion && Discussions](discussions)
 ###### [Bibliografia](bibliografia)
 ###### [Agradecimientos](Agradecimientos)
