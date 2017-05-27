@@ -1,0 +1,18 @@
+## Conclusion.
+The main goal of this project, as we said in the introduction section of this document, is to provide access to information and be able to carry knowledge to places with limited resources.
+This project will make inhabitants' lifes much easier, in a directly way by using Internet services provided by our system, or in an indirectly way, because doctors and teachers of the area can use it to improve and extend their abilities making their duties more efficient and profitable.
+
+Is essential in our human being condition to have access to information in order to learn, develop know about everything around us. Sadly it is not a privilege for everyone even though nowadays information and internet access are considered as universal rights.
+_Mutokamwoyo Cloud_ is a project that tries to offer this privilege to every single person no matter his condition to be able to apply all these knowledge in basic areas in order to improve coexistence and human development.
+
+
+## Future work.
+Be able to carry Internet access to Congo, _Ngandanjika_ village to be more specific, was the main idea of this project.
+Our system creation is just the first step to carry out this purpose, the next phase would be travel to Congo to proceed to the physical implantation and deployment of our system.
+
+*  **1. Implantation on the cyber coffee.** This is the leading piece of our system because it is the place that has the computer and satellite connection.
+
+*  **2. Spreading the service to the hospital and school area.** Once the basic system will be working properly we have in mind the possibility of spread the service in a wireless way by using range extender _WiFi_ antennas.
+
+
+ 
