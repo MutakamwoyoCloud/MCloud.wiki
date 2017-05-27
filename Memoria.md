@@ -14,6 +14,7 @@
          * [NameForm](nameForm)
          * [Table](Table)
        * [Result](result)
+       * [Correo](correo)
      * [Core](core)
        * [Servidor web](rest_web)
        * [Modulo principal](petition_handler)
