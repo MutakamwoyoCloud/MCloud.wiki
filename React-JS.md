@@ -39,6 +39,11 @@ Las [_SPA_](https://es.wikipedia.org/wiki/Single-page_application) no sólo perm
 
 ## Estructura de la aplicación.
 
+La aplicacion corre sobre el puerto 3000, React se encarga de dejarnos una arquitectura que nos permite definir modulos visuales para poder representar la interfaz de la aplicacion.
+
+Su desarrollo es imprescindible ya que es la manera que tiene el usuario de mandar instrucciones al core de MCloud, tiene un diseño muy basico que satisfaga a pantallas de baja resolucion.
+
+
 
 ![architecture](http://i.imgur.com/3fe2Q4k.png)
 
