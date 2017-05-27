@@ -8,26 +8,39 @@ localizacion: ./MCloud/src/core
 
 Clase de la parte backend de la aplicación que se encargará de manejar las peticiones que se van a enviar al otro extremo y comprimirlas en paquetes.
 
+Es el modulo principal del core, se encargara de manejar otros modulos al igual de atender a las peticiones que le pase nuestro servidor.
 
-## Metodos
+## Metodos Principales
 
 ### Constructor
 ```javascript
-function PH(package_size){
+var PH = module.exports = function(package_size){
+
+  this.data = new _model.Data();
+  this.emitter = new events.EventEmitter();
+
+  //console.log(_model);
   this._qoldidx =1;
   this._qnewidx =1;
   this._qstorage={};
 
-  this._i=0;
   this._package_size = package_size;
-  this._petitions = [];
-}
+  this._petitionsObj = {};
+  this._petitionsNum = {};
+
+  this.options = {
+    gzip: true,
+    store: true // Sets the compression method to STORE.
+  };
+};
 ```
 Usado para instanciar un objeto manejador de peticiones.
 El parametro package_size sirve para determinar el tamaño que va a tener en peticiones cada paquete comprimido.
 packa_size = 3 significa que cada paquete va a tener 3 peticiones.
 
 qoldix y qnewidx son indices que nos sirven para saber el estado o el número de elementos de nuestra cola, qstorage será la memoria que guarde las preparadas en la cola preparadas para ser encoladas mientras que _petitions se encargaŕa de tener guardadas en memoria las peticiones hasta que se alcance el número de paquetes deseado.
+
+La relacion del modulo principal con el modulo de almacenamiento es 1:1 por lo tanto sera tambien el encargado de crearlo y su control.
 
 ### Funciones relacionadas a la cola de peticiones
 ```javascript
@@ -65,20 +78,23 @@ Funciones standar de una cola:
 ```javascript
 PH.prototype.add_petition= function(data){
 
-
-  this._petitions[this._i] = data;
-  this._i++;
-
-  if (this._i == this._package_size){
-    var id = tools.generateTimeId();
-    var petitions = this._petitions;
-    create_package(petitions, id);
-    this.enqueue(id);
-    this._i = 0;
+  if (!this._petitionsObj[data.type]){
+    this._petitionsObj[data.type] = [];
+    this._petitionsNum[data.type] = 0;
   }
+
+  this._petitionsObj[data.type][this._petitionsNum[data.type]] = data;
+  this._petitionsNum[data.type]++;
+  console.log(this._petitionsNum[data.type]);
+  console.log(this._package_size);
+  if (this._petitionsNum[data.type] === this._package_size){
+    create_package(this, data.type);
+  }
+};
+
 ```
 
-Esta funcion se encarga de almacenar una petición en memoria y de crear un paquete en caso de que se haya alcanzado package_size, el paquete se encolara para respetar su orden.
+Esta funcion se encarga de almacenar una petición en memoria y de crear un paquete en caso de que se haya alcanzado package_size, el paquete se encolara para respetar su orden y su tipo ya que al ser MCloud un sistema modular de conocimientos podremos tener distintos tipos de peticiones.
 
 ### create_package
 ```javascript
@@ -115,29 +131,74 @@ Función estatica de la clase que se encarga de generar un paquete con el identi
 ### receive_package
 ```javascript
 function receive_package(self){
-  var pull_folder = './pull/';
-  fs.readdir(pull_folder, (err, files) => {
-    files.forEach(file => {
-      decompress(pull_folder+file, pull_folder+'dist_'+file.split("_")[0]).then(files_decompress => {
-        files_decompress.forEach(file_decompress => {
-          var type = file_decompress.path.split("_")[0];
-          var name_search = file_decompress.path.split("_")[1].split(".")[0];
-          var json = require(pull_folder+'dist_'+file.split("_")[0]+"/"+file_decompress.path);
-          var json_insert = {};
-          json_insert["name"] = json["name"];
-          json_insert["data"] = json;
-          self.data.do(_model.op.insert,{}, json_insert, self.emitter, 1);
-          fs.unlinkSync(pull_folder+'dist_'+file.split("_")[0]+"/"+file_decompress.path);
-        });
-        fs.unlinkSync(pull_folder+file);
-      });
+function create_package(self, type){
+
+  self.emitter.on("newPackage", function(id){
+
+    var archive = archiver("tar", {
+      gzip: true,
+      store: true // Sets the compression method to STORE.
     });
+
+    // good practice to catch this error explicitly
+    archive.on("error", function(err) {
+      throw err;
+    });
+
+    var output = fs.createWriteStream(__dirname + "/push/"+id+"_"+type+".tar.gz");
+
+    // listen for all archive data to be written
+    output.on("close", function() {
+
+      console.log(archive.pointer() + " total bytes");
+      console.log("archiver has been finalized and the output file descriptor has closed.");
+    });
+
+    archive.pipe(output);
+
+    self.enqueue(id);
+
+    for (var i = 0, len = self._petitionsObj[type].length; i < len; i++){
+      archive.append(JSON.stringify(self._petitionsObj[type][i]), {name: i+".json"});
+    }
+    archive.finalize();
+    self.reset(type);
   });
+
+self.data.do(_model.op.insert,{}, {ready: false, typePetition: type}, self.emitter);
+
 }
+
 ```
 Función estatica de la clase que se encarga de descomprimir todo lo que se encuentre en la ./pull/ y almacenar todos los json resultantes con los datos en la base de datos. Elimina todos los archivos descargados y descomprimidos cuando estos se han guardado en la base de datos.
 
-## EXAMPLE
+
+### Scheduler
+
+```javascript
+var executeJobTime = "";
+var time = {};
+  time.hour = 22;
+  time.minute = 0;
+var timeFinish = {};
+  timeFinish.hour = 7;
+  timeFinish.minute = 0;
+schedule.scheduleJob(time, function(){
+  ftpw.exec(ftpw.action.push);
+  executeJobTime = setTimeout(function(){
+    ftpw.exec(ftpw.action.pull);
+  }, 1000*60*60);
+});
+schedule.scheduleJob(timeFinish, function(){
+  if(executeJobTime !== ""){
+    clearTimeout(executeJobTime);
+  }
+});
+
+```
+Conjunto privado de objetos y funciones de nuestro modulo principal, se encarga de planificar el horario de comunicacion con el otro extremo del sistema y programar trabajos.
+
+### Prueba de uso
 
 En el siguiente ejemplo vamos a crear un manejador que cree paquetes cada dos peticiones y despues vamos a recorrer un bucle guardando "prueba" en cada peticion.
  
