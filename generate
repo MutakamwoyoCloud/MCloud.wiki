@@ -1,7 +1,8 @@
 #!/bin/bash
 
 
-pandoc -s -o memoria.pdf Portadav2.md\
-            Resumen.md Abstract.md
+pandoc -f markdown_github -t latex -s -o memoria.pdf                                                        \
+                                            Portadav2.md                                                    \
+                                            Resumen.md Abstract.md
 
 
