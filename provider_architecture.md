@@ -15,4 +15,11 @@ Este componente es simplemente un componente de utilidad que nos permite descomp
 El modulo wiki nos permite realizar una busqueda sobre el Api `wikipedia` y devuelve los resultados de esa busqueda.
 
 ### youtube
-El modulo youtube realiza una busqueda a traves de unas palabras clave, posteriormente realiza la descarga de los videos con esas palabras clave y devuelve los resultados
+El modulo youtube realiza una búsqueda a través de unas palabras clave, posteriormente realiza la descarga de los videos con esas palabras clave y devuelve los resultados
+
+## Directorio
+Todos estos componentes están almacenados en el sistema proveedor con la siguiente estructura:
+
+![](https://github.com/MutakamwoyoCloud/DocsMCloud/blob/master/images/directorio_proveedor.png)
+
+Esta estructura tiene en su raíz los archivos y módulos principales que realizan la mayor parte de las tareas del sistema, por otro lado, se encuentran las carpetas de utilidades del sistema (`utils/`), la carpeta de almacenamiento temporaneo de los videos que descargará el modulo de youtube (`youtube/`) y como ultima carpeta se encuentra la carpeta del vademécum que como se comentó anteriormente y se comenta ahora es un módulo con un corportamiento diferente (`vademecum/`).
