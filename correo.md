@@ -57,6 +57,8 @@ render() {
   }
 }
 
+``` 
+
 Podeemos ver al principio de la función como primeramente hace la comprobación de si se ha pulsao o no el boton para enviar un nuevo correo, de ser así muestra el componente _newEmail.js_ en caso contrario, si se ha seleccionado un correo, mostrará su contenido o en su defecto un mensaje de que no se ha seleccionado ninguno.
 
 
