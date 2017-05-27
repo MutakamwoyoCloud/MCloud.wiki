@@ -1,0 +1,7 @@
+#!/bin/bash
+
+
+pandoc -s -o memoria.pdf Portadav2.md\
+            Resumen.md Abstract.md
+
+
