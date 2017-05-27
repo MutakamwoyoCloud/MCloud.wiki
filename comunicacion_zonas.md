@@ -28,11 +28,16 @@ El conjunto de reglas que define nuestro protocolo es el siguiente:
 
 #### Push
 
-Operacion de escritura sobre el proovedor, itera en orden sobre toda las peticiones que se encuentran disponibles y las envia al Proovedor para que este las pueda procesar.
+Operacion de escritura sobre el proovedor, itera en orden sobre toda las peticiones que se encuentran disponibles y las envia al Proovedor para que este las pueda almacenar y posteriormente procesar.
 
 
 #### Fetch
+Operacion que pregunta al proovedor por paquetes listos para descargar, nos asegura mantener el orden de peticiones segun su relevancia a la hora de descargar paquetes.
 
 #### Pull
+Operacion de bajada de datos, nos permite descargar del proovedor los distintos paquetes con toda la informacion necesaria, es necesario realizar antes la operacion fetch para saber que paquetes y en que orden hay que descargar.
+
+#### Flush
+Final de la transaccion MCloud de extremo a extremo, una vez que se ha hecho correctamente el intercambio de paquetes esta accion realiza un borrado de todos las peticiones o paquetes que sobran del protocolo de comunicacion.
 
 ####
