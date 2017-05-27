@@ -98,39 +98,7 @@ Esta funcion se encarga de almacenar una petición en memoria y de crear un paqu
 
 ### create_package
 ```javascript
-function create_package(petitions, id){
-  // create a file to stream archive data to.
-  var output = fs.createWriteStream(__dirname + '/'+id+'.zip');
-  var archive = archiver('zip', {
-      store: true // Sets the compression method to STORE.
-  });
-
-  // listen for all archive data to be written
-  output.on('close', function() {
-    console.log(archive.pointer() + ' total bytes');
-    console.log('archiver has been finalized and the output file descriptor has closed.');
-  });
-
-  // good practice to catch this error explicitly
-  archive.on('error', function(err) {
-    throw err;
-  });
-
-  // pipe archive data to the file
-  archive.pipe(output);
-  for (var i = 0, len = petitions.length; i < len; i++){
-    archive.append(petitions[i], {name: i+'.json'});
-  }
-
-
-  // finalize the archive (ie we are done appending files but streams have to finish yet)
-  archive.finalize();
-```
-Función estatica de la clase que se encarga de generar un paquete con el identificador (id) de la petición pasado por parametros y la referencia a memoria (petitions) donde se encuentren nuestras peticiones almacenadas.
-
-### receive_package
-```javascript
-function receive_package(self){
+//this function create a package and enqueue
 function create_package(self, type){
 
   self.emitter.on("newPackage", function(id){
@@ -145,7 +113,7 @@ function create_package(self, type){
       throw err;
     });
 
-    var output = fs.createWriteStream(__dirname + "/push/"+id+"_"+type+".tar.gz");
+    var output = fs.createWriteStream(...);
 
     // listen for all archive data to be written
     output.on("close", function() {
@@ -159,14 +127,68 @@ function create_package(self, type){
     self.enqueue(id);
 
     for (var i = 0, len = self._petitionsObj[type].length; i < len; i++){
-      archive.append(JSON.stringify(self._petitionsObj[type][i]), {name: i+".json"});
+      archive.append(...);
     }
     archive.finalize();
     self.reset(type);
   });
 
-self.data.do(_model.op.insert,{}, {ready: false, typePetition: type}, self.emitter);
+self.data.do(...);
 
+}
+
+```
+Función estatica de la clase que se encarga de generar un paquete con el identificador (id) de la petición pasado por parametros y la referencia a memoria (petitions) donde se encuentren nuestras peticiones almacenadas.
+
+### receive_package
+```javascript
+function receive_package(self){
+  var pull_folder = pullFolder;
+  var myself = self;
+  fs.readdir(pull_folder, (err, files) => {
+    files.forEach(file => {
+      var typePetition = ...
+      var distFolder = ;...
+      if (typePetition === "youtube"){
+        distFolder = ...
+      }
+      fs.mkdirSync(distFolder);
+      tar.x({
+        file: pull_folder+file,
+        cwd : distFolder
+        }).then(_=> {
+        fs.readdirSync(distFolder).forEach(function(file_decompress,index){
+          var name_search = ...
+          var json_insert = {};
+          console.log(file.split("_")[0]);
+          if(typePetition !== "youtube"){
+            ...
+          } else {
+            ...
+          }
+          if (typePetition === "wiki"){
+            ...
+          } else if (typePetition === "vademecum"){
+            ...
+          }
+        });
+      });
+      self.emitter.on("pulled", function(){
+        fs.appendFile(...) {
+            if(err) {
+                return console.log(err);
+            }
+            console.log("The file was saved!");
+        });
+        if( fs.existsSync(...) ) {
+          deleteFolderRecursive(...);
+          self.data.do(...);
+          console.log(file);
+          fs.unlinkSync(__dirname+"/pull/"+file);
+        }
+      })
+    });
+  });
 }
 
 ```
