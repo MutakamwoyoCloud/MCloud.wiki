@@ -8,7 +8,11 @@ Especificaciones Odroid-XU4:
 Ubuntu 15.4
 82 x 58 x 22 mm approx. (peso: 60 g incluyendo ventilador / 38 g sin ventilador)
 ```
-
+Especificaciones AirFiber Wireless Adapter:
+```
+1.4+ Gbps
+13+ Km
+```
 
 Distinguimos dos etapas para la implementación _Hardware_:
 1. Implantación en el cibercafé: Modelo básico con un solo puesto montado en el cibercafé con todos los servicios disponibles, sin utilizar repetidores ni estar conectado a otro lugar.
