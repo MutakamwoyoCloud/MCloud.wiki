@@ -1,6 +1,15 @@
 ### Componentes Hardware y Presupuesto.
 Debido a las dificultades a las que se tiene que enfrentar el proyecto, como la escasez de electricidad y el bajo presupuesto, optamos por la construcción de la intranet mediante miniordenadores de bajo coste y repetidores tipo Airfiber Wireless.
 
+Especificaciones Odroid-XU4:  
+```
+5V - 4A
+70 MB/s
+Ubuntu 15.4
+82 x 58 x 22 mm approx. (peso: 60 g incluyendo ventilador / 38 g sin ventilador)
+```
+
+
 Distinguimos dos etapas para la implementación _Hardware_:
 1. Implantación en el cibercafé: Modelo básico con un solo puesto montado en el cibercafé con todos los servicios disponibles, sin utilizar repetidores ni estar conectado a otro lugar.
 2. Extensión del servicio: Ampliación de la intranet a más lugares, lo que conllevaría el montaje de más miniordenadores y de repetidores en cada uno de los puestos de la intranet. 
@@ -18,13 +27,7 @@ A continuación presentamos una lista con los componentes _Hardware_ necesarios 
 ![](http://i.imgur.com/w5icv69.png)
            
 
-Especificaciones Odroid-XU4:  
-```
-5V - 4A
-70 MB/s
-Ubuntu 15.4
-82 x 58 x 22 mm approx. (peso: 60 g incluyendo ventilador / 38 g sin ventilador)
-```
+
 
 
 
