@@ -81,7 +81,7 @@ def check_directory(path):
         scheduler.enqueue(path+filename)
         scheduler.process()
 ```
-Esta funcion se ejuta antes del inicio del servidor, solo se dedica a comprobar en el sistema de ficheros si hay algun archivo que no haya podido ser atentido.
+Esta funcion se ejuta antes del inicio del servidor, solo se dedica a comprobar en el sistema de ficheros si hay algun archivo que no haya podido ser atendido.
 
 ##### Documentación complementaria.
 [Documentación](https://pythonhosted.org/watchdog/) sobre la última versión liberada.
