@@ -1,5 +1,11 @@
 ### Componentes Hardware y Presupuesto.
-Debido a las dificutades a las que se tiene que enfrentar el proyecto, como la escasez de electricidad y el bajo presupuesto, 
+Debido a las dificultades a las que se tiene que enfrentar el proyecto, como la escasez de electricidad y el bajo presupuesto, optamos por la construcción de la intranet mediante miniordenadores de bajo coste y repetidores tipo Airfiber Wireless.
+Distinguimos dos etapas para la implementación hardware:
+1. Implantación en el cibercafé: Modelo básico con un solo puesto montado en el cibercafé, sin utilizar repetidores ni estar conectado a otro lugar, con todos los servicios disponibles.
+2. Extensión del servicio: Ampliación de la intranet a más lugares, lo que conllevaría el montaje de más miniordenadores y de repetidores en cada uno de los puestos de la intranet. 
+ 
+
+
 A continuación presentamos una lista con los componentes _Hardware_ necesarios para llevar a cabo este despliegue:
 
 **Implantación en el cibercafé**
@@ -20,8 +26,4 @@ Ubuntu 15.4
 ```
 
 
-Módulos
-
-        
-Dos posibles modelos de Jerarquía
 
