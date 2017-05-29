@@ -11,7 +11,7 @@ A continuación presentamos una lista con los componentes _Hardware_ necesarios 
 ![](http://i.imgur.com/w5icv69.png)
            
 
-Especificaciones:  
+Especificaciones Odroid-XU4:  
 ```
 5V - 4A
 70 MB/s
