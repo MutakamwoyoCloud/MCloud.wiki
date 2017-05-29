@@ -2,7 +2,7 @@
 Debido a las dificultades a las que se tiene que enfrentar el proyecto, como la escasez de electricidad y el bajo presupuesto, optamos por la construcción de la intranet mediante miniordenadores de bajo coste y repetidores tipo Airfiber Wireless.
 
 Distinguimos dos etapas para la implementación hardware:
-1. Implantación en el cibercafé: Modelo básico con un solo puesto montado en el cibercafé, sin utilizar repetidores ni estar conectado a otro lugar, con todos los servicios disponibles.
+1. Implantación en el cibercafé: Modelo básico con un solo puesto montado en el cibercafé con todos los servicios disponibles, sin utilizar repetidores ni estar conectado a otro lugar.
 2. Extensión del servicio: Ampliación de la intranet a más lugares, lo que conllevaría el montaje de más miniordenadores y de repetidores en cada uno de los puestos de la intranet. 
  
 
