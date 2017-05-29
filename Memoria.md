@@ -33,7 +33,7 @@
   * [comunicacion](comunicacion_zonas)
 * [Hardware](hardware)
   * [Material y consideraciones](material)
-  * [Intranet](mats_memoria)
+  * [Intranet](Intranet)
 * [Manual de uso](manual)
 ###### [Casos de uso](casos_de_uso)
 ###### [Resultados](resultados)
