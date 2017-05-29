@@ -27,13 +27,28 @@ Para crear un script sencillo de monitorización de directorio simple necesitare
 
 Iside esta pensado para que sea un servidor de escucha en el sistema de ficheros, el proceso python se dedicara a escuchar en una ruta esperando a recibir nuevos archivos (en nuestro caso peticiones de MCloud), una vez recibe cualquier tipo de cambio en el sistema de ficheros, Watchdog tiene preparados una serie de eventos que podemos utilizar para activar las funcionalidades:
 
+#### Interfaz
+```
+        """
+        event.event_type
+            'modified' | 'created' | 'moved' | 'deleted'
+        event.is_directory
+            True | False
+        event.src_path
+            path/to/observed/file
+```
 
+Watchdog nos deja esta interfaz de eventos para saber lo que ocurre en nuestro sistema de ficheros, como a nosotros nos interesa saber cuando llegan archivos por ftp, el evento usando principalmente sera __created__:
 
 ```python
   def on_created(self, event):
         print event.src_path
         scheduler.enqueue(event.src_path)
 ```
+
+El funcionamiento no podia ser mas simple, on_created nos indica si hay algun archivo nuevo en nuestra carpeta que no estuviera antes, si es asi lo unico que haces es decirle a nuestra clase principal que encole ese archivo para su proceso posterior.
+
+#### Inicio del servidor
 
 ```python
 def start_server(path):
@@ -55,6 +70,8 @@ def start_server(path):
 
 ```
 
+El servidor se basa en un bucle while true que esta constantemente a las escucha con unos observadores de por medio que para estar alerta a cualquier cambio, si hay alguna clase de peticion en la cola se desencolara para procesarla.
+
 ```python
 def check_directory(path):
     print "check_directory"
@@ -62,8 +79,9 @@ def check_directory(path):
     print os.getcwd()
     for filename in os.listdir(path):
         scheduler.enqueue(path+filename)
-scheduler.process()
+        scheduler.process()
 ```
+Esta funcion se ejuta antes del inicio del servidor, solo se dedica a comprobar en el sistema de ficheros si hay algun archivo que no haya podido ser atentido.
 
-### Documentación complementaria.
+##### Documentación complementaria.
 [Documentación](https://pythonhosted.org/watchdog/) sobre la última versión liberada.
