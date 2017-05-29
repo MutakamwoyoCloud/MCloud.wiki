@@ -1,5 +1,5 @@
 ### Componentes Hardware y Presupuesto.
-
+Debido a las dificutades a las que se tiene que enfrentar el proyecto, como la escasez de electricidad y el bajo presupuesto, 
 A continuación presentamos una lista con los componentes _Hardware_ necesarios para llevar a cabo este despliegue:
 
 **Implantación en el cibercafé**
