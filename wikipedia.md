@@ -13,7 +13,8 @@ def search(self, name, dir, dirOut):
             archivo = archivo.read()
             links = json.loads(archivo)
             wikipedia.set_lang("fr")
-            options = wikipedia.search(links['search'],  results=links['num'], suggestion=True)
+            options = wikipedia.search(links['search'],  
+                        results=links['num'], suggestion=True)
             print options
             params = {}
             nombres = []
