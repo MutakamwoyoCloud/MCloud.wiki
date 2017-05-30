@@ -39,5 +39,3 @@ Operacion de bajada de datos, nos permite descargar del proovedor los distintos 
 
 #### Flush
 Final de la transaccion MCloud de extremo a extremo, una vez que se ha hecho correctamente el intercambio de paquetes esta accion realiza un borrado de todos las peticiones o paquetes que sobran del protocolo de comunicacion.
-
-####
