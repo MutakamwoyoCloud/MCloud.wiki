@@ -6,6 +6,7 @@ perspectiva de los usuarios y cuales son las acciones que los usuarios pueden re
 
 ## Usuario
 Este perfil de usuario es que realizará las acciones principales con la aplicación, estas acciones se muestran en el siguiente modelo.
+
 ### Modelo
 ![](http://i.imgur.com/CvVnuX3.png)
 
