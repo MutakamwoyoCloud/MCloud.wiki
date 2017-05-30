@@ -28,7 +28,7 @@ Algunos de los aspectos principales del cliente de MCloud son:
 
 
 ***
-![esquema02](DocsMCloud/blob/master/images/client_scheme.png)
+![esquema02](DocsMCloud/images/client_scheme.png)
 
 ***
 
