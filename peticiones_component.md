@@ -160,10 +160,14 @@ Este método se encarga de recoger los datos introducidos en el formulario y uti
       numAndSearch =  <Row className="search">
                         <Column small={5} large={3}>
                           <label>{"Numero de coincidencias"}</label>
-                          <input placeholder="3" ref="number" type="number"/>
+                          <input placeholder="3" 
+                                 ref="number" 
+                                 type="number"/>
                         </Column>
                         <Column small={2} large={3}>
-                          <Button type="submit"><Send size={Sizes.small} /></Button>
+                          <Button type="submit">
+                                 <Send size={Sizes.small} />
+                          </Button>
                           <NotificationSystem ref="notificationSystem" />
                         </Column>
                       </Row>;
