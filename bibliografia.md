@@ -1,8 +1,12 @@
 # Bibliografía
 
 ## Estado del arte:
-  * [wikipedia - free basics](https://es.wikipedia.org/wiki/Free_Basics_by_Facebook)
-  * [free basics](https://info.internet.org/es/story/free-basics-from-internet-org/)
+  * [Free Basics by Facebook - Wikipedia](https://es.wikipedia.org/wiki/Free_Basics_by_Facebook):
+    * Free Basics by Facebook. Eswikipediaorg. 2016. Available at: 
+       
+  * [Free Basics de Facebook – Spanish](https://info.internet.org/es/story/free-basics-from-internet-org/):      
+    * Free Basics De Facebook – Spanish". Spanish. N. p., 2015.
+       
 
 ## Desarrollo
 ### Client
