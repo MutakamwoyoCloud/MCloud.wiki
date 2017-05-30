@@ -1,7 +1,7 @@
 ## Comunicacion
 
 #### Abstraccion de FTP
-![](https://serv3.raiolanetworks.es/wp-content/uploads/filezillamanual1.jpg)
+![](http://asir.maristak.com/wp-content/uploads/2016/12/unnamed.png)
 
 Ninguno de las dos zonas serviría para nada si no diseñamos un protocolo de comunicación para poder mantener el flujo de funcionamiento de MCloud.
 
