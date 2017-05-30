@@ -2,7 +2,7 @@
 
 Como ya hemos comentado el cliente esta montado sobre Frameworks Javascript (explicaremos mas detalladamente las distintas partes de la zona cliente mas adelante), el siguiente diagrama nos muestra de forma general como funciona el flujo de llamadas y los distintos componentes que lo forman:
 
-![esquema_cliente_soft](https://github.com/MutakamwoyoCloud/DocsMCloud/blob/master/images/client_soft_architecture.png)
+![esquema_cliente_soft](DocsMCloud/images/client_soft_architecture.png)
 
 En este esquema podemos apreciar:
 
