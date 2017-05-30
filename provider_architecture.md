@@ -1,3 +1,4 @@
+
 ## Esquema principal
 ![](DocsMCloud/images/inet_side%20(1).png)
 
@@ -11,10 +12,10 @@ Este componente es el manejador principal del sistema, realiza las tareas de enc
 ### utils
 Este componente es simplemente un componente de utilidad que nos permite descomprimir y comprimir archivos.
 
-### wiki
-El modulo wiki nos permite realizar una búsqueda sobre el Api `wikipedia` y devuelve los resultados de esa búsqueda.
+### Wikipedia
+El modulo wiki nos permite realizar una búsqueda sobre el API `wikipedia` y devuelve los resultados de esa búsqueda.
 
-### youtube
+### Youtube
 El modulo youtube realiza una búsqueda a través de unas palabras clave, posteriormente realiza la descarga de los videos con esas palabras clave y devuelve los resultados
 
 ## Directorio
@@ -22,4 +23,4 @@ Todos estos componentes están almacenados en el sistema proveedor con la siguie
 
 ![](DocsMCloud/images/directorio_proveedor.png)
 
-Esta estructura tiene en su raíz los archivos y módulos principales que realizan la mayor parte de las tareas del sistema, por otro lado, se encuentran las carpetas de utilidades del sistema (`utils/`), la carpeta de almacenamiento temporaneo de los videos que descargará el modulo de youtube (`youtube/`) y como ultima carpeta se encuentra la carpeta del vademécum que ,como se comentará mas adelante, es un módulo con un comportamiento diferente (`vademecum/`).
+Esta estructura tiene en su raíz los archivos y módulos principales que realizan la mayor parte de las tareas del sistema, por otro lado, se encuentran las carpetas de utilidades del sistema (`utils/`), la carpeta de almacenamiento temporáneo de los videos que descargará el modulo de youtube (`youtube/`) y como ultima carpeta se encuentra la carpeta del vademécum que ,como se comentará mas adelante, es un módulo con un comportamiento diferente (`vademecum/`).
