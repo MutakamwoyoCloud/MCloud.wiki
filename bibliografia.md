@@ -3,12 +3,10 @@
 ## Estado del arte:
   * [Free Basics by Facebook - Wikipedia](https://es.wikipedia.org/wiki/Free_Basics_by_Facebook):
     * En texto: [1]
-    * 2016
-       
+    * 2016   
   * [Free Basics de Facebook – Spanish](https://info.internet.org/es/story/free-basics-from-internet-org/):      
     * En texto: [2] 
-    * 2015
-       
+    * 2015  
 
 ## Desarrollo
 ### Client
