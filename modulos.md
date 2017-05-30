@@ -1,7 +1,7 @@
 ## Módulos
 Estos son los modulos que actualmente proveen de información al sistema.
 
-### [Wikipedia](memoria_principal.pdf#Wikipedia)
+### [Wikipedia](memoria_principal.pdf#Modulo_Wikipedia)
 Este es uno de los módulos de acceso a contenidos que tiene el sistema, en concreto, este modulo permite la descarga de información de la wikipedia, en nuestro caso, debido a las necesidades del proyecto, el modulo esta configurado para realizar las descargas de información en Francés.
 
 ### [Youtube](#youtube)
