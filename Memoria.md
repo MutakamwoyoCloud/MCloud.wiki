@@ -23,7 +23,7 @@
   * [zona proovedor](zona_provider)
      * [Arquitectura basica](provider_architecture)
      * [Modelo de ejecución](execution_flow)
-     * [Iside](Watchdog)
+     * [Iside](Iside)
      * [Manejador](scheduler)
      * [Modulos](modulos)
        * [Modulo Wikipedia](wikipedia)
