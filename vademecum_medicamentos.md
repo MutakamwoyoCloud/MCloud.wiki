@@ -67,11 +67,11 @@ class Post(Item):
         #div = gs.translate(str(div), 'fr')
         f = open("./vademecum/resultsMedicamentos/"+title[1] +".html", 'w')
         f.write("<!DOCTYPE html>\
-           <html>\
-           <head>\
-           <meta http-equiv='Content-Type' content='text/html; charset=utf-8'/>\
-           </head>\
-           <body>")
+          <html>\
+          <head>\
+          <meta http-equiv='Content-Type' content='text/html; charset=utf-8'/>\
+          </head>\
+          <body>")
         f.write(str(div))
         f.write("</body>\
             </html>")
