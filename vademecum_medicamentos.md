@@ -1,3 +1,4 @@
+
 ## Vademecum Medicamentos
 Este modulo es distinto a los demás, ya que no es una api a la que llamar para que realize las operaciones, sino que necesita ser llamado como un script a través de la llamada **scrapy**.
 Para poder ejecutar este modulo se necesita realizar el siguiente comando: `scrapy runspider <fileSider.p>`, esta llamada activará el sistema y se pondrá a realizar la descarga de los contenidos.
