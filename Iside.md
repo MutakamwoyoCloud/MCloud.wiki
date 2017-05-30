@@ -1,9 +1,9 @@
 
 ## Iside server
 
-La clase iside es una de las mas importantes de la zona proovedor de MCloud, en ella esta el punto de entrada de el programa que se encargara de estar escuchando a posibles eventos del protocolo de comunicaciones de Mcloud.
+La clase iside es una de las mas importantes de la zona proveedor de MCloud, en ella esta el punto de entrada de el programa que se encargara de estar escuchando a posibles eventos del protocolo de comunicaciones de Mcloud.
 
-Para poder crear esta especie de servidor, hemos utilizado una libreria llamado Watchdog.
+Para poder crear esta especie de servidor, hemos utilizado una librería llamado Watchdog.
 
 ### Script WatchDog con Python.
 
@@ -12,7 +12,7 @@ Watchdog es un API de Python y una utilidad de Shell para monitorizar los evento
 
 
 ### Como utilizarlo
-Para crear un script sencillo de monitorización de directorio simple necesitaremos:
+Para crear un script sencillo de motorización de directorio simple necesitaremos:
 
 * Crear un instancia de la clase watchdog.observers.Observer para monitorizar cualquier cambio.
 * Implementar una subclase de watchdog.events.FileSystemEventHandler o utilizar una ya implementada como      [watchdog.events.LoggingEventHandler](https://pythonhosted.org/watchdog/api.html#watchdog.events.LoggingEventHandler).
@@ -47,7 +47,7 @@ Watchdog nos deja esta interfaz de eventos para saber lo que ocurre en nuestro s
         scheduler.enqueue(event.src_path)
 ```
 
-El funcionamiento no podia ser mas simple, on_created nos indica si hay algun archivo nuevo en nuestra carpeta que no estuviera antes, si es asi lo unico que haces es decirle a nuestra clase principal que encole ese archivo para su proceso posterior.
+El funcionamiento no podía ser mas simple, on_created nos indica si hay algún archivo nuevo en nuestra carpeta que no estuviera antes, si es así lo único que haces es decirle a nuestra clase principal que encole ese archivo para su proceso posterior.
 
 #### Inicio del servidor
 
@@ -71,7 +71,7 @@ def start_server(path):
 
 ```
 
-El servidor se basa en un bucle while true que esta constantemente a las escucha con unos observadores de por medio que para estar alerta a cualquier cambio, si hay alguna clase de peticion en la cola se desencolara para procesarla.
+El servidor se basa en un bucle while true que esta constantemente a las escucha con unos observadores de por medio que para estar alerta a cualquier cambio, si hay alguna clase de petición en la cola se desencolara para procesarla.
 
 ```python
 def check_directory(path):
@@ -82,7 +82,7 @@ def check_directory(path):
         scheduler.enqueue(path+filename)
         scheduler.process()
 ```
-Esta funcion se ejuta antes del inicio del servidor, solo se dedica a comprobar en el sistema de ficheros si hay algun archivo que no haya podido ser atendido.
+Esta función se ejecuta antes del inicio del servidor, solo se dedica a comprobar en el sistema de ficheros si hay algún archivo que no haya podido ser atendido.
 
 ##### Documentación complementaria.
 [Documentación](https://pythonhosted.org/watchdog/) sobre la última versión liberada.
