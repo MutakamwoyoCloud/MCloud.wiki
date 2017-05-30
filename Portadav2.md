@@ -4,9 +4,9 @@ Juan Jose Montiel Cano
 <p align="center">
 Sergio Alfonso Semedi Barranco
 <p align="center">
-Alba Maria Montero Monte
+Alba María Montero Monte
 <p align="center">
-Adrian Martinez Jimenez 
+Adrián Martínez Jiménez 
 
 .![UCM](https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Escudo_de_la_Universidad_Complutense_de_Madrid.svg/296px-Escudo_de_la_Universidad_Complutense_de_Madrid.svg.png)
 
