@@ -6,4 +6,14 @@ Uno de los impactos más significativos de Internet es el que tiene sobre la edu
 Hoy en día tener conexión a Internet se considera igual de necesario que la electricidad o el consumo de agua en nuestras casas.Pero como siempre sucede lo que nosotros damos por sentado y consideramos esencial en nuestro día a día no es así para las personas que viven en países con recursos limitados o subdesarrollados, en los que ni siquiera las necesidades realmente básicas y esenciales como la comida o el agua pueden garantizarse.
 _Mutokamwoyo Cloud_ pretende solventar esta falta de recursos educativos gracias a estas dos herramientas: Internet y la nube.
 
-#### *Palabras clave*: Cloud Computing, Educación, SaaS, Voluntariado, Software Libre, Service Provider, client ,server, ASP.
+#### *Palabras clave*: 
+
+* Computación en la nube
+* Educación
+* SaaS (Software como servicio)
+* Voluntariado
+* Software Libre
+* Proveedor de servicios
+* Cliente
+* Servidor
+* ASP
