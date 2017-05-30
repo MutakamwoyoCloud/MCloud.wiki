@@ -41,6 +41,6 @@ El componente se crea y recibe una array con los datos que deberá mostrar en su
 Este método render simplemente muestra el título del contenido que se está visualizando y a continuación el desarrollo del mismo.
 En la figura xxx se refleja la vista del componente, siguiendo con el ejemplo de la figura xxx del componente peticiones donde se mostraba una tabla con los resultados de la búsqueda.
 
-![](https://github.com/MutakamwoyoCloud/DocsMCloud/blob/master/images/react/resultado_wiki.png?raw=true)
+![](DocsMCloud/images/react/resultado_wiki.png)
 
  
