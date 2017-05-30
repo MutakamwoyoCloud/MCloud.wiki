@@ -32,7 +32,8 @@ render() {
                                 subject={mail.subject}
                                 emailContent={mail.body} />;
       } else {
-        selected_email = <div className="none-selected alert alert-warning" role="alert">
+        selected_email = <div className="none-selected alert alert-warning" 
+                              role="alert">
                             <span>No {this.props.text} selected.</span>
                          </div>
         }
@@ -42,7 +43,9 @@ render() {
       <div className="inbox">
       <div className="row">
         <div className="col-md-4">
-          <Button type="submit" onClick={this.handleNewMail}>Nuevo correo</Button>
+          <Button type="submit" onClick={this.handleNewMail}>
+                    Nuevo correo
+          </Button>
         </div>
         <div>
         <EmailList emails={this.emails}
