@@ -8,4 +8,14 @@ Nowadays have an Internet connetion is considered as needed as electricity or cu
 
 _Mutokamwoyo Cloud_ tries to solve these lack of education resorces thanks to these two tools: The Internet and Cloud Computing.
 
-#### *Keywords*: Cloud Computing, Education, SaaS, Charity, Content Provider, Free Sofware.
+#### *Keywords*:
+
+* Cloud Computing
+* Education
+* SaaS (Software as a Service)
+* Charity
+* Content Provider
+* Free Sofware
+* Client
+* Server
+* ASP
