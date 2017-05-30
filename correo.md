@@ -1,7 +1,7 @@
 A diferencia del resto, el módulo de correos tiene su propia pantalla principal, un componente específico ya que el tratamiento y el tipo de datos en nada se asemeja con el resto. Este componente no es más que un visualizador de la bandeja de entrada de correo, que nos permite realizar las gestiones básicas, leer los emails recibidos y enviar uno nuevo. 
 Si bien la funcionalidad no parece muy compleja si lo es por otra parte su diseño, ya que este componente aprovecha al máximo los fundamentos de ReactJs en cuanto a componentes se refiere. Sin entrar en demasiado detalle, en la figura xxx podremos ver difirenciados los distintos componentes que lo forman.
 
-![Correo1](DocsMCloud/images/Correo1.jpg)
+![](DocsMCloud/images/Correo1.jpg)
 
 En esta figura podemos visualizar la bandeja de entrada junto con el contenido del correo que se ha seleccionado de la tabla que contiene todos los correos recibidos. 
 
