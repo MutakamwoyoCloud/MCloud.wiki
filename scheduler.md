@@ -20,14 +20,17 @@ def process(self, p = None):
         try:
             for l in list['listDir']:
                 if names[0].split("_")[1] == "wiki":
-                    params = self.wiki.search(l, names[0], list['dir']+"/result/")
+                    params = self.wiki.search(l, names[0], 
+                                list['dir']+"/result/")
                     if params and len(params) > 0:
                         for d in params:
                             listOut.append(d)
                         compress_file = names[0]+"_out.tar.gz"
-                        compress(listOut,list['dir']+"/result/", list['dir']+"/../"+compress_file)
+                        compress(listOut,list['dir']+"/result/", 
+                           list['dir']+"/../"+compress_file)
                 elif names[0].split("_")[1] == "youtube":
-                    self.youtube.search(l, names[0], list['dir']+"/result/", names[0])
+                    self.youtube.search(l, names[0], 
+                       list['dir']+"/result/", names[0])
         except OSError as osE:
             os.chdir(self.path)
             shutil.rmtree(list['dir'])
