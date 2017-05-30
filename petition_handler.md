@@ -117,9 +117,6 @@ function create_package(self, type){
 
     // listen for all archive data to be written
     output.on("close", function() {
-
-      console.log(archive.pointer() + " total bytes");
-      console.log("archiver has been finalized and the output file descriptor has closed.");
     });
 
     archive.pipe(output);
