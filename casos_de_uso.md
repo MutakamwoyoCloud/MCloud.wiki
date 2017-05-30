@@ -1,3 +1,4 @@
+
 # Casos de uso
 
 El modelo de casos de uso especifica la funcionalidad que el sistema debe ofrecer desde la
