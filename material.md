@@ -15,13 +15,13 @@ Especificaciones AirFiber Wireless Adapter:
 1.4+ Gbps
 13+ Km
 ```
+ 
+A la hora de construir cada uno de los servidores utilizaremos 4 Odroid-XU4 por cada uno, de tal manera que cada Odroid se encargue de diferentes módulos del sistema. 
+
 
 Distinguimos dos etapas para la implementación _Hardware_:
 1. Implantación en el cibercafé: Modelo básico con un solo puesto montado en el cibercafé con todos los servicios disponibles, sin utilizar repetidores ni estar conectado a otro lugar.
 2. Extensión del servicio: Ampliación de la intranet a más lugares, lo que conllevaría el montaje de más miniordenadores y de repetidores en cada uno de los puestos de la intranet. 
- 
-
-
 A continuación presentamos una lista con los componentes _Hardware_ necesarios para llevar a cabo este despliegue:
 
 **Implantación en el cibercafé**
