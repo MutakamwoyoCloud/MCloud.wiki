@@ -72,7 +72,9 @@ Este método es el encargado de indicar si hay datos relacionados con los parám
         <form onSubmit={this.handleSubmit}>
         <Row>
           <Col sm={10} large={8}>
-            <h1 className="texto_principal_peticiones App-header">{this.name}</h1>
+            <h1 className="texto_principal_peticiones App-header">
+                   {this.name}
+            </h1>
           </Col>
         </Row>
         </form>
@@ -80,7 +82,10 @@ Este método es el encargado de indicar si hay datos relacionados con los parám
           <div className="search">
             <fieldset>
               <legend><h3>{"Nueva Peticion"}</h3></legend>
-              <NameForm Change={this.handleChange} solicitaDatos={this.solicitaDatos} that={this.thisPrincipal} name={this.name}/>
+              <NameForm Change={this.handleChange} 
+                        solicitaDatos={this.solicitaDatos} 
+                        that={this.thisPrincipal} 
+                        name={this.name}/>
             </fieldset>
           </div>
           <div className="search">
@@ -169,7 +174,12 @@ Este método se encarga de recoger los datos introducidos en el formulario y uti
        <form onSubmit={this.handleSubmit}>
         <Row className="search">
           <Column small={12} large={12}>
-            <label>search:</label> <input placeholder={"introduce la busqueda"} onChange={this.props.Change} ref="search" type="text"/>
+            <label>search:</label> 
+            <input 
+                  placeholder={"introduce la busqueda"} 
+                  onChange={this.props.Change} 
+                  ref="search" 
+                  type="text"/>
           </Column>
         </Row>
         {numAndSearch}
@@ -229,7 +239,9 @@ Cuando seleccionamos una fila de la tabla, se llama a esta función que nos trae
     var length = 10;
     var that = this;
     if(this.rows){
-      var rows = Object.keys(this.rows).map(function (key) { return that.rows[key]; });
+      var rows = Object.keys(this.rows).map(function (key) { 
+          return that.rows[key]; 
+      });
       length = this.rows.length;
       return(
         <Table
@@ -248,7 +260,10 @@ Cuando seleccionamos una fila de la tabla, se llama a esta función que nos trae
           <Column
             header={<Cell>{"leer"}</Cell>}
             cell={({rowIndex, ...props}) => (
-              <Button id={rows[rowIndex]["name"]} onClick={this.handleSubmit}>Read</Button>
+              <Button id={rows[rowIndex]["name"]} 
+                     onClick={this.handleSubmit}>
+                 Read
+              </Button>
             )}
             width={600}
             fixed={true}
