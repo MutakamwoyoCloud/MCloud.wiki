@@ -1,5 +1,5 @@
 ## Esquema principal
-![](https://github.com/MutakamwoyoCloud/DocsMCloud/blob/master/images/inet_side%20(1).png)
+![](DocsMCloud/images/inet_side%20(1).png)
 
 ## Componentes
 ### iside
@@ -20,6 +20,6 @@ El modulo youtube realiza una búsqueda a través de unas palabras clave, poster
 ## Directorio
 Todos estos componentes están almacenados en el sistema proveedor con la siguiente estructura:
 
-![](https://github.com/MutakamwoyoCloud/DocsMCloud/blob/master/images/directorio_proveedor.png)
+![](DocsMCloud/images/directorio_proveedor.png)
 
 Esta estructura tiene en su raíz los archivos y módulos principales que realizan la mayor parte de las tareas del sistema, por otro lado, se encuentran las carpetas de utilidades del sistema (`utils/`), la carpeta de almacenamiento temporaneo de los videos que descargará el modulo de youtube (`youtube/`) y como ultima carpeta se encuentra la carpeta del vademécum que ,como se comentará mas adelante, es un módulo con un comportamiento diferente (`vademecum/`).
