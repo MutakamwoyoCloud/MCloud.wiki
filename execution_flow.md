@@ -1,3 +1,4 @@
+
 ## Diagrama de ejecución principal
 ![](http://i.imgur.com/BUn9ZM1.png)
 
