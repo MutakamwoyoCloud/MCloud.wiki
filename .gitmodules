@@ -1,0 +1,3 @@
+[submodule "DocsMCloud"]
+	path = DocsMCloud
+	url = https://github.com/MutakamwoyoCloud/DocsMCloud.git

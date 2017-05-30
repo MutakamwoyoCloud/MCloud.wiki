@@ -37,6 +37,6 @@ La clave para que funcione nuestro sistema con las dos zonas que acabamos de def
 
 ***
 
-![Esquema_principal](https://github.com/MutakamwoyoCloud/DocsMCloud/blob/master/images/Complete%20system.png)
+![Esquema_principal](DocsMCloud/images/Complete system.png)
 
 ***

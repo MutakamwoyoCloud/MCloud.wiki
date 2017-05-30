@@ -3,6 +3,15 @@
 
 pandoc -f markdown_github -t latex -s -o memoria.pdf                                                        \
                                             Portadav2.md                                                    \
-                                            Resumen.md Abstract.md
+                                            Agradecimientos.md                                              \
+                                            Resumen.md Abstract.md                                          \
+                                            motivacion_introduccion.md                                      \
+                                            estado_del_arte.md                                              \
+                                            descripcion_mcloud.md                                           \
+                                                
+                                                    
+                                             
+
+                                            
 
 
