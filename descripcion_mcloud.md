@@ -2,22 +2,22 @@
 
 Con Mutokamwoyo Cloud pretendemos llevar a cabo un proyecto basado en el nuevo y famoso paradigma de Cloud Computing que sea capaz de hacer llegar recursos necesarios en sitios donde seria imposible conseguirlos de otra manera.
 
-Para poder llevar a cabo este proyecto hemos tenido que separar el proyecto en varias zonas, separadas geográficamente con un rol que interpretar en nuestro sistema Cloud y diseñar un protocolo de comunicaciones para ese sistema que nos sea valido.
+Para poder llevar a cabo este proyecto hemos tenido que separar el proyecto en varias zonas, separadas geográficamente con un rol que interpretar en nuestro sistema Cloud y diseñar un protocolo de comunicaciones para ese sistema que nos sea válido.
 
-Es importante añadir que además de separar las distintas zonas del sistema Mutokamwoyo Cloud tambien planifica el diseño hardware y la arquitectura básica de la red donde se implementara por lo que el trabajo del proyecto a su vez tiene dos partes:
+Es importante añadir que además de separar las distintas zonas del sistema Mutokamwoyo Cloud también planifica el diseño hardware y la arquitectura básica de la red donde se implementara por lo que el trabajo del proyecto a su vez tiene dos partes:
 
-* **Software:** El sistema operativo y el código de la aplicación que interactuara con las distintas zonas y la definicion del protocolo de comunicación.
-* **Hardware:** Maquinas, servidores que hostearan el sistema operativo junto con el código ya mencionado, además de los dispositivos necesarios para que sea posible la comunicación entre las zonas.
+* **Software:** El sistema operativo y el código de la aplicación que realizará la interacción con las distintas zonas y la definición del protocolo de comunicación.
+* **Hardware:** Maquinas, servidores que harán de host del sistema operativo junto con el código ya mencionado, además de los dispositivos necesarios para que sea posible la comunicación entre las zonas.
 
-Una vez sabidos los conceptos básicos vamos a enumerar las zonas de nuestro sistema Cloud:
+Una vez sabidos los conceptos básicos vamos a enumerar las zonas de nuestro sistema Cloud como podemos ver en la _figura [1]_:
 
 #### Zona cliente
 
-En nuestro sistema, esta sera la zona que no disponga de banda ancha y su población no tenga acceso a internet, en nuestro caso esa zona es el Congo, en ella dispondremos como mínimo de una maquina con acceso a datos de forma satelital de una forma muy lenta con alto coste y a unas horas determinadas del día.
+En nuestro sistema, esta sera la zona que no disponga de banda ancha y su población no tenga acceso a internet, en nuestro caso esa zona es el Congo, en ella dispondremos como mínimo de una maquina con acceso a datos a través del satélite de una forma muy lenta con alto coste y a unas horas determinadas del día.
 
-El sistema operativo utilizado sera una distribucion GNU/Linux como Ubuntu, la maquina correra dos procesos para nuestra zona cliente, uno de interfaz grafica que permite a otros clientes conectarse remotamente a la GUI de la aplicacion y el proceso core que ejecutara las distintas acciones necesarias del sistema que corren por debajo (demonio).
+El sistema operativo utilizado sera una distribución GNU/Linux como Ubuntu, la maquina correrá dos procesos para nuestra zona cliente, uno de interfaz gráfica que permite a otros clientes conectarse remotamente a la GUI de la aplicación y el proceso core que ejecutara las distintas acciones necesarias del sistema que corren por debajo (demonio).
 
-Para desarrollar el software de la zona cliente como ya hemos dicho Javascript sera nuestro lenguaje principal, la zona cliente ademas debera de tener algun tipo de conexion exterior por mala que sea, en nuestro caso usamos un satelite que ya se encuentra disponible y dispositivos hardware inalambricos que nos permitan extender una intranet de la capacidad deseada.
+Para desarrollar el software de la zona cliente como ya hemos dicho Javascript sera nuestro lenguaje principal, la zona cliente ademas deberá de tener algún tipo de conexión exterior por mala que sea, en nuestro caso usamos un satélite que ya se encuentra disponible y dispositivos hardware inalámbricos que nos permitan extender una intranet de la capacidad deseada.
 
 #### Zona Proovedor
 
@@ -38,5 +38,5 @@ La clave para que funcione nuestro sistema con las dos zonas que acabamos de def
 ***
 
 ![Esquema_principal](DocsMCloud/images/Complete system.png)
-
+<p class="footer_image">Figura 1</p>
 ***
