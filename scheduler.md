@@ -5,7 +5,7 @@ Este componente es el manejador principal del sistema, realiza las tareas de enc
 
 ### Funciones
 #### Process
-función mas importante del componente, esta funcion realiza la descompresion, tratamiento y compresion de todas las peticiones, eliminando los archivos de la carpeta `../received/` una vez han sido utilizados. LLama a un modulo distinto dependiendo del tipo de meticion de informacion que venga marcado en el path del archivo.
+función mas importante del componente, esta función realiza la descompresión, tratamiento y compresión de todas las peticiones, eliminando los archivos de la carpeta `../received/` una vez han sido utilizados. Llama a un modulo distinto dependiendo del tipo de petición de información que venga marcado en el path del archivo.
 ``` python
 def process(self, p = None):
         petition = self.dequeue() if p is None else p
@@ -21,17 +21,14 @@ def process(self, p = None):
         try:
             for l in list['listDir']:
                 if names[0].split("_")[1] == "wiki":
-                    params = self.wiki.search(l, names[0], 
-                                list['dir']+"/result/")
+                    params = self.wiki.search(...)
                     if params and len(params) > 0:
                         for d in params:
                             listOut.append(d)
                         compress_file = names[0]+"_out.tar.gz"
-                        compress(listOut,list['dir']+"/result/", 
-                           list['dir']+"/../"+compress_file)
+                        compress(...)
                 elif names[0].split("_")[1] == "youtube":
-                    self.youtube.search(l, names[0], 
-                       list['dir']+"/result/", names[0])
+                    self.youtube.search(...)
         except OSError as osE:
             os.chdir(self.path)
             shutil.rmtree(list['dir'])
@@ -53,7 +50,9 @@ def process(self, p = None):
 
 #### Enqueue
 Encola la petición en el array de peticiones, si el archivo es de eliminación (remove) llama a la eliminación de archivos.
+
 **parámetros entrada**:
+
 * petition: peticion que se va a encolar en el sistema.
 ``` python
     def enqueue(self, petition):
@@ -61,7 +60,9 @@ Encola la petición en el array de peticiones, si el archivo es de eliminación 
 
 #### Dequeue
 Desencola la ultima petición almacenada en el array de peticiones.
+
 **parámetros salida**:
+
 * petition: petición desencolada.
 ``` python
     def dequeue(self):
@@ -69,9 +70,13 @@ Desencola la ultima petición almacenada en el array de peticiones.
 
 #### Split Path
 recibe un path de petición y realiza las acciones necesarias para devolver únicamente la información importante del path de la petición.
+
 **parámetros entrada**:
+
 * petition: petición a tratar.
+
 **parámetros salida**:
+
 * names[]: array de strings de la petición tratada.
 ``` python
     def splitPath(self,petition):
@@ -79,7 +84,9 @@ recibe un path de petición y realiza las acciones necesarias para devolver úni
 
 #### Remove files
 Elimina todos los archivos nombrados en el archivo `remove` de la carpeta `../out/` comprobando siempre que el archivo exista, por ultimo, elimina el archivo `remove` de la carpeta `../received/`.
+
 **parámetros entrada**:
+
 * petition: petición a eliminar.
 ``` python
     def remove_files(self, petition):
@@ -87,7 +94,9 @@ Elimina todos los archivos nombrados en el archivo `remove` de la carpeta `../ou
 
 #### Is Empty
 devuelve True si la lista de peticiones no tiene ningún elemento.
+
 **parámetros salida**:
+
 * Boolean: booleano de lista vacía
 ``` python
     def isEmpty(self):
@@ -95,20 +104,28 @@ devuelve True si la lista de peticiones no tiene ningún elemento.
 
 #### Insert Order List Petition
 realiza una inserción en la lista de forma ordenada, esta ordenación depende del tipo de modulo al que vaya destinado, estos módulos tienen una prioridad, la Wikipedia es el modulo que mas prioridad tiene, seguido del vademécum y por ultimo el modulo youtube.
+
 **parámetros entrada**:
+
 * num: numero de prioridad de la petición.
 * petition: petición a insertar en orden.
+
 ``` python
     def insertOrderListPetition(self, num, petition):
 ```
 
 #### Call Thread
 Esta función crea un thread y le manda a ejecutar un comando enviado por el parámetro popenArgs, la llamada `subprocess.call(popenArgs)` se queda bloqueada hasta que el comando ha terminado, cuando el comando ha terminado, llama al callback enviado en el parámetro `onExit`.
+
 **parámetos entrada**:
+
 * onExit: callback que será llamado cuando el thread acabe.
 * popenArgs: argumentos de la llamada al sub-proceso.
+
 **parámetros salida**:
+
 * thread: thread que se va a ejecutar.
+
 ``` python
     def callThread(self, onExit, popenArgs):
 ```
