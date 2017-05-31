@@ -4,7 +4,7 @@
 En esta sección de la memoria se procederá a explicar en detalle todo lo relacionado con el sistema que se ha desarrollado, para empezar, este sistema esta separado en dos secciones principales como podemos ver en la [figura 4]:
 
 ![image4]
-<p class="footer_image">Figura 4: Esquema del sistema</p>
+<p class="footer_image">Figura 5: Esquema del sistema</p>
 
 * Zona cliente
 
@@ -26,4 +26,4 @@ Organizar el directorio de trabajo de este sistema no es tarea fácil como podem
 Una vez teniendo la base, hemos adaptado nosotros nuestra arquitectura creando las carpetas para los demás sistemas que queremos conectar como pueden ser el back End o la parte proveedor, todo organizado de una forma en la que se intenta que nunca tengas problema en reconocer la zona en la que estas y su código.
 
 ![image5]
-<p class="footer_image">Figura 5: Esquema del directorio</p>
+<p class="footer_image">Figura 6: Esquema del directorio</p>
