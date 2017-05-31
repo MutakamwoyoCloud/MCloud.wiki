@@ -6,14 +6,13 @@ Para elegir el modelo de miniordenador, buscamos la opción más ajustada en rel
 
 Especificaciones Odroid-XU4:  
 ```
-* Samsung Exynos5422 Cortex™-A15 2Ghz and Cortex™-A7 Octa core CPUs
-* Mali-T628 MP6(OpenGL ES 3.1/2.0/1.1 and OpenCL 1.2 Full profile)
-* 2Gbyte LPDDR3 RAM PoP stacked
-* eMMC5.0 HS400 Flash Storage
-* 2 x USB 3.0 Host, 1 x USB 2.0 Host
-* Gigabit Ethernet port
-* HDMI 1.4a for display
-* Size : 83 x 58 x 20 mm approx.(excluding cooler)
+Samsung Exynos5422 Cortex™-A15 2Ghz and Cortex™-A7 Octa core CPUs
+Mali-T628 MP6
+2Gbyte LPDDR3 RAM PoP stacked
+eMMC5.0 HS400 Flash Storage
+2 x USB 3.0 Host, 1 x USB 2.0 Host
+Gigabit Ethernet port
+HDMI 1.4a for display
 5V - 4A
 70 MB/s
 Ubuntu 15.4
