@@ -6,22 +6,21 @@ Para elegir el modelo de miniordenador, buscamos la opción más ajustada en rel
 
 Especificaciones Odroid-XU4:  
 ```
-Samsung Exynos5422 Cortex™-A15 2Ghz and Cortex™-A7 Octa core CPUs
-Mali-T628 MP6
-2Gbyte LPDDR3 RAM PoP stacked
-eMMC5.0 HS400 Flash Storage
-2 x USB 3.0 Host, 1 x USB 2.0 Host
-Gigabit Ethernet port
-HDMI 1.4a for display
-5V - 4A
-70 MB/s
-Ubuntu 15.4
-82 x 58 x 22 mm approx. (peso: 60 g incluyendo ventilador / 38 g sin ventilador)
+Procesador: Samsung Exynos5422 Cortex™-A15 2Ghz and Cortex™-A7 Octa core CPUs
+GPU: Mali-T628 MP6
+Memoría RAM: 2Gbyte LPDDR3 RAM PoP stacked
+Periféricos: 
+ 2 x USB 3.0, 1 x USB 2.0 
+ Gigabit Ethernet port
+ HDMI 1.4a for display
+Toma de corriente: 5V - 4A
+Sistema operativo: Ubuntu 15.4
+Dimensiones: 82 x 58 x 22 mm approx. (peso: 60 g incluyendo ventilador / 38 g sin ventilador)
 ```
 Especificaciones AirFiber Wireless Adapter:
 ```
-1.4+ Gbps
-13+ Km
+Tasas de transferencía mayores a 1.4 Gbps
+Álcance mayor de 13 Km.
 ```
  
 A la hora de construir cada uno de los servidores utilizaremos 4 Odroid-XU4 por cada uno, de tal manera que cada Odroid se encargue de diferentes módulos del sistema. Con esto tratamos de aliviar la carga de trabajo que tiene que soportar el servidor, juntando los servicios menos demandados y dando prioridad a los servicios que más se usan.
