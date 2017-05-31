@@ -49,6 +49,7 @@ def process(self, p = None):
         os.remove(petition);
         os.chdir(self.path)
 ```
+<p class="footer_code">Función process</p>
 
 #### Enqueue
 Encola la petición en el array de peticiones, si el archivo es de eliminación (remove) llama a la eliminación de archivos.
