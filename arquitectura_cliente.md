@@ -1,8 +1,10 @@
+
 # Arquitectura cliente
 
-Como ya hemos comentado el cliente esta montado sobre Frameworks Javascript (explicaremos mas detalladamente las distintas partes de la zona cliente mas adelante), el siguiente diagrama nos muestra de forma general como funciona el flujo de llamadas y los distintos componentes que lo forman:
+Como ya hemos comentado el cliente esta montado sobre Frameworks Javascript (explicaremos mas detalladamente las distintas partes de la zona cliente mas adelante), el siguiente diagrama [figura 5] nos muestra de forma general como funciona el flujo de llamadas y los distintos componentes que lo forman:
 
 ![esquema_cliente_soft](DocsMCloud/images/client_soft_architecture.png)
+<p class="footer_image">Figura 5</p>
 
 En este esquema podemos apreciar:
 
@@ -15,7 +17,5 @@ Las peticiones recibidas por el puerto GUI 3000 son reenviadas de inmediato para
 #### Core
 
 Proceso (3001) corriendo el motor nodejs que actua como backend de la aplicación, recibira peticiones reenviadas de la gui o peticiones normales HTTP. El core además de recibir peticiones tendra una arquitectura modular con componentes que realizaran la lógica necesaria de la aplicación cloud, pueden ser modulos de cualquier forma (acceso de discos o File system, comunicacion, manejo del so...).
-
-
 
 Una vez sabido el comportamiento del sistema cliente vamos a explicar sus componentes de forma mas especifica.
