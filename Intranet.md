@@ -1,5 +1,5 @@
 
-# Intranet del proyecto
+## Intranet del proyecto
 ![](http://i.imgur.com/vvyaRRd.png)
 <p class="footer_image">Figura 17</p>
 
