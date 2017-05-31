@@ -17,7 +17,8 @@ Para crear un script sencillo de motorización de directorio simple necesitaremo
 * Crear un instancia de la clase watchdog.observers.Observer para monitorizar cualquier cambio.
 * Implementar una subclase de watchdog.events.FileSystemEventHandler o utilizar una ya implementada como      [watchdog.events.LoggingEventHandler](https://pythonhosted.org/watchdog/api.html#watchdog.events.LoggingEventHandler).
 * Si queremos un manejador personalizado utilizaremos watchdog.events.PatterMatchingHandler que es una clase que hereda de FileSystemEventHandler y nos proporciona algunos métodos útiles:
- *  on_any_event
+
+ 1.  on_any_event
  2. on_created
  3. on_modified
  4. on_moved
