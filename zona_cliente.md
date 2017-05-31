@@ -14,7 +14,7 @@ Esto nos facilita mucho las cosas, sin embargo existe un **problema**.
 Para resolver esto, como podemos ver en la [figura 6] finalmente se ha optado por una arquitectura en la que el usuario al interactuar con el frontend de la aplicación manda proxy requests al sistema backend funcionando en otro proceso del servidor.
 
 ![image6]
-<p class="footer_image">Figura 6: Peticiones Cliente <-> Proveedor</p>
+<p class="footer_image">Figura 7: Peticiones Cliente <-> Proveedor</p>
 
 Una vez solucionada esta parte requeriremos de otro ordenador con banda ancha que pueda recibir peticiones y procesarla entre otras cosas.
 
@@ -29,7 +29,7 @@ Algunos de los aspectos principales del cliente de MCloud son:
 
 ***
 ![image7]
-<p class="footer_image">Figura 7: Estructura cliente</p>
+<p class="footer_image">Figura 8: Estructura cliente</p>
 
 ***
 
