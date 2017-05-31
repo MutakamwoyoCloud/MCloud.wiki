@@ -11,7 +11,7 @@ Esto nos facilita mucho las cosas, sin embargo existe un **problema**.
 * Nuestra aplicación además de la parte visual de **React**, requiere un gran modelo por detrás (backend) creado con **Node**, pero nuestra aplicación ya tiene webpack por defecto y no habría forma de comunicar las dos partes.
 
 
-Para resolver esto, como podemos ver en la __figura 3__ finalmente se ha optado por una arquitectura en la que el usuario al interactuar con el frontend de la aplicación manda proxy requests al sistema backend funcionando en otro proceso del servidor.
+Para resolver esto, como podemos ver en la [figura 3] finalmente se ha optado por una arquitectura en la que el usuario al interactuar con el frontend de la aplicación manda proxy requests al sistema backend funcionando en otro proceso del servidor.
 
 ![esquema01](http://i.imgur.com/HLYUJVc.png)
 <p class="footer_image">Figura 3</p>
@@ -25,7 +25,7 @@ Algunos de los aspectos principales del cliente de MCloud son:
   * Para organizar los distintos tipos de peticiones, consultas y almacenamiento de datos se este sistema usa **Mongodb**
   * Es aconsejable que tenga al menos dos tarjetas de red si es un entorno grande
   * Se crea un protocolo de comunicación MCloud alrededor de ftp
-  * En nuestros esquemas mostrados en la _figura_ 4 se usa el satélite como el medio de conexión de alto coste y bajo rendimiento
+  * En nuestros esquemas mostrados en la [figura 4] se usa el satélite como el medio de conexión de alto coste y bajo rendimiento
 
 ***
 ![esquema02](DocsMCloud/images/client_scheme.png)
