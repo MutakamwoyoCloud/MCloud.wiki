@@ -4,7 +4,7 @@
 Como ya hemos comentado el cliente esta montado sobre Frameworks Javascript (explicaremos mas detalladamente las distintas partes de la zona cliente mas adelante), el siguiente diagrama [figura 8] nos muestra de forma general como funciona el flujo de llamadas y los distintos componentes que lo forman:
 
 ![image8]
-<p class="footer_image">Figura 8: Diagrama clases zona cliente</p>
+<p class="footer_image">Figura 9: Diagrama clases zona cliente</p>
 
 En este esquema podemos apreciar:
 
