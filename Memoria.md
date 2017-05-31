@@ -35,6 +35,7 @@ LA ESTRUCTURA DE HEADERS DE LA MEMORIA SE PUEDE VER EN EL SIGUIENTE LINK:
      * [Modulos](modulos)
        * [Modulo Wikipedia](wikipedia)
        * [Modulo Vademecum medicamentos](vademecum_medicamentos)
+       * [Modulo Vademecum enfermedades](vademecum_enfermedades)
        * [Modulo Youtube](youtube)
 
   * [comunicacion](comunicacion_zonas)
