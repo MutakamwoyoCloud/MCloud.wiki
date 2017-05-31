@@ -33,6 +33,7 @@ Hay que seguir la siguiente estructura de headers
       #### [Modulos](modulos)
         ##### [Modulo Wikipedia](wikipedia)
         ##### [Modulo Vademecum medicamentos](vademecum_medicamentos)
+        ##### [Modulo Vademecum enfermedades](vademecum_enfermedades)
         ##### [Modulo Youtube](youtube)
     ### [comunicacion](comunicacion_zonas)
   ## [Casos de uso](casos_de_uso)
