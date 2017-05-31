@@ -1,7 +1,7 @@
 
 ## Intranet del proyecto
 ![image3]
-<p class="footer_image">Figura 3: Mapa poblado(República democrática del Congo)</p>
+<p class="footer_image">Figura 4: Mapa poblado(República democrática del Congo)</p>
 
 La intranet inicial estará situada en el cibercafé como podemos ver en el mapa de la [Figura 3], desde donde se podrá acceder a todos los servicios y se dispone de la conexión satélite. 
 
