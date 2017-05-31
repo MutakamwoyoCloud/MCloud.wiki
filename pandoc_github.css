@@ -270,6 +270,12 @@ pre code {
   padding-top: 1px;
 }
 
+.footer_image{
+  text-align: center;
+  font-size: 10px;
+  padding-top: 1px;
+}
+
 pre {
   background-color: #f8f8f8;
   border: 1px solid #cccccc;

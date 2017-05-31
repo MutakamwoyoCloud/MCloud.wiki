@@ -42,6 +42,7 @@
 ###### [Bibliografia](bibliografia)
 
 ***
+
 # Memoria Mcloud
 ## [__Portada__](Portadav2)
 ###### [Agradecimientos](Agradecimientos)
@@ -50,16 +51,19 @@
 #### [__INDICE__](index)
   ###### [Motivacion e introduccion](motivacion_introduccion)
   ###### [Estado del arte](estado_del_arte)
-#### [Descripcion](descripcion_mcloud)
-* [Software](software)
-* [Arquitectura]
+#### [Descripcion](descripcion_mcloud_2)
+* [Software](software_2)
+* [Hardware](hardware)
+  * [Material y consideraciones](material)
+  * [Intranet](Intranet)
+* [Sistema](sistema)
   * [zona cliente](zona_cliente)
      * [Arquitectura](arquitectura_cliente)
-     * [Gui](React-JS)
+     * [Gui](React-JS_2)
        * [Modulo Peticiones](peticiones_component)
        * [Modulo Resultados](result)
        * [Modulo Correo](correo)
-     * [Core](core)
+     * [Core](core_2)
        * [Servidor web](rest_web)
        * [Modulo principal](petition_handler)
        * [Modulo ftp](ftp)
@@ -76,9 +80,6 @@
        * [Modulo Youtube](youtube)
 
   * [comunicacion](comunicacion_zonas)
-* [Hardware](hardware)
-  * [Material y consideraciones](material)
-  * [Intranet](Intranet)
 * [Manual de uso](manual)
 ###### [Casos de uso](casos_de_uso)
 ###### [Resultados](resultados)
