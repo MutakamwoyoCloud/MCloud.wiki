@@ -25,7 +25,7 @@ Algunos de los aspectos principales del cliente de MCloud son:
   * Para organizar los distintos tipos de peticiones, consultas y almacenamiento de datos se este sistema usa **Mongodb**
   * Es aconsejable que tenga al menos dos tarjetas de red si es un entorno grande
   * Se crea un protocolo de comunicación MCloud alrededor de ftp
-  * En nuestros esquemas mostrados en la __figura 4__ se usa el satélite como el medio de conexión de alto coste y bajo rendimiento
+  * En nuestros esquemas mostrados en la __figura_ 4__ se usa el satélite como el medio de conexión de alto coste y bajo rendimiento
 
 ***
 ![esquema02](DocsMCloud/images/client_scheme.png)
