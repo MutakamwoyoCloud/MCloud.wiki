@@ -20,13 +20,12 @@ Una vez solucionada esta parte requeriremos de otro ordenador con banda ancha qu
 
 Algunos de los aspectos principales del cliente de MCloud son:
 
-  * Necesaria maquina situada en la zona cliente(congo)**
-  * Ejecutara dos servicios concurrentemente usando JavaScript como lenguaje principal
-  * Para organizar los distintos tipos de peticiones, consultas y almacenamiento de datos se usará **Mongodb**
+  * Necesidad de una maquina situada en la zona cliente(congo)
+  * Ejecuta dos servicios concurrentemente usando JavaScript como lenguaje principal
+  * Para organizar los distintos tipos de peticiones, consultas y almacenamiento de datos se este sistema usa **Mongodb**
   * Es aconsejable que tenga al menos dos tarjetas de red si es un entorno grande
-  * Se creara un protocolo de comunicación MCloud alrededor de ftp
-  * En nuestros esquemas se usa el satélite como el medio de conexión de alto coste y bajo rendimiento
-
+  * Se crea un protocolo de comunicación MCloud alrededor de ftp
+  * En nuestros esquemas mostrados en la __figura 4__ se usa el satélite como el medio de conexión de alto coste y bajo rendimiento
 
 ***
 ![esquema02](DocsMCloud/images/client_scheme.png)
