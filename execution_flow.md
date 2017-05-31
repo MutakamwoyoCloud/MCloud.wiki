@@ -1,8 +1,8 @@
 
 ## Diagrama de ejecución principal
 
-![](http://i.imgur.com/BUn9ZM1.png)
-<p class="footer_image">Figura 14</p>
+![image15]
+<p class="footer_image">Figura 15: Diagrama ejecución</p>
 
 Este esquema ([Figura 14]) muestra cual es el flujo principal de ejecución de todos los componentes del sistema Provider, muestra las llamadas que realizan estos componentes durante el procesamiento de una petición, desde que un archivo entra en la carpeta `../received/` hasta que se comprimen los archivos finales con la información descargada en la carpeta `../out/`
 

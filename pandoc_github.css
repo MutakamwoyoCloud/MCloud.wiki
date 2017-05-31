@@ -177,7 +177,9 @@ table {
       margin-bottom: 0; }
 
 img {
-  max-width: 100%; }
+  display: block;
+  margin: 0 auto;
+  max-width: 70%; }
 
 span.frame {
   display: block;

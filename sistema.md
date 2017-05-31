@@ -1,10 +1,10 @@
 
 # Sistema
 
-En esta sección de la memoria se procederá a explicar en detalle todo lo relacionado con el sistema que se ha desarrollado, para empezar, este sistema esta separado en dos secciones principales como podemos ver en la _figura [1]_:
+En esta sección de la memoria se procederá a explicar en detalle todo lo relacionado con el sistema que se ha desarrollado, para empezar, este sistema esta separado en dos secciones principales como podemos ver en la [figura 4]:
 
-![Esquema_principal](DocsMCloud/images/Complete system.png)
-<p class="footer_image">Figura 1</p>
+![image4]
+<p class="footer_image">Figura 4: Esquema del sistema</p>
 
 * Zona cliente
 
@@ -21,9 +21,9 @@ Esta parte del sistema se instalara en una zona que tenga disponible banda ancha
 El sistema operativo utilizado sera una distribucion de GNU/Linux como puede ser Debian o Ubuntu, sobre ella correremos un proceso de Python que se encargara de manejar el acceso real a los recursos solicitados por la zona cliente, aunque la zona cliente tenga una mala conexion y solo pueda acceder a internet a determinadas horas del dia, la zona proovedor sin embargo estara activa las 24h y no tendra ninguna restriccion a la hora de acceder al contenido.
 
 ### Directorio
-Organizar el directorio de trabajo de este sistema no es tarea fácil como podemos ver en la __figura 2__, usamos varios lenguajes y en cada uno tiene que quedar bien separada cada parte correspondiente. Para poder agilizar esta tarea hemos usado la aplicación **Create-React-App** que nos brinda una arquitectura base para la parte de la **GUI**, esta organizado con web pack y nos permite tener separadas algunas zonas importantes como la carpeta public.
+Organizar el directorio de trabajo de este sistema no es tarea fácil como podemos ver en la [figura 5], usamos varios lenguajes y en cada uno tiene que quedar bien separada cada parte correspondiente. Para poder agilizar esta tarea hemos usado la aplicación **Create-React-App** que nos brinda una arquitectura base para la parte de la **GUI**, esta organizado con web pack y nos permite tener separadas algunas zonas importantes como la carpeta public.
 
 Una vez teniendo la base, hemos adaptado nosotros nuestra arquitectura creando las carpetas para los demás sistemas que queremos conectar como pueden ser el back End o la parte proveedor, todo organizado de una forma en la que se intenta que nunca tengas problema en reconocer la zona en la que estas y su código.
 
-![esquema_principal](http://i.imgur.com/vCjKuwz.png)
-<p class="footer_image">Figura 2</p>
+![image5]
+<p class="footer_image">Figura 5: Esquema del directorio</p>

@@ -1,0 +1,1359 @@
+<h1 id="descripción">Descripción</h1>
+<p>Con Mutokamwoyo Cloud pretendemos llevar a cabo un proyecto basado en el nuevo y famoso paradigma de Cloud Computing que sea capaz de hacer llegar recursos necesarios en sitios donde seria imposible conseguirlos de otra manera.</p>
+<p>Para poder llevar a cabo este proyecto hemos tenido que separar el proyecto en varias zonas, separadas geográficamente con un rol que interpretar en nuestro sistema Cloud y diseñar un protocolo de comunicaciones para ese sistema que nos sea válido.</p>
+<p>Es importante añadir que además de separar las distintas zonas del sistema Mutokamwoyo Cloud también planifica el diseño hardware y la arquitectura básica de la red donde se implementara por lo que el trabajo del proyecto a su vez tiene dos partes:</p>
+<ul>
+<li><strong>Software:</strong> El sistema operativo y el código de la aplicación que realizará la interacción con las distintas zonas y la definición del protocolo de comunicación.</li>
+<li><strong>Hardware:</strong> Maquinas, servidores que harán de host del sistema operativo junto con el código ya mencionado, además de los dispositivos necesarios para que sea posible la comunicación entre las zonas.</li>
+</ul>
+<p>Para empezar a describir nuestro proyecto hemos decidido separar la descripcion en dos secciones pricipales:</p>
+<ul>
+<li><strong>Software</strong>: Donde se describen todas las tecnologías utilizadas para la realizacion de este proyecto.</li>
+<li><strong>Hardware</strong>: Donde se describen cuales son los dispositivos hardware que se han decidido utilizar para la implantación del proyecto.</li>
+<li><strong>Sistema</strong>: Donde se describe en detalle los aspectos tecnicos del proyecto.</li>
+</ul>
+<h1 id="software">Software</h1>
+<p>Al consistir en un proyecto cloud podría decirse que la parte software y la parte hardware son las dos de igual importancia. Sin embargo, como en este proyecto de fin de grado estamos <strong>implementando nosotros mismos</strong> el software que vamos a utilizar y escribiéndolo de cero, supone una carga de trabajo mucho mayor.</p>
+<p>Para ello, un controlador de versiones es indispensable, nosotros hemos utilizado <strong>GIT</strong> y hemos alojado todo el código en <a href="https://github.com/MutakamwoyoCloud" class="uri">https://github.com/MutakamwoyoCloud</a> y hemos aprovechado las diferentes herramientas que proporciona GitHub y el poderoso controlador de versiones GIT para organizar todo el desarrollo.</p>
+<p>Una vez elegido el hosting, y el sistema controlador de versiones nos toca pensar en Frameworks y lenguajes, en MCloud nos hemos decidido por usar Python y JavaScript como lenguajes principales:</p>
+<h2 id="javascript">Javascript</h2>
+<div class="figure">
+<img src="https://www.javatpoint.com/images/javascript/javascript_logo.png" />
+
+</div>
+<p>Por lo popular que es y la facilidad que tiene para el desarrollo open source, nos permite tener una fuente de documentación muy amplia ademas de una variedad de frameworks muy buena.</p>
+<p>Con el hemos decidido usar famosos frameworks como pueden ser <strong>Node</strong> o <strong>React</strong>, hablaremos sobre ellos en las secciones correspondientes de la <em>zona cliente</em>.</p>
+<h3 id="reactjs.">ReactJS.</h3>
+<p>.<img src="http://enriquev.github.io/images/react.png" alt="React" /></p>
+<p>El frontend está desarrollado con <em>ReactJS</em> una librería <em>JavaScript</em> para el diseño de interfaces de usuario con un diseño modular basado en componentes. En lugar de escribir densos archivos de código podemos escribir varios trozos más pequeños y reutilizables, esto nos proporciona una forma sencilla y rápida de desarrollar aplicaciones de una sola página (SPA).</p>
+<h4 id="características-principales-de-reactjs.">Características principales de ReactJS.</h4>
+<p><strong><em>JSX</em></strong> es una extensión de <em>JavaScript</em> que fue escrita para ser utilizada con React. Su sintaxis muy parecida a HTML. Cuando decimos que <em>JSX</em> es una extensión de <em>JavaScript</em> quiere decir que no es un <em>JavaScript</em> válido, los navegadores no pueden leerlo. Si un fichero <em>JavaScript</em> contiene <em>JSX</em> entonces este debe compilarse. Esto significa que antes de llegar al navegador un compilador traduce el JSX a JavaScript.</p>
+<p><strong><em>SPA</em></strong>(aplicaciones de una sola página). Como su propio nombre indica es una aplicación en la que todo el contenido y las vistas son cargadas en la misma página. Esto rompe con la arquitectura y la forma de construir aplicaciones web a la que estábamos acostumbrados en las que por cada cambio que hacía que el navegador mostrara un página diferente. Las <a href="https://es.wikipedia.org/wiki/Single-page_application"><em>SPA</em></a> no sólo permiten mejorar la experiencia de usuario si no que permiten un mantenimiento más sencillo y una reducción significativa en cuanto al almacenamiento de datos.</p>
+<p><strong><em>VIRTUAL DOM</em></strong> La manipulación del <a href="https://es.wikipedia.org/wiki/Document_Object_Model"><em>DOM</em></a> (Document Object Model) es la arteria principal de las web interactivas. Desgraciadamente es también mucho más lento que la mayoría de las operaciones <em>JavaScript</em> ya que la mayoría de <em>frameworks</em> lo actualizan más de lo necesario. Aquí es donde React hace su magia. Podríamos considerar el <em>DOM VIRTUAL</em> de React como una copia ligera del <em>DOM</em>. Cuando un elemento se renderiza el VIRTUAL DOM se actualiza completamente y React lo compara con el DOM real actualizando únicamente los elementos del <em>DOM</em> que han cambiado.</p>
+<p><strong><em>ROUTING</em></strong> Cuando desarrollamos una <em>SPA</em> la parte difícil llega cuando hablamos del enrutado ya que sólo existe una página y lo único que cambia es el contenido, debemos asegurarnos de que la url que mostramos en barra de direcciones se corresponde con el contenido y el botón de atrás de la navegación funciona correctamente. Necesitamos mapear las url a páginas que no son físicas, si no a componentes de vista. Para ello hacemos uso de <em>ReactRouer</em> librería de <em>JavaScript</em>.</p>
+<h3 id="nodejs">Nodejs</h3>
+<div class="figure">
+<img src="http://thisdavej.com/wp-content/uploads/2016/02/nodejs-logo.png" />
+
+</div>
+<p>Una vez explicada la interfaz de nuestra aplicación falta el núcleo de esta. A el núcleo que proceso todo y es el corazón de la zona cliente lo llamamos Core.</p>
+<p>El core de MCloud como ya sabemos también esta construido en javascript y debido al alto populismo y la cantidad de artículos que existen sobre el, el framework utilizado es NODEJS que nos deja unas nuevas librerías pontentes y fiables para trabajar con javascript de el lado del servidor.</p>
+<h4 id="que-es">Que es?</h4>
+<p>Node.js® es un entorno de ejecución para JavaScript construido con el motor de JavaScript V8 de Chrome. Node.js usa un modelo de operaciones E/S sin bloqueo y orientado a eventos, que lo hace liviano y eficiente. El ecosistema de paquetes de Node.js, npm, es el ecosistema mas grande de librerías de código abierto en el mundo.</p>
+<h2 id="python">Python</h2>
+<div class="figure">
+<img src="http://computerfloss.com/wp-content/uploads/2012/05/python-logo.png" />
+
+</div>
+<p>Elegimos Python por ser un lenguaje simple, muy fácil de leer, algo muy relevante en un proyecto de software libre. Ademas al ser un lenguaje tan popular como JS nos da la posibilidad de tener una fuente de documentación muy amplia.</p>
+<p>Con el hemos usado librerías como Watchdog, o APIs para poder sacar información mas fácilmente de Wikipedia, hablaremos de ellas en sus correspondientes secciones.</p>
+<h2 id="software-libre-y-gestión-de-librerías-externas">Software Libre y gestión de librerías externas</h2>
+<p>En Mutokamwoyo Cloud creemos en el modelo de software libre, y sobre todo para un tipo de proyecto donde la caridad y ayudar a los demás es lo mas importante. Este paradigma comunitario encaja totalmente con nuestro proyecto y nos ayuda a la hora de trabajar, ya que podemos aprovechar todas las características de github y dejamos el código libre para que cualquier persona pueda colaborar en el proyecto de la forma que quiera.</p>
+<p>Otra de las características mas importantes del software libre que hemos podido aprovechar es la compartición de código, gracias a gente que tiene la misma vision que nosotros a la hora de construir software, hemos podido usar alguna librería externa junto con dos gestores de paquetes principales:</p>
+<h3 id="npm">NPM</h3>
+<div class="figure">
+<img src="http://arunoda.me/images/blog/npm-love-github-thumb.png" />
+
+</div>
+<p>Node package manager, es el gestor de paquetes por defecto de nodeJS, y seguramente el gestor mas utilizado por la facilidad que tienes para implementar cualquier proyecto sobre el tuyo.</p>
+<p>Los paquetes principales que hemos usado con este gestor:</p>
+<pre><code>    &quot;archiver&quot;: &quot;^1.2.0&quot;,
+    &quot;babel-core&quot;: &quot;^6.18.2&quot;,
+    &quot;body-parser&quot;: &quot;^1.16.0&quot;,
+    &quot;concurrently&quot;: &quot;^3.1.0&quot;,
+    &quot;decompress&quot;: &quot;^4.0.0&quot;,
+    &quot;express&quot;: &quot;^4.14.0&quot;,
+    &quot;fixed-data-table&quot;: &quot;^0.6.3&quot;,
+    &quot;foundation-sites&quot;: &quot;^6.3.0-rc1&quot;,
+    &quot;fs&quot;: &quot;0.0.1-security&quot;,
+    &quot;ftp&quot;: &quot;^0.3.10&quot;,
+    &quot;jquery&quot;: &quot;^3.1.1&quot;,
+    &quot;mongodb&quot;: &quot;^2.2.24&quot;,
+    &quot;node-schedule&quot;: &quot;^1.2.0&quot;,
+    &quot;node-uuid&quot;: &quot;^1.4.7&quot;,
+    &quot;react&quot;: &quot;^15.4.0&quot;,</code></pre>
+<h3 id="pip">PIP</h3>
+<p>Pip es el gestor de paquetes de python, ofrece una facilidad parecida de uso y es de gran ayuda a la hora de instalar módulos externos y no tener problemas con dependencias.</p>
+<p>Los paquetes que hemos usado con pip son:</p>
+<pre><code>watchdog==0.8.3
+wikipedia==1.4.0
+pytube==6.2.2
+scrapy==1.4.0
+</code></pre>
+<h1 id="hardware">Hardware</h1>
+<p>Debido a las circunstancias que nos encontramos en el poblado de Ngandanjika, más concretamente en la zona del cibercafé, zona designada para las labores relacionadas con internet, recurrimos a utilizar los siguientes medios:</p>
+<ul>
+<li><p>Conexión vía satélite a internet, con un ancho de banda de 128 a 384 kbps, lo cual dificulta el acceso a internet así como la obtención de grandes archivos.</p></li>
+<li><p>Un servidor que gestione las peticiones de la red de una manera útil con los medios que disponemos. Para ello recurriremos al diseño de uno propio buscando optimizar el consumo y la gestión de los recursos a nuestro alcance.</p></li>
+<li><p>Antenas Wifi de baja frecuencia para conectar redes a grandes distancias, ya que debemos plantear una etapa del proyecto en la que conectaremos el cibercafé al hospital. Un servidor alojado en España que se encargaría de realizar las peticiones del servidor en el Congo con el fin de optimizar el uso de la red y de los recursos.</p></li>
+</ul>
+<h2 id="componentes-hardware-y-presupuesto.">Componentes Hardware y Presupuesto.</h2>
+<p>Debido a las dificultades a las que se tiene que enfrentar el proyecto, como la escasez de electricidad y el bajo presupuesto, optamos por la construcción de la intranet mediante miniordenadores de bajo coste y repetidores tipo Airfiber Wireless.</p>
+<p>Para elegir el modelo de miniordenador, buscamos la opción más ajustada en relación potencia-precio del mercado. Elegimos la Odroid-XU4 ya que satisface las necesidades de potencia del proyecto teniendo un precio ajustado.</p>
+<p>Especificaciones Odroid-XU4:</p>
+<pre><code>5V - 4A
+70 MB/s
+Ubuntu 15.4
+82 x 58 x 22 mm approx. (peso: 60 g incluyendo ventilador / 38 g sin ventilador)</code></pre>
+<p>Especificaciones AirFiber Wireless Adapter:</p>
+<pre><code>1.4+ Gbps
+13+ Km</code></pre>
+<p>A la hora de construir cada uno de los servidores utilizaremos 4 Odroid-XU4 por cada uno, de tal manera que cada Odroid se encargue de diferentes módulos del sistema. Con esto tratamos de aliviar la carga de trabajo que tiene que soportar el servidor, juntando los servicios menos demandados y dando prioridad a los servicios que más se usan.</p>
+<p>Distinguimos dos etapas para la implementación <em>Hardware</em>: 1. <strong>Implantación en el cibercafé</strong>: Modelo básico de componentes mostrados en la [Figura 15] con un solo puesto montado en el cibercafé con todos los servicios disponibles, sin utilizar repetidores ni estar conectado a otro lugar.</p>
+<img src="http://i.imgur.com/DYEk2Ij.png" alt="presupuesto1" />
+<p class="footer_image">
+Figura 15
+</p>
+<ol start="2" style="list-style-type: decimal">
+<li><strong>Extensión del servicio</strong>: Ampliación de la intranet a más lugares, lo que conllevaría el montaje de más mini ordenadores y de repetidores, nombrados en la [Figura 16], en cada uno de los puestos de la intranet. A continuación presentamos una lista con los componentes <em>Hardware</em> necesarios para llevar a cabo este despliegue:</li>
+</ol>
+<img src="http://i.imgur.com/w5icv69.png" />
+<p class="footer_image">
+Figura 16
+</p>
+<h2 id="intranet-del-proyecto">Intranet del proyecto</h2>
+<img src="http://i.imgur.com/vvyaRRd.png" />
+<p class="footer_image">
+Figura 17
+</p>
+<p>La intranet inicial estará situada en el cibercafé como podemos ver en el mapa de la [Figura 17], desde donde se podrá acceder a todos los servicios y se dispone de la conexión satélite.</p>
+<p>En la fase de ampliación se pretende dar mayor cobertura a la zona, para ello se utilizarán repetidores Airfiber colocados según las características del terreno. Mediante estos repetidores se formará una intranet cuyo punto de conexión a internet se encuentre en el cibercafé. Las localizaciones a las que se pretende dar acceso en esta fase son: * Cibercafé * Colegio * Hospital</p>
+<h1 id="sistema">Sistema</h1>
+<p>En esta sección de la memoria se procederá a explicar en detalle todo lo relacionado con el sistema que se ha desarrollado, para empezar, este sistema esta separado en dos secciones principales como podemos ver en la <em>figura [1]</em>:</p>
+<img src="DocsMCloud/images/Complete%20system.png" alt="Esquema_principal" />
+<p class="footer_image">
+Figura 1
+</p>
+<ul>
+<li>Zona cliente</li>
+</ul>
+<p>En nuestro sistema, esta sera la zona que no disponga de banda ancha y su población no tenga acceso a internet, en nuestro caso esa zona es el Congo, en ella dispondremos como mínimo de una maquina con acceso a datos a través del satélite de una forma muy lenta con alto coste y a unas horas determinadas del día.</p>
+<p>El sistema operativo utilizado sera una distribución GNU/Linux como Ubuntu, la maquina correrá dos procesos para nuestra zona cliente, uno de interfaz gráfica que permite a otros clientes conectarse remotamente a la GUI de la aplicación y el proceso core que ejecutara las distintas acciones necesarias del sistema que corren por debajo (demonio).</p>
+<p>Para desarrollar el software de la zona cliente como ya hemos dicho Javascript sera nuestro lenguaje principal, la zona cliente ademas deberá de tener algún tipo de conexión exterior por mala que sea, en nuestro caso usamos un satélite que ya se encuentra disponible y dispositivos hardware inalámbricos que nos permitan extender una intranet de la capacidad deseada.</p>
+<ul>
+<li>Zona Proovedor</li>
+</ul>
+<p>Esta parte del sistema se instalara en una zona que tenga disponible banda ancha a internet como puede ser ADSL, VDSL o fibra optica, en nuestro caso la zona proovedor se encontrara en una empresa de Madrid con disponibilidad de internet, el despliegue en fase de produccion es recomendable de que se haga en una maquina virtual o container para conseguir una capa de abstraccion portable de esta parte de la aplicacion.</p>
+<p>El sistema operativo utilizado sera una distribucion de GNU/Linux como puede ser Debian o Ubuntu, sobre ella correremos un proceso de Python que se encargara de manejar el acceso real a los recursos solicitados por la zona cliente, aunque la zona cliente tenga una mala conexion y solo pueda acceder a internet a determinadas horas del dia, la zona proovedor sin embargo estara activa las 24h y no tendra ninguna restriccion a la hora de acceder al contenido.</p>
+<h3 id="directorio">Directorio</h3>
+<p>Organizar el directorio de trabajo de este sistema no es tarea fácil como podemos ver en la <strong>figura 2</strong>, usamos varios lenguajes y en cada uno tiene que quedar bien separada cada parte correspondiente. Para poder agilizar esta tarea hemos usado la aplicación <strong>Create-React-App</strong> que nos brinda una arquitectura base para la parte de la <strong>GUI</strong>, esta organizado con web pack y nos permite tener separadas algunas zonas importantes como la carpeta public.</p>
+<p>Una vez teniendo la base, hemos adaptado nosotros nuestra arquitectura creando las carpetas para los demás sistemas que queremos conectar como pueden ser el back End o la parte proveedor, todo organizado de una forma en la que se intenta que nunca tengas problema en reconocer la zona en la que estas y su código.</p>
+<img src="http://i.imgur.com/vCjKuwz.png" alt="esquema_principal" />
+<p class="footer_image">
+Figura 2
+</p>
+<h1 id="zona-cliente">Zona cliente</h1>
+<p>Por si no ha quedado claro al dividir nuestro sistema cloud la <strong>zona cliente</strong> es la parte de nuestro sistema que tiene que ser instalada en una zona sin acceso a internet, ya sea por problemas geográficos, económicos o de no tener la tecnología suficiente. La zona cliente funcionara a su vez a modo de <strong>Intranet</strong> proporcionando así ademas del servicio primario de la aplicación otro servicio cloud <strong>privado</strong> que actuara sobre esa intranet de modo que cualquiera pueda tener acceso a esos recursos.</p>
+<p>Organizar el Stack de la aplicación cliente utilizando frameworks como React o Node no es tarea facil, una de las formas que hemos utilizado para organizar el proyecto es usar la conocida librería create-react-app, con ella podemos organizar la estructura de react de una forma muy simple, además de que nos vienen los scripts preparados tanto como para desarrollar la aplicación, para testearla, pasarla a modo producción e incluso un servidor montado sobre el que organizar todo el front-end con Webpack.</p>
+<div class="figure">
+<img src="http://i.imgur.com/15qu4FC.png" />
+
+</div>
+<p>Esto nos facilita mucho las cosas, sin embargo existe un <strong>problema</strong>. * Nuestra aplicación además de la parte visual de <strong>React</strong>, requiere un gran modelo por detrás (backend) creado con <strong>Node</strong>, pero nuestra aplicación ya tiene webpack por defecto y no habría forma de comunicar las dos partes.</p>
+<p>Para resolver esto, como podemos ver en la [figura 3] finalmente se ha optado por una arquitectura en la que el usuario al interactuar con el frontend de la aplicación manda proxy requests al sistema backend funcionando en otro proceso del servidor.</p>
+<img src="http://i.imgur.com/HLYUJVc.png" alt="esquema01" />
+<p class="footer_image">
+Figura 3
+</p>
+<p>Una vez solucionada esta parte requeriremos de otro ordenador con banda ancha que pueda recibir peticiones y procesarla entre otras cosas.</p>
+<p>Algunos de los aspectos principales del cliente de MCloud son:</p>
+<ul>
+<li>Necesidad de una maquina situada en la zona cliente(congo)</li>
+<li>Ejecuta dos servicios concurrentemente usando JavaScript como lenguaje principal</li>
+<li>Para organizar los distintos tipos de peticiones, consultas y almacenamiento de datos se este sistema usa <strong>Mongodb</strong></li>
+<li>Es aconsejable que tenga al menos dos tarjetas de red si es un entorno grande</li>
+<li>Se crea un protocolo de comunicación MCloud alrededor de ftp</li>
+<li>En nuestros esquemas mostrados en la [figura 4] se usa el satélite como el medio de conexión de alto coste y bajo rendimiento</li>
+</ul>
+<hr />
+<img src="DocsMCloud/images/client_scheme.png" alt="esquema02" />
+<p class="footer_image">
+Figura 4
+</p>
+<hr />
+<h1 id="arquitectura-cliente">Arquitectura cliente</h1>
+<p>Como ya hemos comentado el cliente esta montado sobre Frameworks Javascript (explicaremos mas detalladamente las distintas partes de la zona cliente mas adelante), el siguiente diagrama [figura 5] nos muestra de forma general como funciona el flujo de llamadas y los distintos componentes que lo forman:</p>
+<img src="DocsMCloud/images/client_soft_architecture.png" alt="esquema_cliente_soft" />
+<p class="footer_image">
+Figura 5
+</p>
+<p>En este esquema podemos apreciar:</p>
+<h4 id="gui">GUI</h4>
+<p>Proceso (3000) creado con el bundler webpack que actúa como interfaz de la aplicación, los usuarios clientes del sistema cloud podrán lanzar peticiones HTTP (GET) sobre este proceso. En esta parte del código encontramos un router para el proceso 3000 y módulos de interfaz gráfica que desarrollaremos según la necesidad.</p>
+<p>Las peticiones recibidas por el puerto GUI 3000 son reenviadas de inmediato para el core o aceptadas en caso de que sea una petición de cambiar de vista a el router (routes.js)</p>
+<h4 id="core">Core</h4>
+<p>Proceso (3001) corriendo el motor nodejs que actúa como backend de la aplicación, recibirá peticiones reenviadas de la GUI o peticiones normales HTTP. El core además de recibir peticiones tendrá una arquitectura modular con componentes que realizaran la lógica necesaria de la aplicación cloud, pueden ser modulos de cualquier forma (acceso de discos o File system, comunicación, manejo del so...).</p>
+<p>Una vez sabido el comportamiento del sistema cliente vamos a explicar sus componentes de forma mas especifica.</p>
+<h2 id="cliente">Cliente</h2>
+<h2 id="estructura-de-la-aplicación.">Estructura de la aplicación.</h2>
+<p>La aplicación corre sobre el puerto 3000, React se encarga de dejarnos una arquitectura que nos permite definir módulos visuales para poder representar la interfaz de la aplicación.</p>
+<p>Su desarrollo es imprescindible ya que es la manera que tiene el usuario de mandar instrucciones al core de MCloud como podemos ver en el diagrama que se nos muestra en la [figura 6], tiene un diseño muy básico que satisfaga a pantallas de baja resolución.</p>
+<img src="http://i.imgur.com/3fe2Q4k.png" alt="architecture" />
+<p class="footer_image">
+Figura 6
+</p>
+<ul>
+<li><strong>Index</strong>: Punto de entrada de la aplicación. (SPA)</li>
+<li><strong>Principal</strong>: Pantalla principal donde se encuentran los botones iniciales.</li>
+<li><strong>Peticiones</strong>: Pantalla de solicitud de una nueva búsqueda en el sistema o al servidor, esta pantalla esta compuesta de dos componentes:</li>
+</ul>
+<ol style="list-style-type: decimal">
+<li><p><strong>NameForm</strong>: Componente donde se encuentra el formulario de petición de nuevas búsquedas.</p></li>
+<li><p><strong>Table</strong>: Componente que muestra los datos almacenados en el sistema en referencia al elemento que se esta buscando.</p></li>
+<li><p><strong>Result</strong>: Pantalla que muestra el contenido de resultado seleccionado de la tabla.</p></li>
+</ol>
+<ul>
+<li><strong>Correo</strong>: Pantalla en la que podemos visualizar la bandeja de correos y enviar uno nuevo.</li>
+</ul>
+<h2 id="componentes-externos-utilizados">Componentes externos utilizados</h2>
+<ul>
+<li>React-Foundation</li>
+<li>React-Fa</li>
+<li>React-Router</li>
+<li>React-DOM</li>
+<li>React_Notification-System</li>
+<li>Fixed-data-table</li>
+<li>jQuery # Peticiones</li>
+</ul>
+<p>Este es el componente principal en el cual se representa el formulario para solicitar las nuevas peticiones de búsqueda y una tabla con los resultados (si los hubiera). Como se comentó en la sección anterior una de las ventajas de ReactJS es que los componentes que la forman son reutilizables y muy fáciles de mantener al estar divididos en porciones pequeñas, por lo tanto este en concreto nos sirve para manejar tanto las peticiones del módulo de <em>Wikipedia</em> como las de <em>YouTube</em>. Este componente está formado por otros dos <em>NameForm</em> y <em>Table</em> que veremos más en detalle en la siguiente sección.</p>
+<h2 id="descripción-de-las-funciones-contenidas-en-el-componente">Descripción de las funciones contenidas en el componente:</h2>
+<h3 id="constructor">constructor</h3>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript">      <span class="at">constructor</span>(props)<span class="op">{</span>
+      <span class="kw">super</span>(props)<span class="op">;</span>
+      <span class="kw">this</span>.<span class="at">name</span> <span class="op">=</span> <span class="va">props</span>.<span class="va">route</span>.<span class="at">name</span><span class="op">;</span>
+      <span class="kw">this</span>.<span class="at">handleChange</span> <span class="op">=</span> <span class="kw">this</span>.<span class="va">handleChange</span>.<span class="at">bind</span>(<span class="kw">this</span>)<span class="op">;</span>
+      <span class="kw">this</span>.<span class="at">table</span> <span class="op">=</span> <span class="kw">undefined</span><span class="op">;</span>
+      <span class="kw">this</span>.<span class="at">thisPrincipal</span> <span class="op">=</span> <span class="va">props</span>.<span class="at">AppThat</span><span class="op">;</span>
+      <span class="kw">this</span>.<span class="at">handleSubmit</span> <span class="op">=</span> <span class="kw">this</span>.<span class="va">handleSubmit</span>.<span class="at">bind</span>(<span class="kw">this</span>)<span class="op">;</span>
+  <span class="op">}</span></code></pre></div>
+<p>Crea el componente, hereda las propiedades (props) del componente desde el cual es llamado (en este caso la propiedad name que recibe desde el componente <em>Principal</em>) y define los atributos propios del componente.</p>
+<h3 id="solicitadatos">solicitaDatos</h3>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript">     <span class="at">solicitaDatos</span>(data<span class="op">,</span> resource<span class="op">,</span> path<span class="op">,</span> myThis)<span class="op">{</span>
+    <span class="kw">var</span> urlpath <span class="op">=</span> path<span class="op">;</span>
+    <span class="va">$</span>.<span class="at">ajax</span>(<span class="op">{</span>
+        <span class="dt">url</span><span class="op">:</span> urlpath<span class="op">,</span>
+        <span class="dt">type</span><span class="op">:</span> <span class="st">&quot;POST&quot;</span><span class="op">,</span>
+        <span class="dt">data</span><span class="op">:</span> <span class="va">JSON</span>.<span class="at">stringify</span>(data)<span class="op">,</span>
+        <span class="dt">contentType</span><span class="op">:</span> <span class="st">&quot;application/json&quot;</span><span class="op">,</span>
+        <span class="dt">success</span><span class="op">:</span> <span class="kw">function</span>(response) <span class="op">{</span>
+          <span class="va">console</span>.<span class="at">log</span>(response)<span class="op">;</span>
+        <span class="op">},</span>
+        <span class="dt">error</span><span class="op">:</span> <span class="kw">function</span>(response) <span class="op">{</span>
+          <span class="va">console</span>.<span class="at">log</span>(<span class="st">&quot;error&quot;</span>)<span class="op">;</span>
+        <span class="op">}</span>
+    <span class="op">}</span>)<span class="op">;</span>
+  <span class="op">}</span></code></pre></div>
+<p>Se encargada de realizar las peticiones (POST) para obtener los datos que el usuario ha solicitado durante su búsqueda, a continuación podremos ver como esta función será pasada al componente <em>NameForm</em> que será el encargado de recoger dichos parámetros para poder ser procesados y enviados.</p>
+<h3 id="section"></h3>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript"><span class="at">handleChange</span>(event)<span class="op">{</span>
+    <span class="kw">var</span> that <span class="op">=</span> <span class="kw">this</span><span class="op">;</span>
+    <span class="kw">var</span> params <span class="op">=</span> <span class="op">{};</span>
+    <span class="va">params</span>.<span class="at">success</span> <span class="op">=</span> <span class="kw">function</span>(request<span class="op">,</span>response)<span class="op">{</span>
+      <span class="va">that</span>.<span class="at">table</span> <span class="op">=</span> response<span class="op">;</span>
+      <span class="va">that</span>.<span class="at">render</span>()<span class="op">;</span>
+      <span class="va">that</span>.<span class="at">forceUpdate</span>()<span class="op">;</span>
+    <span class="op">}</span>
+    <span class="va">params</span>.<span class="at">data</span> <span class="op">=</span> <span class="va">event</span>.<span class="va">target</span>.<span class="at">value</span><span class="op">;</span>
+    <span class="cf">if</span> (<span class="kw">this</span>.<span class="at">name</span> <span class="op">===</span> <span class="st">&quot;Wikipedia&quot;</span>)
+      <span class="va">params</span>.<span class="at">type</span> <span class="op">=</span> <span class="st">&quot;wiki&quot;</span><span class="op">;</span>
+    <span class="cf">if</span> (<span class="kw">this</span>.<span class="at">name</span> <span class="op">===</span> <span class="st">&quot;Youtube&quot;</span>)
+      <span class="va">params</span>.<span class="at">type</span> <span class="op">=</span> <span class="st">&quot;youtube&quot;</span><span class="op">;</span>
+    <span class="cf">if</span>(<span class="va">params</span>.<span class="at">data</span> <span class="op">!==</span> <span class="st">&quot;&quot;</span>)
+      <span class="va">CommonActions</span>.<span class="at">list</span>(params<span class="op">,</span> <span class="st">&quot;search&quot;</span>)<span class="op">;</span>
+  <span class="op">}</span></code></pre></div>
+<p>Este método es el encargado de indicar si hay datos relacionados con los parámetros de búsqueda introducidos por el usuario,diferenciando si la búsqueda se está realizando desde el módulo de <em>Wikipedia</em> o de <em>Youtube</em> esta función será utilizada en el componente <em>Table</em>.que hará que la tabla se muestre o no en función de si existen coincidencias entre los datos introducidos y los previamente almacenados.</p>
+<h3 id="render">render</h3>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript"> <span class="at">render</span>() <span class="op">{</span>
+    <span class="cf">return</span> (
+      <span class="op">&lt;</span>div<span class="op">&gt;</span>
+        <span class="op">&lt;</span>form onSubmit<span class="op">={</span><span class="kw">this</span>.<span class="at">handleSubmit</span><span class="op">}&gt;</span>
+        <span class="op">&lt;</span>Row<span class="op">&gt;</span>
+          <span class="op">&lt;</span>Col sm<span class="op">={</span><span class="dv">10</span><span class="op">}</span> large<span class="op">={</span><span class="dv">8</span><span class="op">}&gt;</span>
+            <span class="op">&lt;</span>h1 className<span class="op">=</span><span class="st">&quot;texto_principal_peticiones App-header&quot;</span><span class="op">&gt;</span>
+                   <span class="op">{</span><span class="kw">this</span>.<span class="at">name</span><span class="op">}</span>
+            <span class="op">&lt;</span><span class="ss">/h1&gt;</span>
+<span class="ss">          &lt;/Col</span><span class="op">&gt;</span>
+        <span class="op">&lt;</span><span class="ss">/Row&gt;</span>
+<span class="ss">        &lt;/form</span><span class="op">&gt;</span>
+        <span class="op">&lt;</span>Row<span class="op">&gt;</span>
+          <span class="op">&lt;</span>div className<span class="op">=</span><span class="st">&quot;search&quot;</span><span class="op">&gt;</span>
+            <span class="op">&lt;</span>fieldset<span class="op">&gt;</span>
+              <span class="op">&lt;</span>legend<span class="op">&gt;&lt;</span>h3<span class="op">&gt;{</span><span class="st">&quot;Nueva Peticion&quot;</span><span class="op">}&lt;</span><span class="ss">/h3&gt;&lt;/legend</span><span class="op">&gt;</span>
+              <span class="op">&lt;</span>NameForm Change<span class="op">={</span><span class="kw">this</span>.<span class="at">handleChange</span><span class="op">}</span> 
+                        solicitaDatos<span class="op">={</span><span class="kw">this</span>.<span class="at">solicitaDatos</span><span class="op">}</span> 
+                        that<span class="op">={</span><span class="kw">this</span>.<span class="at">thisPrincipal</span><span class="op">}</span> 
+                        name<span class="op">={</span><span class="kw">this</span>.<span class="at">name</span><span class="op">}</span><span class="ss">/&gt;</span>
+<span class="ss">            &lt;/fieldset</span><span class="op">&gt;</span>
+          <span class="op">&lt;</span><span class="ss">/div&gt;</span>
+<span class="ss">          &lt;div className=&quot;search&quot;&gt;</span>
+<span class="ss">            &lt;fieldset&gt;</span>
+<span class="ss">              &lt;legend&gt;Resultados&lt;/legend</span><span class="op">&gt;</span>
+              <span class="op">&lt;</span>Table rows<span class="op">={</span><span class="kw">this</span>.<span class="at">table</span><span class="op">}</span> type<span class="op">={</span><span class="kw">this</span>.<span class="at">name</span><span class="op">}</span><span class="ss">/&gt;</span>
+<span class="ss">            &lt;/fieldset</span><span class="op">&gt;</span>
+          <span class="op">&lt;</span><span class="ss">/div&gt;</span>
+<span class="ss">        &lt;/Row</span><span class="op">&gt;</span>
+      <span class="op">&lt;</span><span class="ss">/div&gt;</span>
+<span class="ss">    </span><span class="sc">)</span><span class="ss">;</span>
+<span class="ss">  }</span></code></pre></div>
+<p>Este es el método que hace visible el componente, puede apreciarse como se llama al componente <em>NameForm</em> y el componente <em>Table</em> pasándola como atributo los métodos mencionadas anteriormente para que ellos, como componente de forma independiente, realicen las funciones necesarias correspondientes.</p>
+<h2 id="nameform">NameForm</h2>
+<p>Este componente está incluido en el anterior, más concretamente es la parte que corresponde al formulario de búsqueda de nuevas peticiones. Pasamos a analizar los métodos principales que hemos comentado en el apartado anterior.</p>
+<p>### constructor</p>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript">      <span class="at">constructor</span>(props) <span class="op">{</span>
+    <span class="kw">super</span>(props)<span class="op">;</span>
+    <span class="kw">this</span>.<span class="at">props</span> <span class="op">=</span> props
+    <span class="kw">this</span>.<span class="at">name</span> <span class="op">=</span> <span class="va">props</span>.<span class="at">name</span><span class="op">;</span>
+    <span class="kw">this</span>.<span class="at">solicitaDatos</span> <span class="op">=</span> <span class="va">props</span>.<span class="at">solicitaDatos</span><span class="op">;</span>
+    <span class="kw">this</span>.<span class="at">thisPrincipal</span> <span class="op">=</span> <span class="va">props</span>.<span class="at">that</span><span class="op">;</span>
+    <span class="kw">this</span>.<span class="at">_notificationSystem</span> <span class="op">=</span> <span class="kw">null</span>
+    <span class="kw">this</span>.<span class="at">handleSubmit</span> <span class="op">=</span> <span class="kw">this</span>.<span class="va">handleSubmit</span>.<span class="at">bind</span>(<span class="kw">this</span>)<span class="op">;</span>
+  <span class="op">}</span></code></pre></div>
+<p>Método que crea el componente, podremos apreciar cómo hereda las propiedades(props) del componente que lo está utilizando (en este capo <em>Peticiones</em>) entre ellos el método <em>solicitaDatos</em> que habíamos comentado en el apartado anterior.</p>
+<h3 id="handlesubmit">handleSubmit</h3>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript"><span class="at">handleSubmit</span>(event) <span class="op">{</span>
+    <span class="va">event</span>.<span class="at">preventDefault</span>()<span class="op">;</span>
+    <span class="kw">var</span> urlpath <span class="op">=</span> <span class="st">&quot;/api/form&quot;</span><span class="op">;</span>
+    <span class="kw">var</span> data <span class="op">=</span> <span class="op">{}</span>
+    <span class="cf">if</span> (<span class="kw">this</span>.<span class="at">name</span> <span class="op">===</span> <span class="st">&quot;Wikipedia&quot;</span>)
+      <span class="va">data</span>.<span class="at">type</span> <span class="op">=</span> <span class="st">&quot;wiki&quot;</span><span class="op">;</span>
+    <span class="cf">if</span> (<span class="kw">this</span>.<span class="at">name</span> <span class="op">===</span> <span class="st">&quot;Youtube&quot;</span>)
+      <span class="va">data</span>.<span class="at">type</span> <span class="op">=</span> <span class="st">&quot;youtube&quot;</span><span class="op">;</span>
+    <span class="va">data</span>.<span class="at">search</span> <span class="op">=</span> <span class="kw">this</span>.<span class="va">refs</span>.<span class="va">search</span>.<span class="at">value</span><span class="op">;</span>
+    <span class="va">data</span>.<span class="at">num</span><span class="op">=</span> (<span class="kw">this</span>.<span class="va">refs</span>.<span class="va">number</span>.<span class="at">value</span><span class="op">!==</span><span class="st">&quot;&quot;</span>) <span class="op">?</span> <span class="kw">this</span>.<span class="va">refs</span>.<span class="va">number</span>.<span class="at">value</span> : <span class="dv">1</span><span class="op">;</span>
+    <span class="cf">if</span>(<span class="va">data</span>.<span class="at">search</span> <span class="op">!==</span> <span class="st">&quot;&quot;</span>)<span class="op">{</span>
+      <span class="kw">this</span>.<span class="at">solicitaDatos</span>(data<span class="op">,</span> <span class="st">&quot;&quot;</span><span class="op">,</span> urlpath<span class="op">,</span> <span class="kw">this</span>.<span class="at">thisPrincipal</span>)<span class="op">;</span>
+      <span class="kw">this</span>.<span class="va">_notificationSystem</span>.<span class="at">addNotification</span>(<span class="op">{</span>
+          <span class="dt">message</span><span class="op">:</span> <span class="st">&#39;Peticion enviada&#39;</span><span class="op">,</span>
+          <span class="dt">level</span><span class="op">:</span> <span class="st">&#39;success&#39;</span>
+        <span class="op">}</span>)<span class="op">;</span>
+    <span class="op">}</span>
+    <span class="cf">else</span> <span class="op">{</span>
+      <span class="cf">if</span> (<span class="kw">this</span>.<span class="at">_notificationSystem</span>)
+        <span class="kw">this</span>.<span class="va">_notificationSystem</span>.<span class="at">addNotification</span>(<span class="op">{</span>
+          <span class="dt">message</span><span class="op">:</span> <span class="st">&#39;Rellena el campo de busqueda&#39;</span><span class="op">,</span>
+          <span class="dt">level</span><span class="op">:</span> <span class="st">&#39;error&#39;</span>
+        <span class="op">}</span>)<span class="op">;</span>
+    <span class="op">}</span>
+  <span class="op">}</span></code></pre></div>
+<p>Este método se encarga de recoger los datos introducidos en el formulario y utilizando la función <em>solicitarDatos</em> del componente <em>NameForm</em> realiza las peticiones, se muestra un mensaje de confirmación en caso de que la petición se haya realizado con éxito o de error si por el contrario, no se ha introducido ningún criterio de búsqueda en el formulario.</p>
+<h3 id="render-1">render</h3>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript">   <span class="at">render</span>() <span class="op">{</span>
+    <span class="kw">var</span> numAndSearch <span class="op">=</span> <span class="st">&quot;&quot;</span><span class="op">;</span>
+    <span class="cf">if</span> (<span class="kw">this</span>.<span class="at">name</span> <span class="op">!==</span> <span class="st">&quot;Vademecum&quot;</span>) <span class="op">{</span>
+      numAndSearch <span class="op">=</span>  <span class="op">&lt;</span>Row className<span class="op">=</span><span class="st">&quot;search&quot;</span><span class="op">&gt;</span>
+                        <span class="op">&lt;</span>Column small<span class="op">={</span><span class="dv">5</span><span class="op">}</span> large<span class="op">={</span><span class="dv">3</span><span class="op">}&gt;</span>
+                          <span class="op">&lt;</span>label<span class="op">&gt;{</span><span class="st">&quot;Numero de coincidencias&quot;</span><span class="op">}&lt;</span><span class="ss">/label&gt;</span>
+<span class="ss">                          &lt;input placeholder=&quot;3&quot; </span>
+<span class="ss">                                 ref=&quot;number&quot; </span>
+<span class="ss">                                 type=&quot;number&quot;/</span><span class="op">&gt;</span>
+                        <span class="op">&lt;</span><span class="ss">/Column&gt;</span>
+<span class="ss">                        &lt;Column small=</span><span class="sc">{2}</span><span class="ss"> large=</span><span class="sc">{3}</span><span class="ss">&gt;</span>
+<span class="ss">                          &lt;Button type=&quot;submit&quot;&gt;</span>
+<span class="ss">                                 &lt;Send size={Sizes.small} /</span><span class="op">&gt;</span>
+                          <span class="op">&lt;</span><span class="ss">/Button&gt;</span>
+<span class="ss">                          &lt;NotificationSystem ref=&quot;notificationSystem&quot; /</span><span class="op">&gt;</span>
+                        <span class="op">&lt;</span><span class="ss">/Column&gt;</span>
+<span class="ss">                      &lt;/Row</span><span class="op">&gt;;</span>
+    <span class="op">}</span>
+        
+    <span class="cf">return</span> (
+      <span class="op">&lt;</span>div className<span class="op">=</span><span class="st">&quot;grid_form_request&quot;</span><span class="op">&gt;</span>
+       <span class="op">&lt;</span>form onSubmit<span class="op">={</span><span class="kw">this</span>.<span class="at">handleSubmit</span><span class="op">}&gt;</span>
+        <span class="op">&lt;</span>Row className<span class="op">=</span><span class="st">&quot;search&quot;</span><span class="op">&gt;</span>
+          <span class="op">&lt;</span>Column small<span class="op">={</span><span class="dv">12</span><span class="op">}</span> large<span class="op">={</span><span class="dv">12</span><span class="op">}&gt;</span>
+            <span class="op">&lt;</span>label<span class="op">&gt;</span><span class="dt">search</span><span class="op">:&lt;</span><span class="ss">/label&gt; </span>
+<span class="ss">            &lt;input </span>
+<span class="ss">                  placeholder={&quot;introduce la busqueda&quot;} </span>
+<span class="ss">                  onChange={this.props.Change} </span>
+<span class="ss">                  ref=&quot;search&quot; </span>
+<span class="ss">                  type=&quot;text&quot;/</span><span class="op">&gt;</span>
+          <span class="op">&lt;</span><span class="ss">/Column&gt;</span>
+<span class="ss">        &lt;/Row</span><span class="op">&gt;</span>
+        <span class="op">{</span>numAndSearch<span class="op">}</span>
+       <span class="op">&lt;</span><span class="ss">/form&gt;</span>
+<span class="ss">      &lt;/div</span><span class="op">&gt;</span>
+    )<span class="op">;</span>
+  <span class="op">}</span></code></pre></div>
+<p>Pinta el componente teniendo en cuenta, en primer lugar que no se trate del módulo vademécum ya que este no tendrá una opción de búsqueda en el que se especifiquen el número de resultados que se desea recibir. El resto del método muestra el formulario que podemos apreciar en la [figura 7].</p>
+<img src="DocsMCloud/images/busqueda_tabla.jpg" />
+<p class="footer_image">
+Figura 7
+</p>
+<h1 id="table">Table</h1>
+<p>Este es el otro componente que se incluye en <em>Peticiones</em>. Su finalidad es mostrar la tabla con los resultados de búsquedas que ya se han realizado previamente, mostrando en cada una de las filas los distintos contenidos relacionados con la misma. Cuando pulsemos en alguna de ellas el sistema nos reaccionará al componente <em>Result</em> que es encargado de mostrar el contenido.</p>
+<h2 id="constructor-1">constructor</h2>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript">    <span class="at">constructor</span>(props) <span class="op">{</span>
+    <span class="kw">super</span>(props)<span class="op">;</span>
+    <span class="kw">this</span>.<span class="at">rows</span> <span class="op">=</span> <span class="kw">this</span>.<span class="va">props</span>.<span class="at">rows</span><span class="op">;</span>
+    <span class="kw">this</span>.<span class="at">handleSubmit</span> <span class="op">=</span> <span class="kw">this</span>.<span class="va">handleSubmit</span>.<span class="at">bind</span>(<span class="kw">this</span>)<span class="op">;</span>
+  <span class="op">}</span></code></pre></div>
+<p>Crea el componente.</p>
+<h2 id="handlesubmit-1">handleSubmit</h2>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript">    <span class="at">handleSubmit</span>(event) <span class="op">{</span>
+    <span class="kw">var</span> params <span class="op">=</span> <span class="op">{};</span>
+    <span class="va">params</span>.<span class="at">success</span> <span class="op">=</span> <span class="kw">function</span>(request<span class="op">,</span>response)<span class="op">{</span>
+      <span class="va">browserHistory</span>.<span class="at">push</span>(<span class="op">{</span>
+        <span class="dt">pathname</span><span class="op">:</span> <span class="st">&#39;/result&#39;</span><span class="op">,</span>
+        <span class="dt">state</span><span class="op">:</span> <span class="op">{</span> <span class="dt">data</span><span class="op">:</span> response <span class="op">}</span>
+      <span class="op">}</span>)<span class="op">;</span>
+    <span class="op">}</span>
+    <span class="va">params</span>.<span class="at">error</span> <span class="op">=</span> <span class="kw">function</span>(response)<span class="op">{</span>
+      <span class="va">console</span>.<span class="at">log</span>(response)<span class="op">;</span>
+    <span class="op">}</span>
+    <span class="va">params</span>.<span class="at">data</span> <span class="op">=</span> <span class="va">event</span>.<span class="at">target</span>[<span class="st">&#39;id&#39;</span>]<span class="op">;</span>
+    <span class="va">params</span>.<span class="at">type</span> <span class="op">=</span> <span class="st">&quot;wiki&quot;</span><span class="op">;</span>
+    <span class="cf">if</span>(<span class="va">params</span>.<span class="at">data</span> <span class="op">!==</span> <span class="st">&quot;&quot;</span>)
+      <span class="va">CommonActions</span>.<span class="at">list</span>(params<span class="op">,</span> <span class="st">&quot;getData&quot;</span>)<span class="op">;</span>
+    <span class="va">event</span>.<span class="at">preventDefault</span>()<span class="op">;</span>
+  <span class="op">}</span></code></pre></div>
+<p>Cuando seleccionamos una fila de la tabla, se llama a esta función que nos trae el contenido con el que esta relacionado, si todo funciona correctamente se redirige al componente <em>Result</em> por medio del <em>browserHistory.push</em> añadiendo el salto a esa &quot;ruta&quot; (componente <em>Result</em>) y pesándola la información del contenido.</p>
+<h2 id="render-2">render</h2>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript">    <span class="at">render</span>()<span class="op">{</span>
+    <span class="kw">this</span>.<span class="at">rows</span> <span class="op">=</span> <span class="kw">this</span>.<span class="va">props</span>.<span class="at">rows</span><span class="op">;</span>
+    <span class="kw">var</span> length <span class="op">=</span> <span class="dv">10</span><span class="op">;</span>
+    <span class="kw">var</span> that <span class="op">=</span> <span class="kw">this</span><span class="op">;</span>
+    <span class="cf">if</span>(<span class="kw">this</span>.<span class="at">rows</span>)<span class="op">{</span>
+      <span class="kw">var</span> rows <span class="op">=</span> <span class="va">Object</span>.<span class="at">keys</span>(<span class="kw">this</span>.<span class="at">rows</span>).<span class="at">map</span>(<span class="kw">function</span> (key) <span class="op">{</span> 
+          <span class="cf">return</span> <span class="va">that</span>.<span class="at">rows</span>[key]<span class="op">;</span> 
+      <span class="op">}</span>)<span class="op">;</span>
+      length <span class="op">=</span> <span class="kw">this</span>.<span class="va">rows</span>.<span class="at">length</span><span class="op">;</span>
+      <span class="cf">return</span>(
+        <span class="op">&lt;</span>Table
+          rowHeight<span class="op">={</span><span class="dv">50</span><span class="op">}</span>
+          rowsCount<span class="op">={</span>length<span class="op">}</span>
+          width<span class="op">={</span><span class="dv">1200</span><span class="op">}</span>
+          height<span class="op">={</span><span class="dv">50</span><span class="op">*</span>(length<span class="op">+</span><span class="dv">1</span>)<span class="op">}</span>
+          headerHeight<span class="op">={</span><span class="dv">50</span><span class="op">}&gt;</span>
+          <span class="op">&lt;</span>Column
+            header<span class="op">={&lt;</span>Cell<span class="op">&gt;{</span><span class="st">&quot;Description&quot;</span><span class="op">}&lt;</span><span class="ss">/Cell&gt;}</span>
+<span class="ss">            cell={&lt;TextCellName data={rows} col=&quot;data&quot; col2=&quot;name&quot;/</span><span class="op">&gt;}</span>
+            width<span class="op">={</span><span class="dv">600</span><span class="op">}</span>
+            fixed<span class="op">={</span><span class="kw">true</span><span class="op">}</span>
+            align<span class="op">={</span><span class="st">&#39;center&#39;</span><span class="op">}</span>
+          <span class="ss">/&gt;</span>
+<span class="ss">          &lt;Column</span>
+<span class="ss">            header={&lt;Cell&gt;{&quot;leer&quot;}&lt;/Cell</span><span class="op">&gt;}</span>
+            cell<span class="op">={</span>(<span class="op">{</span>rowIndex<span class="op">,</span> ...<span class="at">props</span><span class="op">}</span>) <span class="op">=&gt;</span> (
+              <span class="op">&lt;</span>Button id<span class="op">={</span>rows[rowIndex][<span class="st">&quot;name&quot;</span>]<span class="op">}</span> 
+                     onClick<span class="op">={</span><span class="kw">this</span>.<span class="at">handleSubmit</span><span class="op">}&gt;</span>
+                 Read
+              <span class="op">&lt;</span><span class="ss">/Button&gt;</span>
+<span class="ss">            </span><span class="sc">)</span><span class="ss">}</span>
+<span class="ss">            width=</span><span class="sc">{600}</span>
+<span class="ss">            fixed={true}</span>
+<span class="ss">            align={&#39;center&#39;}</span>
+<span class="ss">          /</span><span class="op">&gt;</span>
+        <span class="op">&lt;</span><span class="ss">/Table&gt;</span>
+<span class="ss">      </span><span class="sc">)</span><span class="ss">;</span>
+<span class="ss">    }</span>
+<span class="ss">    else </span>
+<span class="ss">      return</span><span class="sc">(</span><span class="ss">&lt;div&gt;&quot;Enter search...&quot;&lt;/div</span><span class="op">&gt;</span>)<span class="op">;</span>
+  <span class="op">}</span></code></pre></div>
+<p>Esta función muestra la tabla de resultados en caso de que los haya (<em>if(this.rows)</em>) si no simplemente mostrará un texto indicando al usuario que introduzca una nueva búsqueda.</p>
+<h1 id="result">Result</h1>
+<p>Este es el componente más sencillo de todos, podríamos decir que es el componente mínimo que podemos crear en <em>ReactJS</em>, ya que su única funcionalidad es mostrar información los únicos métodos que tiene son el <em>constructor</em> y el render para mostrar la información en formato <em>HTML</em>.</p>
+<h2 id="constructor-2">constructor</h2>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript">    <span class="at">constructor</span>(props)<span class="op">{</span>
+    <span class="kw">super</span>(props)<span class="op">;</span>
+    <span class="cf">if</span> (<span class="va">Array</span>.<span class="at">isArray</span>(<span class="va">props</span>.<span class="va">location</span>.<span class="va">state</span>.<span class="at">data</span>))
+      <span class="kw">this</span>.<span class="at">datos</span> <span class="op">=</span> <span class="va">props</span>.<span class="va">location</span>.<span class="va">state</span>.<span class="at">data</span>[<span class="dv">0</span>].<span class="at">data</span><span class="op">;</span>
+    <span class="cf">else</span>
+      <span class="kw">this</span>.<span class="at">datos</span> <span class="op">=</span> <span class="va">props</span>.<span class="va">location</span>.<span class="va">state</span>.<span class="va">data</span>.<span class="at">data</span><span class="op">;</span>
+  <span class="op">}</span></code></pre></div>
+<p>El componente se crea y recibe una array con los datos que deberá mostrar en su método render.</p>
+<h2 id="render-3">render</h2>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript">    <span class="at">render</span>() <span class="op">{</span>
+    <span class="cf">return</span> (
+      <span class="op">&lt;</span>div<span class="op">&gt;</span>
+        <span class="op">&lt;</span>Row isColumn<span class="op">&gt;</span>
+         <span class="op">&lt;</span>h1 className<span class="op">=</span><span class="st">&quot;texto_principal_peticiones&quot;</span><span class="op">&gt;{</span><span class="kw">this</span>.<span class="va">datos</span>.<span class="at">name</span><span class="op">}&lt;</span><span class="ss">/h1&gt;</span>
+<span class="ss">        &lt;/Row</span><span class="op">&gt;</span>
+        <span class="op">&lt;</span>Row isColumn<span class="op">&gt;</span>
+          <span class="op">&lt;</span>div className<span class="op">=</span><span class="st">&quot;search&quot;</span><span class="op">&gt;</span>
+            <span class="op">&lt;</span>fieldset<span class="op">&gt;</span>
+              <span class="op">&lt;</span>legend<span class="op">&gt;&lt;</span>h3<span class="op">&gt;</span>Contenido<span class="op">&lt;</span><span class="ss">/h3&gt;&lt;/legend</span><span class="op">&gt;</span>
+                <span class="op">{</span><span class="kw">this</span>.<span class="va">datos</span>.<span class="at">content</span><span class="op">}</span>
+            <span class="op">&lt;</span><span class="ss">/fieldset&gt;</span>
+<span class="ss">          &lt;/div</span><span class="op">&gt;</span>
+        <span class="op">&lt;</span><span class="ss">/Row&gt;</span>
+<span class="ss">      &lt;/div</span><span class="op">&gt;</span>
+    )<span class="op">;</span>
+  <span class="op">}</span></code></pre></div>
+<p>Este método render simplemente muestra el título del contenido que se está visualizando y a continuación el desarrollo del mismo. En la figura 8 se refleja la vista del componente, siguiendo con el ejemplo de la figura xxx del componente peticiones donde se mostraba una tabla con los resultados de la búsqueda.</p>
+<img src="DocsMCloud/images/react/resultado_wiki.png" />
+<p class="footer_image">
+Figura 8
+</p>
+<h2 id="core-1">Core</h2>
+<h3 id="estructura">Estructura</h3>
+<p>Gracias a nuestro ecosistema nodeJS podemos hacer un desarrollo ligero y directo con un flujo de ejecución controlado.</p>
+<p>Las principales características de nuestro core son:</p>
+<h5 id="servidor-rest-http-server.js">Servidor Rest HTTP: server.js</h5>
+<p>Lo primero que buscamos en el cliente de este sistema es un proceso o servicio que atienda peticiones de los usuarios, lo mas sencillo para lograr esto es el ya bien conocido servidor HTTP, estas palabras en nodejs nos llevaron a Express una gran librería que nos da justamente eso, los métodos necesarios para tener un servicio de escucha atendiendo peticiones de la manera mas ligera posible.</p>
+<p>Este entonces es el primer modulo de nuestro core a partir de el funciona todo el sistema, este proceso escuchara por el puerto 3001 y se comunicara automáticamente con el puerto 3000 reservado para la GUI.</p>
+<p>El modulo consiste en un servicio de escucha http con los métodos para contestar a todas las posibles peticiones, al ser el comienzo de la ejecución de el core se encargara también de crear el resto de módulos ademas de cargar posibles configuraciones.</p>
+<h5 id="modulo-principal-petitionhandler.js">Modulo principal: petitionhandler.js</h5>
+<p>El modulo principal encargado de la funcionalidad de la parte cliente de MCloud es el manejador de peticiones. Se encargara del manejo de peticiones, su orden, el encapsulamiento de estas dentro de paquetes... El manejador de peticiones se dedicara a recoger la información brindada por nuestro servidor y convertirla en paquetes que almacenara en el sistema de ficheros de nuestro so.</p>
+<p>En el también podremos definir el horario de envío de peticiones de MCloud y se encargara de todas las operaciones con archivos binarios como puede ser la compression o descompresión de archivos.</p>
+<p>Este modulo es el encargado de ejecutar los demás programas módulos para MCloud.</p>
+<h5 id="modulo-comunicación-ftpwrapper.js">Modulo comunicación: ftpwrapper.js</h5>
+<p>El modulo de comunicación es ftpwrapper, es un programa estático que envuelve el protocolo normal File Transmission Protocol y agrega el código de el propio protocolo que usamos en MCloud para la transferencia de peticiones.</p>
+<p>Como ya hemos dicho, el se dedicara de hacer llegar las peticiones al proveedor el que tendrá que tener un servidor ftp en escucha para atender las peticiones de este cliente.</p>
+<h5 id="modulo-almacenamiento-data.js">Modulo Almacenamiento: data.js</h5>
+<p>Este seria el ultimo modulo principal de el core de el cliente, el se encargara de la tarea de almacenar todos los datos obtenidos delegando su almacenamiento final en disco a un servicio Mongodb personalizado para MCloud.</p>
+<p>Contiene los métodos necesarios para guardar información con mongodb y también la de su acceso o modificación.</p>
+<h2 id="servidor-http-server.js">Servidor HTTP (Server.js)</h2>
+<p>Dependencias: * <strong>ExpressJS</strong> * fs de node</p>
+<p>Path: ./MCloud/src/core</p>
+<p>Clase principal del backend de la aplicación, en ella se encuentra el punto de entrada del motor node, y manejaremos todo lo relacionado a la infraestructura web, ayudandonos para ello de la libreria Express.</p>
+<p>Es responsable de la creacion de los demas modulos pero sobre todo el modulo principal (petitionhandler.js) antes de ponerse a la escucha de peticiones</p>
+<h4 id="ejemplo-de-uso">Ejemplo de uso</h4>
+<p>En server.js podemos escribir todo lo relacionado con la API web de una forma sencilla, una forma de hacer que nuestra aplicación respondiera a la petición get de nuestra aplicacion en la ruta /api seria:</p>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript">
+<span class="kw">const</span> express <span class="op">=</span> <span class="at">require</span>(<span class="st">&#39;express&#39;</span>)<span class="op">;</span>
+<span class="kw">const</span> app <span class="op">=</span> <span class="at">express</span>()<span class="op">;</span>
+
+<span class="va">app</span>.<span class="at">get</span>(<span class="st">&#39;/api&#39;</span><span class="op">,</span> (req<span class="op">,</span> res) <span class="op">=&gt;</span> <span class="op">{</span>
+    <span class="at">alert</span>(<span class="st">&quot;Hola mundo&quot;</span>)<span class="op">;</span>
+<span class="op">}</span>)<span class="op">;</span></code></pre></div>
+<p><strong>req</strong> es un objeto que contiene información sobre las peticiones HTTP generadas en ese evento, <strong>res</strong> Es el objeto que vas a construir en respuesta a esa petición.</p>
+<h3 id="puntos-de-entrada-del-servidor">Puntos de entrada del servidor:</h3>
+<h5 id="apisearch"><a href="https://github.com/MutakamwoyoCloud/MCloud/wiki/search">/api/search</a></h5>
+<p>Realiza una peticion de una nueva descarga sobre el sistema, esta llamada necesita un json de busqueda. * Type: POST * json: <code>{search : &quot;busqueda&quot;, num : &quot;modulo&quot; }</code></p>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript"><span class="va">app</span>.<span class="at">get</span>(<span class="st">&#39;/api/search&#39;</span><span class="op">,</span> (req<span class="op">,</span> res<span class="op">,</span> next) <span class="op">=&gt;</span> <span class="op">{</span>
+  <span class="kw">const</span> param <span class="op">=</span> <span class="va">req</span>.<span class="va">query</span>.<span class="at">data</span><span class="op">;</span>
+  <span class="kw">const</span> type <span class="op">=</span> <span class="va">req</span>.<span class="va">query</span>.<span class="at">type</span><span class="op">;</span>
+
+  <span class="cf">if</span> (<span class="op">!</span>param) <span class="op">{</span>
+    <span class="va">res</span>.<span class="at">json</span>(<span class="op">{</span>
+      <span class="dt">error</span><span class="op">:</span> <span class="st">&#39;Missing required parameter `data`&#39;</span><span class="op">,</span>
+    <span class="op">}</span>)<span class="op">;</span>
+    <span class="cf">return</span><span class="op">;</span>
+  <span class="op">}</span>
+  <span class="va">petition_handler</span>.<span class="at">search</span>(<span class="kw">function</span>(dataRes)<span class="op">{</span>
+    <span class="va">res</span>.<span class="at">send</span>(dataRes)<span class="op">;</span>
+    <span class="at">next</span>()<span class="op">;</span>
+  <span class="op">},</span>param<span class="op">,</span> type)<span class="op">;</span>
+<span class="op">}</span>)<span class="op">;</span></code></pre></div>
+<h5 id="apiform"><a href="https://github.com/MutakamwoyoCloud/MCloud/wiki/form">/api/form</a></h5>
+<p>Realiza una peticion de una nueva descarga sobre el sistema, esta llamada necesita un json de busqueda. * Type: POST * json: <code>{search : &quot;busqueda&quot;, num : &quot;modulo&quot; }</code></p>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript"><span class="va">app</span>.<span class="at">post</span>(<span class="st">&#39;/api/form&#39;</span><span class="op">,</span> (req<span class="op">,</span> res) <span class="op">=&gt;</span> <span class="op">{</span>
+    <span class="va">console</span>.<span class="at">log</span>(<span class="st">&quot;generando peticion...&quot;</span>)<span class="op">;</span>
+    <span class="va">petition_handler</span>.<span class="at">add_petition</span>((<span class="va">req</span>.<span class="at">body</span>))<span class="op">;</span>
+    <span class="cf">return</span> <span class="kw">true</span><span class="op">;</span>
+<span class="op">}</span>)<span class="op">;</span></code></pre></div>
+<h5 id="llamadas-api-test">LLamadas API TEST</h5>
+<p>Tambien tenemos entradas para probar las funcionalidades de MCloud o arreglar bugs en el que caso de que ocurrieran: * /api/ * push * pull * fetch * flush * generate</p>
+<p>Son de tipo Get para su acceso a traves de URL, sirven para comunicarse con el modulo principal de forma manual.</p>
+<h2 id="modulo-principal-petitionhandler.js-1">Modulo Principal (PetitionHandler.js)</h2>
+<p>Dependencias: * modulo Archiver. * fs de node</p>
+<p>localizacion: ./MCloud/src/core</p>
+<p>Clase de la parte backend de la aplicación que se encargará de manejar las peticiones que se van a enviar al otro extremo y comprimirlas en paquetes.</p>
+<p>Es el modulo principal del core, se encargara de manejar otros modulos al igual de atender a las peticiones que le pase nuestro servidor.</p>
+<h2 id="metodos-principales">Metodos Principales</h2>
+<h3 id="constructor-3">Constructor</h3>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript"><span class="kw">var</span> PH <span class="op">=</span> <span class="va">module</span>.<span class="at">exports</span> <span class="op">=</span> <span class="kw">function</span>(package_size)<span class="op">{</span>
+
+  <span class="kw">this</span>.<span class="at">data</span> <span class="op">=</span> <span class="kw">new</span> <span class="va">_model</span>.<span class="at">Data</span>()<span class="op">;</span>
+  <span class="kw">this</span>.<span class="at">emitter</span> <span class="op">=</span> <span class="kw">new</span> <span class="va">events</span>.<span class="at">EventEmitter</span>()<span class="op">;</span>
+
+  <span class="co">//console.log(_model);</span>
+  <span class="kw">this</span>.<span class="at">_qoldidx</span> <span class="op">=</span><span class="dv">1</span><span class="op">;</span>
+  <span class="kw">this</span>.<span class="at">_qnewidx</span> <span class="op">=</span><span class="dv">1</span><span class="op">;</span>
+  <span class="kw">this</span>.<span class="at">_qstorage</span><span class="op">={};</span>
+
+  <span class="kw">this</span>.<span class="at">_package_size</span> <span class="op">=</span> package_size<span class="op">;</span>
+  <span class="kw">this</span>.<span class="at">_petitionsObj</span> <span class="op">=</span> <span class="op">{};</span>
+  <span class="kw">this</span>.<span class="at">_petitionsNum</span> <span class="op">=</span> <span class="op">{};</span>
+
+  <span class="kw">this</span>.<span class="at">options</span> <span class="op">=</span> <span class="op">{</span>
+    <span class="dt">gzip</span><span class="op">:</span> <span class="kw">true</span><span class="op">,</span>
+    <span class="dt">store</span><span class="op">:</span> <span class="kw">true</span> <span class="co">// Sets the compression method to STORE.</span>
+  <span class="op">};</span>
+<span class="op">};</span></code></pre></div>
+<p>Usado para instanciar un objeto manejador de peticiones. El parametro package_size sirve para determinar el tamaño que va a tener en peticiones cada paquete comprimido. packa_size = 3 significa que cada paquete va a tener 3 peticiones.</p>
+<p>qoldix y qnewidx son indices que nos sirven para saber el estado o el número de elementos de nuestra cola, qstorage será la memoria que guarde las preparadas en la cola preparadas para ser encoladas mientras que _petitions se encargaŕa de tener guardadas en memoria las peticiones hasta que se alcance el número de paquetes deseado.</p>
+<p>La relacion del modulo principal con el modulo de almacenamiento es 1:1 por lo tanto sera tambien el encargado de crearlo y su control.</p>
+<h3 id="funciones-relacionadas-a-la-cola-de-peticiones">Funciones relacionadas a la cola de peticiones</h3>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript">
+<span class="va">PH</span>.<span class="va">prototype</span>.<span class="at">size</span> <span class="op">=</span> <span class="kw">function</span>()<span class="op">{</span>
+  <span class="cf">return</span> <span class="kw">this</span>.<span class="at">_qnewidx</span> <span class="op">-</span> <span class="kw">this</span>.<span class="at">_qoldidx</span><span class="op">;</span>
+<span class="op">};</span>
+
+<span class="va">PH</span>.<span class="va">prototype</span>.<span class="at">enqueue</span> <span class="op">=</span> <span class="kw">function</span>(data) <span class="op">{</span>
+  <span class="kw">this</span>.<span class="at">_qstorage</span>[<span class="kw">this</span>.<span class="at">_qnewidx</span>] <span class="op">=</span> data<span class="op">;</span>
+  <span class="kw">this</span>.<span class="at">_qnewidx</span><span class="op">++;</span>
+<span class="op">};</span>
+
+<span class="va">PH</span>.<span class="va">prototype</span>.<span class="at">dequeue</span> <span class="op">=</span> <span class="kw">function</span>()<span class="op">{</span>
+  <span class="kw">var</span> oldIdx <span class="op">=</span> <span class="kw">this</span>.<span class="at">_qoldidx</span><span class="op">,</span>
+      newIdx <span class="op">=</span> <span class="kw">this</span>.<span class="at">_qnewidx</span><span class="op">,</span>
+      toDelete<span class="op">;</span>
+
+  <span class="cf">if</span> (oldIdx <span class="op">!==</span> newIdx)<span class="op">{</span>
+    toDelete <span class="op">=</span> <span class="kw">this</span>.<span class="at">_qstorage</span>[oldIdx]<span class="op">;</span>
+    <span class="kw">delete</span> <span class="kw">this</span>.<span class="at">_qstorage</span>[oldIdx]<span class="op">;</span>
+    <span class="kw">this</span>.<span class="at">_qoldidx</span><span class="op">++;</span>
+
+    <span class="cf">return</span> toDelete<span class="op">;</span>
+  <span class="op">}</span>
+<span class="op">};</span></code></pre></div>
+<p>Funciones standar de una cola: * size: nos devuelve el numero de elementos * enqueue: encola el elemento data, normalmente un identificador para respetar el orden. * dequeue: quita un elemento de la cola y lo devuelve</p>
+<h3 id="add_petition">add_petition</h3>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript"><span class="va">PH</span>.<span class="va">prototype</span>.<span class="at">add_petition</span><span class="op">=</span> <span class="kw">function</span>(data)<span class="op">{</span>
+
+  <span class="cf">if</span> (<span class="op">!</span><span class="kw">this</span>.<span class="at">_petitionsObj</span>[<span class="va">data</span>.<span class="at">type</span>])<span class="op">{</span>
+    <span class="kw">this</span>.<span class="at">_petitionsObj</span>[<span class="va">data</span>.<span class="at">type</span>] <span class="op">=</span> []<span class="op">;</span>
+    <span class="kw">this</span>.<span class="at">_petitionsNum</span>[<span class="va">data</span>.<span class="at">type</span>] <span class="op">=</span> <span class="dv">0</span><span class="op">;</span>
+  <span class="op">}</span>
+
+  <span class="kw">this</span>.<span class="at">_petitionsObj</span>[<span class="va">data</span>.<span class="at">type</span>][<span class="kw">this</span>.<span class="at">_petitionsNum</span>[<span class="va">data</span>.<span class="at">type</span>]] <span class="op">=</span> data<span class="op">;</span>
+  <span class="kw">this</span>.<span class="at">_petitionsNum</span>[<span class="va">data</span>.<span class="at">type</span>]<span class="op">++;</span>
+  <span class="va">console</span>.<span class="at">log</span>(<span class="kw">this</span>.<span class="at">_petitionsNum</span>[<span class="va">data</span>.<span class="at">type</span>])<span class="op">;</span>
+  <span class="va">console</span>.<span class="at">log</span>(<span class="kw">this</span>.<span class="at">_package_size</span>)<span class="op">;</span>
+  <span class="cf">if</span> (<span class="kw">this</span>.<span class="at">_petitionsNum</span>[<span class="va">data</span>.<span class="at">type</span>] <span class="op">===</span> <span class="kw">this</span>.<span class="at">_package_size</span>)<span class="op">{</span>
+    <span class="at">create_package</span>(<span class="kw">this</span><span class="op">,</span> <span class="va">data</span>.<span class="at">type</span>)<span class="op">;</span>
+  <span class="op">}</span>
+<span class="op">};</span></code></pre></div>
+<p>Esta funcion se encarga de almacenar una petición en memoria y de crear un paquete en caso de que se haya alcanzado package_size, el paquete se encolara para respetar su orden y su tipo ya que al ser MCloud un sistema modular de conocimientos podremos tener distintos tipos de peticiones.</p>
+<h3 id="create_package">create_package</h3>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript"><span class="co">//this function create a package and enqueue</span>
+<span class="kw">function</span> <span class="at">create_package</span>(self<span class="op">,</span> type)<span class="op">{</span>
+
+  <span class="va">self</span>.<span class="va">emitter</span>.<span class="at">on</span>(<span class="st">&quot;newPackage&quot;</span><span class="op">,</span> <span class="kw">function</span>(id)<span class="op">{</span>
+
+    <span class="kw">var</span> archive <span class="op">=</span> <span class="at">archiver</span>(<span class="st">&quot;tar&quot;</span><span class="op">,</span> <span class="op">{</span>
+      <span class="dt">gzip</span><span class="op">:</span> <span class="kw">true</span><span class="op">,</span>
+      <span class="dt">store</span><span class="op">:</span> <span class="kw">true</span> <span class="co">// Sets the compression method to STORE.</span>
+    <span class="op">}</span>)<span class="op">;</span>
+
+    <span class="co">// good practice to catch this error explicitly</span>
+    <span class="va">archive</span>.<span class="at">on</span>(<span class="st">&quot;error&quot;</span><span class="op">,</span> <span class="kw">function</span>(err) <span class="op">{</span>
+      <span class="cf">throw</span> err<span class="op">;</span>
+    <span class="op">}</span>)<span class="op">;</span>
+
+    <span class="kw">var</span> output <span class="op">=</span> <span class="va">fs</span>.<span class="at">createWriteStream</span>(...)<span class="op">;</span>
+
+    <span class="co">// listen for all archive data to be written</span>
+    <span class="va">output</span>.<span class="at">on</span>(<span class="st">&quot;close&quot;</span><span class="op">,</span> <span class="kw">function</span>() <span class="op">{</span>
+    <span class="op">}</span>)<span class="op">;</span>
+
+    <span class="va">archive</span>.<span class="at">pipe</span>(output)<span class="op">;</span>
+
+    <span class="va">self</span>.<span class="at">enqueue</span>(id)<span class="op">;</span>
+
+    <span class="cf">for</span> (<span class="kw">var</span> i <span class="op">=</span> <span class="dv">0</span><span class="op">,</span> len <span class="op">=</span> <span class="va">self</span>.<span class="at">_petitionsObj</span>[type].<span class="at">length</span><span class="op">;</span> i <span class="op">&lt;</span> len<span class="op">;</span> i<span class="op">++</span>)<span class="op">{</span>
+      <span class="va">archive</span>.<span class="at">append</span>(...)<span class="op">;</span>
+    <span class="op">}</span>
+    <span class="va">archive</span>.<span class="at">finalize</span>()<span class="op">;</span>
+    <span class="va">self</span>.<span class="at">reset</span>(type)<span class="op">;</span>
+  <span class="op">}</span>)<span class="op">;</span>
+
+<span class="va">self</span>.<span class="va">data</span>.<span class="at">do</span>(...)<span class="op">;</span>
+
+<span class="op">}</span></code></pre></div>
+<p>Función estatica de la clase que se encarga de generar un paquete con el identificador (id) de la petición pasado por parametros y la referencia a memoria (petitions) donde se encuentren nuestras peticiones almacenadas.</p>
+<h3 id="receive_package">receive_package</h3>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript"><span class="kw">function</span> <span class="at">receive_package</span>(self)<span class="op">{</span>
+  <span class="kw">var</span> pull_folder <span class="op">=</span> pullFolder<span class="op">;</span>
+  <span class="kw">var</span> myself <span class="op">=</span> self<span class="op">;</span>
+  <span class="va">fs</span>.<span class="at">readdir</span>(pull_folder<span class="op">,</span> (err<span class="op">,</span> files) <span class="op">=&gt;</span> <span class="op">{</span>
+    <span class="va">files</span>.<span class="at">forEach</span>(file <span class="op">=&gt;</span> <span class="op">{</span>
+      <span class="kw">var</span> typePetition <span class="op">=</span> ...
+      <span class="kw">var</span> distFolder <span class="op">=</span> <span class="op">;</span>...
+      <span class="cf">if</span> (typePetition <span class="op">===</span> <span class="st">&quot;youtube&quot;</span>)<span class="op">{</span>
+        distFolder <span class="op">=</span> ...
+      <span class="op">}</span>
+      <span class="va">fs</span>.<span class="at">mkdirSync</span>(distFolder)<span class="op">;</span>
+      <span class="va">tar</span>.<span class="at">x</span>(<span class="op">{</span>
+        <span class="dt">file</span><span class="op">:</span> pull_folder<span class="op">+</span>file<span class="op">,</span>
+        <span class="dt">cwd </span><span class="op">:</span> distFolder
+        <span class="op">}</span>).<span class="at">then</span>(_<span class="op">=&gt;</span> <span class="op">{</span>
+        <span class="va">fs</span>.<span class="at">readdirSync</span>(distFolder).<span class="at">forEach</span>(<span class="kw">function</span>(file_decompress<span class="op">,</span>index)<span class="op">{</span>
+          <span class="kw">var</span> name_search <span class="op">=</span> ...
+          <span class="kw">var</span> json_insert <span class="op">=</span> <span class="op">{};</span>
+          <span class="va">console</span>.<span class="at">log</span>(<span class="va">file</span>.<span class="at">split</span>(<span class="st">&quot;_&quot;</span>)[<span class="dv">0</span>])<span class="op">;</span>
+          <span class="cf">if</span>(typePetition <span class="op">!==</span> <span class="st">&quot;youtube&quot;</span>)<span class="op">{</span>
+            ...
+          <span class="op">}</span> <span class="cf">else</span> <span class="op">{</span>
+            ...
+          <span class="op">}</span>
+          <span class="cf">if</span> (typePetition <span class="op">===</span> <span class="st">&quot;wiki&quot;</span>)<span class="op">{</span>
+            ...
+          <span class="op">}</span> <span class="cf">else</span> <span class="cf">if</span> (typePetition <span class="op">===</span> <span class="st">&quot;vademecum&quot;</span>)<span class="op">{</span>
+            ...
+          <span class="op">}</span>
+        <span class="op">}</span>)<span class="op">;</span>
+      <span class="op">}</span>)<span class="op">;</span>
+      <span class="va">self</span>.<span class="va">emitter</span>.<span class="at">on</span>(<span class="st">&quot;pulled&quot;</span><span class="op">,</span> <span class="kw">function</span>()<span class="op">{</span>
+        <span class="va">fs</span>.<span class="at">appendFile</span>(...) <span class="op">{</span>
+            <span class="cf">if</span>(err) <span class="op">{</span>
+                <span class="cf">return</span> <span class="va">console</span>.<span class="at">log</span>(err)<span class="op">;</span>
+            <span class="op">}</span>
+            <span class="va">console</span>.<span class="at">log</span>(<span class="st">&quot;The file was saved!&quot;</span>)<span class="op">;</span>
+        <span class="op">}</span>)<span class="op">;</span>
+        <span class="cf">if</span>( <span class="va">fs</span>.<span class="at">existsSync</span>(...) ) <span class="op">{</span>
+          <span class="at">deleteFolderRecursive</span>(...)<span class="op">;</span>
+          <span class="va">self</span>.<span class="va">data</span>.<span class="at">do</span>(...)<span class="op">;</span>
+          <span class="va">console</span>.<span class="at">log</span>(file)<span class="op">;</span>
+          <span class="va">fs</span>.<span class="at">unlinkSync</span>(__dirname<span class="op">+</span><span class="st">&quot;/pull/&quot;</span><span class="op">+</span>file)<span class="op">;</span>
+        <span class="op">}</span>
+      <span class="op">}</span>)
+    <span class="op">}</span>)<span class="op">;</span>
+  <span class="op">}</span>)<span class="op">;</span>
+<span class="op">}</span></code></pre></div>
+<p>Función estatica de la clase que se encarga de descomprimir todo lo que se encuentre en la ./pull/ y almacenar todos los json resultantes con los datos en la base de datos. Elimina todos los archivos descargados y descomprimidos cuando estos se han guardado en la base de datos.</p>
+<h3 id="scheduler">Scheduler</h3>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript"><span class="kw">var</span> executeJobTime <span class="op">=</span> <span class="st">&quot;&quot;</span><span class="op">;</span>
+<span class="kw">var</span> time <span class="op">=</span> <span class="op">{};</span>
+  <span class="va">time</span>.<span class="at">hour</span> <span class="op">=</span> <span class="dv">22</span><span class="op">;</span>
+  <span class="va">time</span>.<span class="at">minute</span> <span class="op">=</span> <span class="dv">0</span><span class="op">;</span>
+<span class="kw">var</span> timeFinish <span class="op">=</span> <span class="op">{};</span>
+  <span class="va">timeFinish</span>.<span class="at">hour</span> <span class="op">=</span> <span class="dv">7</span><span class="op">;</span>
+  <span class="va">timeFinish</span>.<span class="at">minute</span> <span class="op">=</span> <span class="dv">0</span><span class="op">;</span>
+<span class="va">schedule</span>.<span class="at">scheduleJob</span>(time<span class="op">,</span> <span class="kw">function</span>()<span class="op">{</span>
+  <span class="va">ftpw</span>.<span class="at">exec</span>(<span class="va">ftpw</span>.<span class="va">action</span>.<span class="at">push</span>)<span class="op">;</span>
+  executeJobTime <span class="op">=</span> <span class="at">setTimeout</span>(<span class="kw">function</span>()<span class="op">{</span>
+    <span class="va">ftpw</span>.<span class="at">exec</span>(<span class="va">ftpw</span>.<span class="va">action</span>.<span class="at">pull</span>)<span class="op">;</span>
+  <span class="op">},</span> <span class="dv">1000</span><span class="op">*</span><span class="dv">60</span><span class="op">*</span><span class="dv">60</span>)<span class="op">;</span>
+<span class="op">}</span>)<span class="op">;</span>
+<span class="va">schedule</span>.<span class="at">scheduleJob</span>(timeFinish<span class="op">,</span> <span class="kw">function</span>()<span class="op">{</span>
+  <span class="cf">if</span>(executeJobTime <span class="op">!==</span> <span class="st">&quot;&quot;</span>)<span class="op">{</span>
+    <span class="at">clearTimeout</span>(executeJobTime)<span class="op">;</span>
+  <span class="op">}</span>
+<span class="op">}</span>)<span class="op">;</span></code></pre></div>
+<p>Conjunto privado de objetos y funciones de nuestro modulo principal, se encarga de planificar el horario de comunicacion con el otro extremo del sistema y programar trabajos.</p>
+<h3 id="prueba-de-uso">Prueba de uso</h3>
+<p>En el siguiente ejemplo vamos a crear un manejador que cree paquetes cada dos peticiones y despues vamos a recorrer un bucle guardando &quot;prueba&quot; en cada peticion.</p>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript"><span class="kw">var</span> n <span class="op">=</span> <span class="dv">2</span><span class="op">;</span>
+<span class="kw">var</span> petition_hander <span class="op">=</span> <span class="kw">new</span> <span class="at">PH</span>(n)<span class="op">;</span>
+
+<span class="cf">for</span> (<span class="kw">var</span> i <span class="op">=</span> <span class="dv">0</span><span class="op">,</span> len <span class="op">=</span> <span class="dv">10</span><span class="op">;</span> i <span class="op">&lt;</span> len<span class="op">;</span> i<span class="op">++</span>)<span class="op">{</span>
+  <span class="kw">var</span> prueba <span class="op">=</span> <span class="st">&quot;prueba&quot;</span><span class="op">;</span>
+  <span class="va">petition_hander</span>.<span class="at">add_petition</span>(prueba)<span class="op">;</span>
+
+<span class="op">}</span></code></pre></div>
+<p>Resultado:</p>
+<p>nPaquetes= len/n = 5 paquetes de dos peticiones, len%n = 0 por lo tanto se han empaquetado todas las peticiones. ## Modulo FTP (FTwrapper.js)</p>
+<p>Dependencia: modulo FTP.</p>
+<p>localizacion: ./MCloud/src/core</p>
+<p>Funcionalidad de la parte backend del servidor (node) que se encargará de la parte cliente-servidor relativa al protocolo de comunicaciones necesario para enviar los paquetes con peticiones.</p>
+<p>Es el responsable de la implementacion de las distintas funcionalidades de nuestro protocolo de comunicaciones sobre ftp:</p>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript"><span class="kw">var</span> action <span class="op">=</span> <span class="op">{</span>
+    <span class="dt">idle </span><span class="op">:</span> <span class="dv">0</span><span class="op">,</span>
+    <span class="dt">push </span><span class="op">:</span> <span class="dv">1</span><span class="op">,</span>
+    <span class="dt">pull </span><span class="op">:</span> <span class="dv">2</span><span class="op">,</span>
+    <span class="dt">fetch </span><span class="op">:</span> <span class="dv">3</span><span class="op">,</span>
+    <span class="dt">flush </span><span class="op">:</span> <span class="dv">4</span>
+<span class="op">};</span></code></pre></div>
+<h2 id="metodos-principales-1">metodos principales</h2>
+<h3 id="make_operations">make_operations</h3>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript"><span class="kw">function</span> <span class="at">make_operations</span>(list)<span class="op">{</span>
+  <span class="va">console</span>.<span class="at">log</span>(<span class="st">&quot;estoy dentro del directorio&quot;</span>)<span class="op">;</span>
+  <span class="va">console</span>.<span class="at">dir</span>(list)<span class="op">;</span>
+<span class="op">}</span></code></pre></div>
+<p>Función que se llamará una vez la petición de <strong>entrada</strong> ftp tenga exito, en este caso lo único que haría es listar el contenido del sistema de ficheros de entrada de nuestro servidor ftp.</p>
+<h3 id="evento-ready">Evento ready</h3>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript"><span class="va">c</span>.<span class="at">on</span>(<span class="st">&#39;ready&#39;</span><span class="op">,</span> <span class="kw">function</span>() <span class="op">{</span>
+  <span class="va">c</span>.<span class="at">list</span>(<span class="kw">function</span>(err<span class="op">,</span> list) <span class="op">{</span>
+    <span class="cf">if</span> (err) <span class="cf">throw</span> err<span class="op">;</span>
+    <span class="at">make_operations</span>(list)<span class="op">;</span>
+    <span class="va">c</span>.<span class="at">end</span>()<span class="op">;</span>
+  <span class="op">}</span>)<span class="op">;</span>
+<span class="op">}</span>)<span class="op">;</span>
+}</code></pre></div>
+<p>c es el objeto sacado de la dependencia ftp donde guardamos la estancia del cliente que accede al servidor. Una vez que la conexion ftp se ha realizado con exito (cliente-&gt;servidor) la libreria ftp dispara un evento llamado &quot;ready&quot;, esta es la definición de ese evento que ejecutara un callback pasado por parametro a list(callback), ese es el motivo de que la siguiente funcion que llamemos sea make_operations (solo se ejecutará una vez se realize la conexion), c.list() recibe como parametro el objeto list que contiene la lista de archivos/carpetas dentro del sistema de ficheros que se ha accedido</p>
+<h3 id="send_info">send_info</h3>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript"><span class="kw">function</span> <span class="at">send_info</span>()<span class="op">{</span>
+  <span class="kw">var</span> options <span class="op">=</span> <span class="op">{</span>
+    <span class="dt">user</span><span class="op">:</span><span class="st">&quot;&quot;</span><span class="op">,</span>
+    <span class="dt">password</span><span class="op">:</span><span class="st">&quot;&quot;</span>
+  <span class="op">};</span>
+  <span class="va">c</span>.<span class="at">connect</span>(options)<span class="op">;</span>
+<span class="op">}</span></code></pre></div>
+<p>Esta es la funcion principal que enviara un objeto con los datos de conexión que requiere el servidor para conectarse tales como la password, el usuario...</p>
+<h3 id="implementacion-del-protocolo-de-comunicaciones">Implementacion del protocolo de comunicaciones</h3>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript"><span class="va">c</span>.<span class="at">on</span>(<span class="st">&#39;ready&#39;</span><span class="op">,</span> <span class="kw">function</span>() <span class="op">{</span>
+
+  <span class="cf">switch</span> (<span class="at">Number</span>(status)) <span class="op">{</span>
+
+              <span class="cf">case</span> <span class="va">action</span>.<span class="at">idle</span><span class="op">:</span>
+                  <span class="cf">break</span><span class="op">;</span>
+
+              <span class="cf">case</span> <span class="va">action</span>.<span class="at">push</span><span class="op">:</span>
+                <span class="va">fs</span>.<span class="at">readdir</span>(pushFolder<span class="op">,</span> (err<span class="op">,</span> files) <span class="op">=&gt;</span> <span class="op">{</span>
+                  <span class="cf">if</span> (err)
+                    <span class="va">console</span>.<span class="at">log</span>(<span class="st">&quot;provider not reached</span><span class="sc">\n</span><span class="st">&quot;</span>)<span class="op">;</span>
+                  <span class="va">files</span>.<span class="at">forEach</span>(file <span class="op">=&gt;</span> <span class="op">{</span>
+                    <span class="va">console</span>.<span class="at">log</span>(file)<span class="op">;</span>
+                    <span class="va">c</span>.<span class="at">put</span>(...<span class="op">,</span> <span class="kw">function</span>(err) <span class="op">{</span>
+                      <span class="cf">if</span> (err) <span class="co">//throwable -&gt; throw err</span>
+                        <span class="cf">throw</span> err<span class="op">;</span>
+                      <span class="va">fs</span>.<span class="at">unlinkSync</span>(pushFolder<span class="op">+</span>file)<span class="op">;</span>
+                      <span class="va">c</span>.<span class="at">end</span>()<span class="op">;</span>
+                    <span class="op">}</span>)<span class="op">;</span>
+                  <span class="op">}</span>)<span class="op">;</span><span class="co">//foreach</span>
+                <span class="op">}</span>)<span class="op">;</span>
+
+              <span class="cf">break</span><span class="op">;</span>
+
+              <span class="cf">case</span> <span class="va">action</span>.<span class="at">flush</span><span class="op">:</span>
+              <span class="va">console</span>.<span class="at">log</span>(<span class="st">&quot;flush&quot;</span>)<span class="op">;</span>
+                <span class="va">fs</span>.<span class="at">readdir</span>(flushFolder<span class="op">,</span> (err<span class="op">,</span> files) <span class="op">=&gt;</span> <span class="op">{</span>
+                  <span class="va">console</span>.<span class="at">log</span>(files)<span class="op">;</span>
+                  <span class="va">files</span>.<span class="at">forEach</span>(file <span class="op">=&gt;</span> <span class="op">{</span>
+                    <span class="va">console</span>.<span class="at">log</span>(file)<span class="op">;</span>
+                    <span class="va">c</span>.<span class="at">put</span>(...) <span class="op">{</span>
+                      <span class="cf">if</span> (err) <span class="co">//throwable -&gt; throw err</span>
+                        <span class="cf">throw</span> err<span class="op">;</span>
+                      <span class="va">fs</span>.<span class="at">unlinkSync</span>(flushFolder<span class="op">+</span>file)<span class="op">;</span>
+                      <span class="va">c</span>.<span class="at">end</span>()<span class="op">;</span>
+                    <span class="op">}</span>)<span class="op">;</span>
+                  <span class="op">}</span>)<span class="op">;</span><span class="co">//foreach</span>
+                <span class="op">}</span>)<span class="op">;</span>
+
+              <span class="cf">break</span><span class="op">;</span>
+             <span class="cf">case</span>  <span class="va">action</span>.<span class="at">pull</span><span class="op">:</span>
+                  <span class="cf">if</span> (handler)<span class="op">{</span>
+                      <span class="va">handler</span>.<span class="va">emitter</span>.<span class="at">on</span>(<span class="st">&#39;pull&#39;</span><span class="op">,</span> <span class="kw">function</span>(item)<span class="op">{</span>
+                        <span class="cf">if</span> (<span class="va">item</span>.<span class="at">ready</span>)<span class="op">{</span>
+                          <span class="kw">var</span> name <span class="op">=</span> ...<span class="op">;</span>
+                          <span class="va">c</span>.<span class="at">get</span>(fetchFolder<span class="op">+</span>name <span class="op">,</span> <span class="kw">function</span>(err<span class="op">,</span> stream) <span class="op">{</span>
+                            <span class="cf">if</span> (err) <span class="cf">throw</span> err<span class="op">;</span>
+                            <span class="va">console</span>.<span class="at">log</span>(name)<span class="op">;</span>
+                            <span class="va">stream</span>.<span class="at">once</span>(<span class="st">&#39;close&#39;</span><span class="op">,</span> <span class="kw">function</span>() <span class="op">{</span> <span class="va">c</span>.<span class="at">end</span>()<span class="op">;</span> <span class="op">}</span>)<span class="op">;</span>
+                            <span class="va">stream</span>.<span class="at">pipe</span>(<span class="va">fs</span>.<span class="at">createWriteStream</span>(pullFolder<span class="op">+</span>name))<span class="op">;</span>
+                            <span class="va">handler</span>.<span class="at">pull</span>()<span class="op">;</span>
+                          <span class="op">}</span>)<span class="op">;</span>
+                        <span class="op">}</span>
+                      <span class="op">}</span>)<span class="op">;</span>
+                      <span class="va">handler</span>.<span class="va">data</span>.<span class="at">do</span>(...)<span class="op">;</span>
+
+                    <span class="op">}</span>
+                  <span class="cf">break</span><span class="op">;</span>
+
+              <span class="cf">case</span> <span class="va">action</span>.<span class="at">fetch</span><span class="op">:</span>
+
+                  <span class="va">c</span>.<span class="at">list</span>(fetchFolder<span class="op">,</span> <span class="kw">function</span>(err<span class="op">,</span> list) <span class="op">{</span>
+                    <span class="va">console</span>.<span class="at">log</span>(list)<span class="op">;</span>
+                    <span class="cf">if</span> (err) <span class="cf">throw</span> err<span class="op">;</span>
+                      <span class="va">list</span>.<span class="at">forEach</span>(<span class="kw">function</span>(elem)<span class="op">{</span>
+                        <span class="va">console</span>.<span class="at">log</span>(<span class="va">elem</span>.<span class="va">name</span>.<span class="at">split</span>(<span class="st">&quot;_&quot;</span>)[<span class="dv">0</span>])<span class="op">;</span>
+                        <span class="cf">if</span> (...) <span class="op">{</span>
+                          <span class="va">handler</span>.<span class="va">data</span>.<span class="at">do</span>(...)
+                        <span class="op">}</span>
+                        <span class="cf">else</span> <span class="cf">if</span>(...) <span class="op">{</span>
+                          <span class="va">handler</span>.<span class="va">data</span>.<span class="at">do</span>(...)<span class="op">;</span>
+                        <span class="op">}</span>
+                      <span class="op">}</span>)<span class="op">;</span>
+                    <span class="va">c</span>.<span class="at">end</span>()<span class="op">;</span>
+                  <span class="op">}</span>)<span class="op">;</span>
+                  <span class="cf">break</span><span class="op">;</span>
+
+          <span class="op">}</span>
+<span class="op">}</span>)<span class="op">;</span>
+</code></pre></div>
+<p>Las principales acciones de nuestro protocolo de comunicaciones son: push, fetch, pull, flush Todas ellas se encargan de hacer llegar datos al otro extremo, basicamente se conectan por ftp al directorio remoto y acceden al sistema de ficheros del proovedor para hacer comprobaciones.</p>
+<h2 id="modulo-almacenamiento-data.js-1">Modulo almacenamiento (Data.js)</h2>
+<p>Dependencia: Driver mongo js</p>
+<p>localizacion: ./MCloud/src/core</p>
+<p>Este modulo sirve como modelo de nuestro sistema, se encarga de manejar datos y enviarselos al servicio mongodb que es en el que delegamos el almacenamiento de informacion.</p>
+<p>Contiene una serie de metodos que nos permiten comunicarnos con estancias mongo que pueden estar en otros servidores y discos.</p>
+<h3 id="funcionamiento">Funcionamiento</h3>
+<p>El funcionamiento del modulo de almacenamiento es bastante simple se dedica a ejecutar codigo sobre una suite de operaciones y llamadas que define este propio modulo para el core de MCloud:</p>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript"><span class="va">_Data</span>.<span class="va">prototype</span>.<span class="at">do</span> <span class="op">=</span> <span class="kw">function</span>(callback<span class="op">,</span> query<span class="op">,</span> data<span class="op">,</span> emitter<span class="op">,</span> type)<span class="op">{</span>
+
+    <span class="kw">var</span> default_col <span class="op">=</span> <span class="st">&#39;fetch&#39;</span><span class="op">;</span>
+
+    <span class="cf">if</span> (type)
+        default_col <span class="op">=</span><span class="va">_sys</span>.<span class="at">get</span>(type)<span class="op">;</span>
+
+    <span class="va">MongoClient</span>.<span class="at">connect</span>(url<span class="op">,</span> <span class="kw">function</span>(err<span class="op">,</span>db)<span class="op">{</span>
+        <span class="va">assert</span>.<span class="at">equal</span>(<span class="kw">null</span><span class="op">,</span> err)<span class="op">;</span>
+
+        <span class="co">// see cursor example above </span>
+        <span class="kw">var</span> cursor <span class="op">=</span> <span class="at">callback</span>(db<span class="op">,</span> query<span class="op">,</span> data<span class="op">,</span> default_col<span class="op">,</span> emitter)<span class="op">;</span>
+
+        <span class="va">db</span>.<span class="at">close</span>()<span class="op">;</span>
+    <span class="op">}</span> )<span class="op">;</span>
+<span class="op">}</span></code></pre></div>
+<p>Este metodo es el encargado de ejecutar operaciones y llamadas en el core de MCloud, a continuacion veremos las implementaciones.</p>
+<h3 id="interfaces-de-almacenamiento">Interfaces de almacenamiento</h3>
+<h4 id="operation">operation</h4>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript"><span class="kw">var</span> operation <span class="op">=</span> <span class="op">{</span>
+    <span class="dt">insert</span><span class="op">:</span> <span class="kw">function</span>(db<span class="op">,</span>query<span class="op">,</span> toInsert<span class="op">,</span> type<span class="op">,</span> emitter)<span class="op">{</span>
+        <span class="va">db</span>.<span class="at">collection</span>(type).<span class="at">insert</span>(toInsert<span class="op">,</span> <span class="kw">function</span>(err<span class="op">,</span> res)<span class="op">{</span>
+            <span class="va">emitter</span>.<span class="at">emit</span>(<span class="st">&#39;newPackage&#39;</span><span class="op">,</span> <span class="va">res</span>.<span class="at">ops</span>[<span class="dv">0</span>].<span class="at">_id</span>)<span class="op">;</span>
+
+        <span class="op">}</span>)<span class="op">;</span>
+    <span class="op">},</span>
+
+    <span class="dt">insertData</span><span class="op">:</span> <span class="kw">function</span>(db<span class="op">,</span>query<span class="op">,</span> toInsert<span class="op">,</span> type<span class="op">,</span> emitter)<span class="op">{</span>
+        <span class="va">db</span>.<span class="at">collection</span>(type).<span class="at">insert</span>(toInsert<span class="op">,</span> <span class="kw">function</span>(err<span class="op">,</span> res)<span class="op">{</span>
+            <span class="va">emitter</span>.<span class="at">emit</span>(<span class="st">&#39;pulled&#39;</span>)<span class="op">;</span>
+        <span class="op">}</span>)<span class="op">;</span>
+    <span class="op">},</span>
+
+    <span class="dt">update</span><span class="op">:</span> <span class="kw">function</span>(db<span class="op">,</span> query<span class="op">,</span> toModify<span class="op">,</span> type<span class="op">,</span> emmiter)<span class="op">{</span>
+        <span class="va">console</span>.<span class="at">log</span>(query)<span class="op">;</span>
+        <span class="va">db</span>.<span class="at">collection</span>(type).<span class="at">findAndModify</span>(
+            query<span class="op">,</span> <span class="co">// query</span>
+            [[<span class="st">&#39;_id&#39;</span><span class="op">,</span><span class="st">&#39;asc&#39;</span>]]<span class="op">,</span>  <span class="co">// sort order</span>
+            <span class="op">{</span><span class="dt">$set</span><span class="op">:</span> toModify<span class="op">},</span> 
+            <span class="op">{},</span> <span class="co">// options</span>
+            <span class="kw">function</span>(err<span class="op">,</span> object) <span class="op">{</span>
+
+                <span class="cf">if</span> (err)<span class="op">{</span>
+                    <span class="va">console</span>.<span class="at">warn</span>(<span class="va">err</span>.<span class="at">message</span>)<span class="op">;</span> 
+                <span class="op">}</span><span class="cf">else</span><span class="op">{</span>
+                    <span class="va">console</span>.<span class="at">dir</span>(object)<span class="op">;</span>
+                <span class="op">}</span>
+        <span class="op">}</span>)<span class="op">;</span>
+    <span class="op">},</span>
+
+    <span class="dt">remove</span><span class="op">:</span> <span class="kw">function</span>(db<span class="op">,</span> query<span class="op">,</span> toModify<span class="op">,</span>type<span class="op">,</span> emmiter)<span class="op">{</span>
+        <span class="va">console</span>.<span class="at">log</span>(<span class="st">&quot;remove:&#39;&quot;</span><span class="op">+</span>query<span class="op">+</span><span class="st">&quot;&#39;&quot;</span>)
+        <span class="va">db</span>.<span class="at">collection</span>(type).<span class="at">deleteOne</span>(<span class="op">{</span> <span class="st">&quot;_id&quot;</span> <span class="op">:</span> <span class="kw">new</span> <span class="va">mongodb</span>.<span class="at">ObjectID</span>(query) <span class="op">}</span>)<span class="op">;</span>
+    <span class="op">}</span>
+<span class="op">}</span></code></pre></div>
+<p>Namespace que almacena los metodos con acceso de escritura en el servicio de almacenamiento, en el encontramos operaciones como insertar, modificar o borrar.</p>
+<h4 id="content">content</h4>
+<div class="sourceCode"><pre class="sourceCode javascript"><code class="sourceCode javascript"><span class="kw">var</span> content <span class="op">=</span> <span class="op">{</span>
+
+    <span class="dt">getAll </span><span class="op">:</span> <span class="kw">function</span>(db<span class="op">,</span> query<span class="op">,</span> data<span class="op">,</span> type<span class="op">,</span> emitter)<span class="op">{</span>
+        <span class="va">db</span>.<span class="at">collection</span>(type).<span class="at">find</span>().<span class="at">forEach</span>(<span class="kw">function</span>(item<span class="op">,</span> err) <span class="op">{</span>
+                    <span class="va">emitter</span>.<span class="at">emit</span>(<span class="st">&#39;pull&#39;</span><span class="op">,</span> item)<span class="op">;</span>
+                <span class="op">}</span>)<span class="op">;</span>
+    <span class="op">},</span>
+    <span class="dt">getSome </span><span class="op">:</span> <span class="kw">function</span>(db<span class="op">,</span> query<span class="op">,</span> data<span class="op">,</span> type<span class="op">,</span> emitter)<span class="op">{</span>
+        <span class="kw">var</span> data_reg <span class="op">=</span> <span class="kw">new</span> <span class="at">RegExp</span>(<span class="st">&quot;.*&quot;</span><span class="op">+</span>data<span class="op">+</span><span class="st">&quot;.*&quot;</span><span class="op">,</span> <span class="st">&quot;i&quot;</span>)<span class="op">;</span>
+        <span class="va">db</span>.<span class="at">collection</span>(type).<span class="at">find</span>(<span class="op">{</span> <span class="dt">name </span><span class="op">:</span> data_reg<span class="op">}</span>).<span class="at">toArray</span>(...) <span class="op">{</span>
+            <span class="va">emitter</span>.<span class="at">emit</span>(<span class="st">&#39;findSomeone&#39;</span><span class="op">,</span> results)<span class="op">;</span>
+        <span class="op">}</span>)<span class="op">;</span>
+    <span class="op">},</span>
+    <span class="dt">get </span><span class="op">:</span> <span class="kw">function</span>(db<span class="op">,</span> query<span class="op">,</span> data<span class="op">,</span> type<span class="op">,</span> emitter)<span class="op">{</span>
+        <span class="va">console</span>.<span class="at">log</span>(<span class="st">&quot;data: &quot;</span><span class="op">+</span>data)<span class="op">;</span>
+        <span class="va">db</span>.<span class="at">collection</span>(type).<span class="at">findOne</span>(<span class="op">{</span><span class="dt">name </span><span class="op">:</span> data<span class="op">},</span> <span class="kw">function</span>(...)<span class="op">{</span>
+            <span class="va">emitter</span>.<span class="at">emit</span>(<span class="st">&#39;findOne&#39;</span><span class="op">,</span> result)<span class="op">;</span>
+        <span class="op">}</span>)<span class="op">;</span>
+    <span class="op">}</span>
+
+
+<span class="op">}</span></code></pre></div>
+<p>Namespace en el que residen los metodos con acceso de lectura a nuestro servicio de almacenamiento. Este conjunto de metodos estan dedicados para servir informacion a la aplicacion que lo requiera. # Proveedor El proveedor es una de las partes principales del sistema, este se encargará de administrar las descargas de todos los módulos disponibles en el sistema y presentarlos al sistema cliente, para que puedan ser descargados posteriormente. El sistema de ejecución que realiza este sistema se puede ver en la [Figura 11], esta ejecución se detallará mas adelante.</p>
+<img src="DocsMCloud/images/Provider_scheme.png" />
+<p class="footer_image">
+Figura 11
+</p>
+<p>Esta zona del sistema ha sido programada en <strong><em>python</em></strong>, creemos que este lenguaje de programación facilita mucho a la hora de crear una API, en concreto nos ofrecía una amplia variedad de APIs y librerías para ser usadas y su uso era bastante sencillo, por estos motivos nos hemos decantado por este lenguaje.</p>
+<h2 id="esquema-principal">Esquema principal</h2>
+<p>Como podemos ver en la [Figura 12] todo el sistema proveedor esta compuesto por una serie de componentes los cuales realizan una función específica y se comunican entre ellos de la forma mostrada. Mas adelante detallaremos cada uno de los componentes que encontraremos en el sistema proveedor.</p>
+<img src="DocsMCloud/images/inet_side%20(1).png" />
+<p class="footer_image">
+Figura 12
+</p>
+<h2 id="componentes">Componentes</h2>
+<h3 id="iside">iside</h3>
+<p>Este componente es el punto de entrada del sistema en la parte del cliente, este componente se encuentra escuchando en una carpeta <code>../received/</code> cuando se produce algún cambio dentro de esta carpeta, el sistema se activa y comunica al componente <code>scheduler.py</code> el cambio con el path del archivo introducido.</p>
+<h3 id="scheduler-1">scheduler</h3>
+<p>Este componente es el manejador principal del sistema, realiza las tareas de encolado y desencolado de las peticiones de descarga sobre un array de elementos, posteriormente permite procesar estas peticiones de una en una, en este proceso, realiza una serie de comprobaciones y tratamientos sobre el path del archivo, para posteriormente pasar a descomprimir el archivo, solicitar los datos necesarios al modulo especificado en el nombre del archivo y volver a comprimir los resultados en la carpeta <code>../out/</code>.</p>
+<h3 id="utils">utils</h3>
+<p>Este componente es simplemente un componente de utilidad que nos permite descomprimir y comprimir archivos.</p>
+<h3 id="wikipedia">Wikipedia</h3>
+<p>El modulo wiki nos permite realizar una búsqueda sobre el API <code>wikipedia</code> y devuelve los resultados de esa búsqueda.</p>
+<h3 id="youtube">Youtube</h3>
+<p>El modulo youtube realiza una búsqueda a través de unas palabras clave, posteriormente realiza la descarga de los videos con esas palabras clave y devuelve los resultados</p>
+<h2 id="directorio-1">Directorio</h2>
+<p>Todos estos componentes están almacenados en el sistema proveedor con la siguiente estructura:</p>
+<img src="DocsMCloud/images/directorio_proveedor.png" />
+<p class="footer_image">
+Figura 6
+</p>
+<p>Esta estructura mostrada en la [Figura 13] tiene en su raíz los archivos y módulos principales que realizan la mayor parte de las tareas del sistema, por otro lado, se encuentran las carpetas de utilidades del sistema (<code>utils/</code>), la carpeta de almacenamiento temporáneo de los videos que descargará el modulo de youtube (<code>youtube/</code>) y como ultima carpeta se encuentra la carpeta del vademécum que ,como se comentará mas adelante, es un módulo con un comportamiento diferente (<code>vademecum/</code>).</p>
+<h2 id="diagrama-de-ejecución-principal">Diagrama de ejecución principal</h2>
+<img src="http://i.imgur.com/BUn9ZM1.png" />
+<p class="footer_image">
+Figura 14
+</p>
+<p>Este esquema ([Figura 14]) muestra cual es el flujo principal de ejecución de todos los componentes del sistema Provider, muestra las llamadas que realizan estos componentes durante el procesamiento de una petición, desde que un archivo entra en la carpeta <code>../received/</code> hasta que se comprimen los archivos finales con la información descargada en la carpeta <code>../out/</code></p>
+<p>La proceso de ejecución mostrado en la [Figura 14] sigue las siguientes pautas:</p>
+<ol style="list-style-type: decimal">
+<li>El archivo entra en la carpeta de recepción y activa el proceso de encolado de la petición.</li>
+<li>El sistema de encolado elimina los archivos si es necesario e inserta la petición en orden.</li>
+<li>De vuelta al sistema principal, se procesa la nueva petición que ha entrado en el sistema de la siguiente forma:</li>
+</ol>
+<ul>
+<li>Se desencola la petición anterior.</li>
+<li>Se procesa y descomprimen los datos de la petición.</li>
+<li>Se realiza la búsqueda de la petición</li>
+<li>Se comprime la información descargada</li>
+</ul>
+<p>Todas estas funciones mencionadas anteriormente, serán descritas con mas detalle mas adelante en la descripción detallada de cada componente del sistema proveedor.</p>
+<h2 id="iside-server">Iside server</h2>
+<p>La clase iside es una de las mas importantes de la zona proveedor de MCloud, en ella esta el punto de entrada de el programa que se encargara de estar escuchando a posibles eventos del protocolo de comunicaciones de Mcloud.</p>
+<p>Para poder crear esta especie de servidor, hemos utilizado una librería llamado Watchdog.</p>
+<h3 id="script-watchdog-con-python.">Script WatchDog con Python.</h3>
+<p>Watchdog es un API de Python y una utilidad de Shell para monitorizar los eventos de un sistema de archivos.</p>
+<h3 id="como-utilizarlo">Como utilizarlo</h3>
+<p>Para crear un script sencillo de motorización de directorio simple necesitaremos:</p>
+<ul>
+<li>Crear un instancia de la clase watchdog.observers.Observer para monitorizar cualquier cambio.</li>
+<li>Implementar una subclase de watchdog.events.FileSystemEventHandler o utilizar una ya implementada como <a href="https://pythonhosted.org/watchdog/api.html#watchdog.events.LoggingEventHandler">watchdog.events.LoggingEventHandler</a>.</li>
+<li>Si queremos un manejador personalizado utilizaremos watchdog.events.PatterMatchingHandler que es una clase que hereda de FileSystemEventHandler y nos proporciona algunos métodos útiles:</li>
+</ul>
+<ol style="list-style-type: decimal">
+<li>on_any_event</li>
+<li>on_created</li>
+<li>on_modified</li>
+<li>on_moved</li>
+<li>on_deleted</li>
+</ol>
+<h3 id="estructura-de-la-clase">Estructura de la clase</h3>
+<p>Iside esta pensado para que sea un servidor de escucha en el sistema de ficheros, el proceso python se dedicara a escuchar en una ruta esperando a recibir nuevos archivos (en nuestro caso peticiones de MCloud), una vez recibe cualquier tipo de cambio en el sistema de ficheros, Watchdog tiene preparados una serie de eventos que podemos utilizar para activar las funcionalidades:</p>
+<h4 id="interfaz">Interfaz</h4>
+<div class="sourceCode"><pre class="sourceCode python"><code class="sourceCode python">        <span class="co">&quot;&quot;&quot;</span>
+<span class="co">        event.event_type</span>
+<span class="co">            &#39;modified&#39; | &#39;created&#39; | &#39;moved&#39; | &#39;deleted&#39;</span>
+<span class="co">        event.is_directory</span>
+<span class="co">            True | False</span>
+<span class="co">        event.src_path</span>
+<span class="co">            path/to/observed/file</span></code></pre></div>
+<h3 id="métodos">Métodos</h3>
+<p>Watchdog nos deja esta interfaz de eventos para saber lo que ocurre en nuestro sistema de ficheros, como a nosotros nos interesa saber cuando llegan archivos por ftp, el evento usando principalmente sera <strong>on_created</strong>:</p>
+<h4 id="evento-de-creación">Evento de creación</h4>
+<p>El funcionamiento no podía ser mas simple, on_created nos indica si hay algún archivo nuevo en nuestra carpeta que no estuviera antes, si es así lo único que haces es decirle a nuestra clase principal que encole ese archivo para su proceso posterior.</p>
+<div class="sourceCode"><pre class="sourceCode python"><code class="sourceCode python">  <span class="kw">def</span> on_created(<span class="va">self</span>, event):
+        scheduler.enqueue(event.src_path)</code></pre></div>
+<h4 id="inicio-del-servidor">Inicio del servidor</h4>
+<p>El servidor se basa en un bucle while true que esta constantemente a las escucha con unos observadores de por medio que para estar alerta a cualquier cambio, si hay alguna clase de petición en la cola se desencolara para procesarla.</p>
+<div class="sourceCode"><pre class="sourceCode python"><code class="sourceCode python"><span class="kw">def</span> start_server(path):
+    observer <span class="op">=</span> Observer()
+    observer.schedule(MyHandler(), path, recursive<span class="op">=</span><span class="va">True</span>)
+    observer.start()
+    <span class="cf">try</span>:
+        <span class="cf">while</span> <span class="va">True</span>:
+            time.sleep(<span class="dv">1</span>)
+            <span class="cf">if</span> <span class="kw">not</span> scheduler.isEmpty():
+                scheduler.process()
+    <span class="cf">except</span> <span class="pp">KeyboardInterrupt</span>:
+            observer.stop()
+    observer.join()</code></pre></div>
+<h4 id="chequeando-directorio">Chequeando directorio</h4>
+<p>Esta función se ejecuta antes del inicio del servidor, solo se dedica a comprobar en el sistema de ficheros si hay algún archivo que no haya podido ser atendido.</p>
+<div class="sourceCode"><pre class="sourceCode python"><code class="sourceCode python"><span class="kw">def</span> check_directory(path):
+    <span class="bu">print</span> <span class="st">&quot;check_directory&quot;</span>
+    <span class="bu">print</span> path
+    <span class="bu">print</span> os.getcwd()
+    <span class="cf">for</span> filename <span class="kw">in</span> os.listdir(path):
+        scheduler.enqueue(path<span class="op">+</span>filename)
+        scheduler.process()</code></pre></div>
+<h3 id="documentación-complementaria.">Documentación complementaria.</h3>
+<p><a href="https://pythonhosted.org/watchdog/">Documentación</a> sobre la última versión liberada.</p>
+<h2 id="scheduler-2">Scheduler</h2>
+<p>Este componente es el manejador principal del sistema, realiza las tareas de encolado y desencolado de las peticiones de descarga sobre un array de elementos, posteriormente permite procesar estas peticiones de una en una, en este proceso, realiza una serie de comprobaciones y tratamientos sobre el path del archivo, para posteriormente pasar a descomprimir el archivo, solicitar los datos necesarios al modulo especificado en el nombre del archivo y volver a comprimir los resultados en la carpeta ../out/.</p>
+<h3 id="funciones">Funciones</h3>
+<h4 id="process">Process</h4>
+<p>función mas importante del componente, esta función realiza la descompresión, tratamiento y compresión de todas las peticiones, eliminando los archivos de la carpeta <code>../received/</code> una vez han sido utilizados. Llama a un modulo distinto dependiendo del tipo de petición de información que venga marcado en el path del archivo.</p>
+<div class="sourceCode"><pre class="sourceCode python"><code class="sourceCode python"><span class="kw">def</span> process(<span class="va">self</span>, p <span class="op">=</span> <span class="va">None</span>):
+        petition <span class="op">=</span> <span class="va">self</span>.dequeue() <span class="cf">if</span> p <span class="kw">is</span> <span class="va">None</span> <span class="cf">else</span> p
+        names <span class="op">=</span> <span class="va">self</span>.splitPath(petition)
+        <span class="cf">try</span>:
+            <span class="bu">list</span> <span class="op">=</span> decompress(names[<span class="dv">0</span>], petition)
+        <span class="cf">except</span> <span class="pp">OSError</span> <span class="im">as</span> osE:
+            os.chdir(<span class="va">self</span>.path)
+            shutil.rmtree(<span class="st">&quot;../out/&quot;</span><span class="op">+</span>names[<span class="dv">0</span>])
+            <span class="va">self</span>.process(petition)
+        listOut <span class="op">=</span> []
+        os.mkdir(<span class="bu">list</span>[<span class="st">&#39;dir&#39;</span>]<span class="op">+</span><span class="st">&quot;/result/&quot;</span>)
+        <span class="cf">try</span>:
+            <span class="cf">for</span> l <span class="kw">in</span> <span class="bu">list</span>[<span class="st">&#39;listDir&#39;</span>]:
+                <span class="cf">if</span> names[<span class="dv">0</span>].split(<span class="st">&quot;_&quot;</span>)[<span class="dv">1</span>] <span class="op">==</span> <span class="st">&quot;wiki&quot;</span>:
+                    params <span class="op">=</span> <span class="va">self</span>.wiki.search(...)
+                    <span class="cf">if</span> params <span class="kw">and</span> <span class="bu">len</span>(params) <span class="op">&gt;</span> <span class="dv">0</span>:
+                        <span class="cf">for</span> d <span class="kw">in</span> params:
+                            listOut.append(d)
+                        compress_file <span class="op">=</span> names[<span class="dv">0</span>]<span class="op">+</span><span class="st">&quot;_out.tar.gz&quot;</span>
+                        compress(...)
+                <span class="cf">elif</span> names[<span class="dv">0</span>].split(<span class="st">&quot;_&quot;</span>)[<span class="dv">1</span>] <span class="op">==</span> <span class="st">&quot;youtube&quot;</span>:
+                    <span class="va">self</span>.youtube.search(...)
+        <span class="cf">except</span> <span class="pp">OSError</span> <span class="im">as</span> osE:
+            os.chdir(<span class="va">self</span>.path)
+            shutil.rmtree(<span class="bu">list</span>[<span class="st">&#39;dir&#39;</span>])
+        <span class="cf">except</span> <span class="pp">Exception</span> <span class="im">as</span> eEx:
+            os.chdir(<span class="va">self</span>.path)
+            shutil.rmtree(<span class="bu">list</span>[<span class="st">&#39;dir&#39;</span>])
+            time.sleep(<span class="dv">15</span>)
+            <span class="va">self</span>.process(petition)
+        <span class="cf">except</span> e: 
+            <span class="bu">print</span> <span class="st">&quot;cannot get resources, check internet connection!&quot;</span>
+            os.chdir(<span class="va">self</span>.path)
+            shutil.rmtree(<span class="bu">list</span>[<span class="st">&#39;dir&#39;</span>])
+            time.sleep(<span class="dv">15</span>)
+            <span class="va">self</span>.process(petition)
+        os.remove(petition)<span class="op">;</span>
+        os.chdir(<span class="va">self</span>.path)</code></pre></div>
+<p class="footer_code">
+Función process
+</p>
+<h4 id="enqueue">Enqueue</h4>
+<p>Encola la petición en el array de peticiones, si el archivo es de eliminación (remove) llama a la eliminación de archivos.</p>
+<p><strong>parámetros entrada</strong>:</p>
+<ul>
+<li><p>petition: peticion que se va a encolar en el sistema.</p>
+<div class="sourceCode"><pre class="sourceCode python"><code class="sourceCode python"><span class="kw">def</span> enqueue(<span class="va">self</span>, petition):</code></pre></div></li>
+</ul>
+<h4 id="dequeue">Dequeue</h4>
+<p>Desencola la ultima petición almacenada en el array de peticiones.</p>
+<p><strong>parámetros salida</strong>:</p>
+<ul>
+<li><p>petition: petición desencolada.</p>
+<div class="sourceCode"><pre class="sourceCode python"><code class="sourceCode python"><span class="kw">def</span> dequeue(<span class="va">self</span>):</code></pre></div></li>
+</ul>
+<h4 id="split-path">Split Path</h4>
+<p>recibe un path de petición y realiza las acciones necesarias para devolver únicamente la información importante del path de la petición.</p>
+<p><strong>parámetros entrada</strong>:</p>
+<ul>
+<li>petition: petición a tratar.</li>
+</ul>
+<p><strong>parámetros salida</strong>:</p>
+<ul>
+<li><p>names<a href="#section"></a>: array de strings de la petición tratada.</p>
+<div class="sourceCode"><pre class="sourceCode python"><code class="sourceCode python"><span class="kw">def</span> splitPath(<span class="va">self</span>,petition):</code></pre></div></li>
+</ul>
+<h4 id="remove-files">Remove files</h4>
+<p>Elimina todos los archivos nombrados en el archivo <code>remove</code> de la carpeta <code>../out/</code> comprobando siempre que el archivo exista, por ultimo, elimina el archivo <code>remove</code> de la carpeta <code>../received/</code>.</p>
+<p><strong>parámetros entrada</strong>:</p>
+<ul>
+<li><p>petition: petición a eliminar.</p>
+<div class="sourceCode"><pre class="sourceCode python"><code class="sourceCode python"><span class="kw">def</span> remove_files(<span class="va">self</span>, petition):</code></pre></div></li>
+</ul>
+<h4 id="is-empty">Is Empty</h4>
+<p>devuelve True si la lista de peticiones no tiene ningún elemento.</p>
+<p><strong>parámetros salida</strong>:</p>
+<ul>
+<li><p>Boolean: booleano de lista vacía</p>
+<div class="sourceCode"><pre class="sourceCode python"><code class="sourceCode python"><span class="kw">def</span> isEmpty(<span class="va">self</span>):</code></pre></div></li>
+</ul>
+<h4 id="insert-order-list-petition">Insert Order List Petition</h4>
+<p>realiza una inserción en la lista de forma ordenada, esta ordenación depende del tipo de modulo al que vaya destinado, estos módulos tienen una prioridad, la Wikipedia es el modulo que mas prioridad tiene, seguido del vademécum y por ultimo el modulo youtube.</p>
+<p><strong>parámetros entrada</strong>:</p>
+<ul>
+<li>num: numero de prioridad de la petición.</li>
+<li>petition: petición a insertar en orden.</li>
+</ul>
+<div class="sourceCode"><pre class="sourceCode python"><code class="sourceCode python">    <span class="kw">def</span> insertOrderListPetition(<span class="va">self</span>, num, petition):</code></pre></div>
+<h4 id="call-thread">Call Thread</h4>
+<p>Esta función crea un thread y le manda a ejecutar un comando enviado por el parámetro popenArgs, la llamada <code>subprocess.call(popenArgs)</code> se queda bloqueada hasta que el comando ha terminado, cuando el comando ha terminado, llama al callback enviado en el parámetro <code>onExit</code>.</p>
+<p><strong>parámetos entrada</strong>:</p>
+<ul>
+<li>onExit: callback que será llamado cuando el thread acabe.</li>
+<li>popenArgs: argumentos de la llamada al sub-proceso.</li>
+</ul>
+<p><strong>parámetros salida</strong>:</p>
+<ul>
+<li>thread: thread que se va a ejecutar.</li>
+</ul>
+<div class="sourceCode"><pre class="sourceCode python"><code class="sourceCode python">    <span class="kw">def</span> callThread(<span class="va">self</span>, onExit, popenArgs):</code></pre></div>
+<h4 id="job">Job</h4>
+<p>Esta función define un callback a ejecutar cuando el comando se termine de ejecutar y manda crear un thread con el comando <code>scrapy runspider vademecum/medicamentos.py</code>.</p>
+<div class="sourceCode"><pre class="sourceCode python"><code class="sourceCode python">    <span class="kw">def</span> job(<span class="va">self</span>):</code></pre></div>
+<h3 id="fichero-de-eliminado-remove">Fichero de eliminado (remove)</h3>
+<p>Este fichero es enviado desde el servidor, contiene una lista de nombres de archivos que deben ser eliminados de la carpeta <code>../out/</code>, ya que estos archivos ya se encuentran almacenados en el sistema del servidor.</p>
+<p>El formato de este archivo es:</p>
+<p><code>hashPetition_typePetition</code></p>
+<p>ejemplo:</p>
+<p><code>0891w12e2sqd299291_wiki</code></p>
+<h2 id="módulos">Módulos</h2>
+<p>Estos son los modulos que actualmente proveen de información al sistema.</p>
+<h3 id="wikipedia-1">Wikipedia</h3>
+<p>Este es uno de los módulos de acceso a contenidos que tiene el sistema, en concreto, este modulo permite la descarga de información de la wikipedia, en nuestro caso, debido a las necesidades del proyecto, el modulo esta configurado para realizar las descargas de información en Francés.</p>
+<h3 id="youtube-1">Youtube</h3>
+<p>Este es el modulo encargado de facilitar el acceso a videos de la plataforma digital YouTube, este modulo nos permite descargar los videos a través de la búsqueda de unas palabras clave, como en el modulo de la wikipedia, podemos decidir el numero de video que queremos descargar, este numero indicará el numero de videos en la lista de la búsqueda a los que quieres acceder, descargará los videos en orden.</p>
+<h3 id="vademecum-medicamentos">Vademecum Medicamentos</h3>
+<p>Este módulo realiza la descarga de los medicamentos que encontramos en la pagina de Vademecum.es, para no descargar gran cantidad de datos cada vez, se ha decidido descargar por letras del abecedario.</p>
+<h3 id="vademecum-enfermedades">Vademecum Enfermedades</h3>
+<p>Este módulo realiza la descarga de las enfermedades que encontramos en la pagina de Vademecum.es, como con el otro modulo del vademecum, este también descargará por orden alfabético.</p>
+<p>A continuación pasaremos a detallarlos.</p>
+<h2 id="wikipedia-2">Wikipedia</h2>
+<p>Este es uno de los módulos de acceso a contenidos que tiene el sistema, en concreto, este modulo permite la descarga de información de la Wikipedia, en nuestro caso, debido a las necesidades del proyecto, el modulo esta configurado para realizar las descargas de información en Francés, esto se realiza a través de la llamada <code>wikipedia.set_lang(&quot;fr&quot;)</code>. Este modulo únicamente tiene una función a la cual debemos llamar a la función search con los siguientes parámetros: * name : Nombre del archivo a leer. * dir : path del archivo. * dirOut : path de destino donde guardará los resultados.</p>
+<h3 id="search">search</h3>
+<p>En esta función, el modulo leerá el archivo de entrada, realizará una búsqueda en la Wikipedia del termino y por ultimo almacenará los resultados obtenidos en un array de parámetros en los que cada parámetro contiene el nombre de la búsqueda, el contenido de la Wikipedia, la url de la búsqueda y los links asociados.</p>
+<p>Modulo externo utilizado: <a href="https://wikipedia.readthedocs.io/en/latest/code.html">wikipedia API</a></p>
+<h2 id="vademecum-medicamentos-1">Vademecum Medicamentos</h2>
+<p>Este modulo es distinto a los demás, ya que no es una api a la que llamar para que realize las operaciones, sino que necesita ser llamado como un script a través de la llamada <strong>scrapy</strong>. Para poder ejecutar este modulo se necesita realizar el siguiente comando: <code>scrapy runspider &lt;fileSider.p&gt;</code>, esta llamada activará el sistema y se pondrá a realizar la descarga de los contenidos. Como el vademecum es un archivo demasiado grande de medicamentos, se ha optado por descargar letra a letra cada vez que se le llame al script, el numero de la letra se decide a través de un fichero de configuración llamado <code>config.txt</code> este fichero contiene únicamente el numero de letra que se debe descargar, aumenta cada vez que se descarga una letra. Para realizar la descarga total de los contenidos por nombres, el sistema consta de dos clases: * Post * MySpider</p>
+<h3 id="clases">Clases</h3>
+<h4 id="myspider">MySpider</h4>
+<p>Esta clase, es la clase principal que realiza la mayor parte de la logica del modulo. Consta de una seccion principal en la que se realizan las lecturas y escrituras del fichero <code>config.txt</code> y configura el spider.</p>
+<div class="sourceCode"><pre class="sourceCode python"><code class="sourceCode python"><span class="kw">class</span> mySpider(Spider):
+    exit <span class="op">=</span> <span class="dv">1</span>
+    num <span class="op">=</span> <span class="dv">0</span>
+    <span class="cf">try</span>:
+        <span class="bu">print</span> <span class="st">&quot;mySpider ok&quot;</span>
+        f <span class="op">=</span> <span class="bu">open</span>(<span class="st">&quot;config.txt&quot;</span>, <span class="st">&#39;r&#39;</span>)
+        num <span class="op">=</span> <span class="bu">int</span>(f.read())
+        f.close()
+    <span class="cf">except</span> <span class="pp">IOError</span>:
+        f <span class="op">=</span> <span class="bu">open</span>(<span class="st">&quot;config.txt&quot;</span>, <span class="st">&#39;w&#39;</span>)
+        exit <span class="op">=</span> <span class="dv">0</span>
+    name <span class="op">=</span> <span class="st">&#39;mySpider&#39;</span>
+    start_urls <span class="op">=</span> [<span class="st">&quot;http://www.vademecum.es/medicamentos-&quot;</span><span class="op">+</span>ABECEDARIO[num]<span class="op">+</span><span class="st">&quot;_1&quot;</span>]
+    <span class="bu">print</span> (num)
+    num <span class="op">=</span> num <span class="op">+</span> <span class="dv">1</span>
+    <span class="cf">if</span> num <span class="op">&gt;</span> <span class="dv">24</span>:
+        num <span class="op">=</span> <span class="dv">0</span>
+    <span class="cf">if</span> exit:
+        f <span class="op">=</span> <span class="bu">open</span>(<span class="st">&quot;config.txt&quot;</span>, <span class="st">&#39;w&#39;</span>)
+    f.write(<span class="bu">str</span>(num))
+    f.close()</code></pre></div>
+<p>esta clase también contiene un parseador de las urls obtenidas por el spider, este parseador realiza un parseo de los datos y crea un objeto de la clase Post con los datos que esta necesita.</p>
+<div class="sourceCode"><pre class="sourceCode python"><code class="sourceCode python"><span class="kw">def</span> parse(<span class="va">self</span>, response):
+        sel <span class="op">=</span> Selector(response)
+        sites <span class="op">=</span> sel.xpath(<span class="st">&#39;//ul[@class=&quot;no-bullet&quot;]//li&#39;</span>)
+        items <span class="op">=</span> []
+
+        <span class="cf">for</span> site <span class="kw">in</span> sites:
+            post <span class="op">=</span> Post()
+            post[<span class="st">&#39;title&#39;</span>] <span class="op">=</span> site.xpath(<span class="st">&#39;a/text()&#39;</span>).extract()
+            post[<span class="st">&#39;url&#39;</span>] <span class="op">=</span> site.xpath(<span class="st">&#39;a/@href&#39;</span>).extract()
+            items.append(post)
+        <span class="cf">for</span> post <span class="kw">in</span> items:
+            post.download()
+        <span class="cf">return</span> items</code></pre></div>
+<h4 id="post">Post</h4>
+<p>Esta clase auxiliar del modulo es la encargada de realizar la descarga de los contenidos y almacenarlos en documentos.html, para ello utiliza los datos proporcionados por la funcion <code>parse</code> de la clase MySpider. Estos datos son: * url: necesaria para la descarga * title: nombre del medicamento a descargar, este nombre es el que tomará el documento .hmtl.</p>
+<div class="sourceCode"><pre class="sourceCode python"><code class="sourceCode python"><span class="kw">class</span> Post(Item):
+    url <span class="op">=</span> Field()
+    title <span class="op">=</span> Field()
+
+    <span class="kw">def</span> download(<span class="va">self</span>):
+        url <span class="op">=</span> <span class="st">&#39;http://www.vademecum.es&#39;</span><span class="op">+</span><span class="bu">str</span>(<span class="va">self</span>[<span class="st">&#39;url&#39;</span>][<span class="dv">0</span>])
+        soup <span class="op">=</span> BeautifulSoup(urlopen(url))
+        div <span class="op">=</span> soup.findAll(<span class="st">&quot;div&quot;</span>, { <span class="st">&quot;class&quot;</span> : <span class="st">&quot;left&quot;</span> })
+        title <span class="op">=</span> <span class="bu">str</span>(<span class="va">self</span>[<span class="st">&#39;url&#39;</span>][<span class="dv">0</span>]).split(<span class="st">&#39;/&#39;</span>)
+        <span class="co">#gs = goslate.Goslate()</span>
+        <span class="co">#div = gs.translate(str(div), &#39;fr&#39;)</span>
+        f <span class="op">=</span> <span class="bu">open</span>(<span class="st">&quot;./vademecum/resultsMedicamentos/&quot;</span><span class="op">+</span>title[<span class="dv">1</span>] <span class="op">+</span><span class="st">&quot;.html&quot;</span>, <span class="st">&#39;w&#39;</span>)
+        f.write(<span class="st">&quot;&lt;!DOCTYPE html&gt;\</span>
+<span class="st">          &lt;html&gt;\</span>
+<span class="st">          &lt;head&gt;\</span>
+<span class="st">          &lt;meta http-equiv=&#39;Content-Type&#39; content=&#39;text/html; charset=utf-8&#39;/&gt;\</span>
+<span class="st">          &lt;/head&gt;\</span>
+<span class="st">          &lt;body&gt;&quot;</span>)
+        f.write(<span class="bu">str</span>(div))
+        f.write(<span class="st">&quot;&lt;/body&gt;\</span>
+<span class="st">            &lt;/html&gt;&quot;</span>)
+        f.close()</code></pre></div>
+<h3 id="librerías-externas">librerías externas</h3>
+<ul>
+<li><a href="https://scrapy.org/">Scrapy</a></li>
+<li><a href="https://pypi.python.org/pypi/goslate">goslate</a></li>
+</ul>
+<h2 id="vademecum-medicamentos-2">Vademecum Medicamentos</h2>
+<p>Este modulo es distinto a los demás, ya que no es una api a la que llamar para que realize las operaciones, sino que necesita ser llamado como un script a través de la llamada <strong>scrapy</strong>. Para poder ejecutar este modulo se necesita realizar el siguiente comando: <code>scrapy runspider &lt;fileSider.p&gt;</code>, esta llamada activará el sistema y se pondrá a realizar la descarga de los contenidos. Como el vademecum es un archivo demasiado grande de medicamentos, se ha optado por descargar letra a letra cada vez que se le llame al script, el numero de la letra se decide a través de un fichero de configuración llamado <code>config.txt</code> este fichero contiene únicamente el numero de letra que se debe descargar, aumenta cada vez que se descarga una letra. Para realizar la descarga total de los contenidos por nombres, el sistema consta de dos clases: * Post * MySpider</p>
+<h3 id="clases-1">Clases</h3>
+<h4 id="myspider-1">MySpider</h4>
+<p>Esta clase, es la clase principal que realiza la mayor parte de la logica del modulo. Consta de una seccion principal en la que se realizan las lecturas y escrituras del fichero <code>config.txt</code> y configura el spider.</p>
+<div class="sourceCode"><pre class="sourceCode python"><code class="sourceCode python"><span class="kw">class</span> mySpider(Spider):
+    exit <span class="op">=</span> <span class="dv">1</span>
+    num <span class="op">=</span> <span class="dv">0</span>
+    <span class="cf">try</span>:
+        <span class="bu">print</span> <span class="st">&quot;mySpider ok&quot;</span>
+        f <span class="op">=</span> <span class="bu">open</span>(<span class="st">&quot;config.txt&quot;</span>, <span class="st">&#39;r&#39;</span>)
+        num <span class="op">=</span> <span class="bu">int</span>(f.read())
+        f.close()
+    <span class="cf">except</span> <span class="pp">IOError</span>:
+        f <span class="op">=</span> <span class="bu">open</span>(<span class="st">&quot;config.txt&quot;</span>, <span class="st">&#39;w&#39;</span>)
+        exit <span class="op">=</span> <span class="dv">0</span>
+    name <span class="op">=</span> <span class="st">&#39;mySpider&#39;</span>
+    start_urls <span class="op">=</span> [<span class="st">&quot;http://www.vademecum.es/medicamentos-&quot;</span><span class="op">+</span>ABECEDARIO[num]<span class="op">+</span><span class="st">&quot;_1&quot;</span>]
+    <span class="bu">print</span> (num)
+    num <span class="op">=</span> num <span class="op">+</span> <span class="dv">1</span>
+    <span class="cf">if</span> num <span class="op">&gt;</span> <span class="dv">24</span>:
+        num <span class="op">=</span> <span class="dv">0</span>
+    <span class="cf">if</span> exit:
+        f <span class="op">=</span> <span class="bu">open</span>(<span class="st">&quot;config.txt&quot;</span>, <span class="st">&#39;w&#39;</span>)
+    f.write(<span class="bu">str</span>(num))
+    f.close()</code></pre></div>
+<p>esta clase también contiene un parseador de las urls obtenidas por el spider, este parseador realiza un parseo de los datos y crea un objeto de la clase Post con los datos que esta necesita.</p>
+<div class="sourceCode"><pre class="sourceCode python"><code class="sourceCode python"><span class="kw">def</span> parse(<span class="va">self</span>, response):
+        sel <span class="op">=</span> Selector(response)
+        sites <span class="op">=</span> sel.xpath(<span class="st">&#39;//ul[@class=&quot;no-bullet&quot;]//li&#39;</span>)
+        items <span class="op">=</span> []
+
+        <span class="cf">for</span> site <span class="kw">in</span> sites:
+            post <span class="op">=</span> Post()
+            post[<span class="st">&#39;title&#39;</span>] <span class="op">=</span> site.xpath(<span class="st">&#39;a/text()&#39;</span>).extract()
+            post[<span class="st">&#39;url&#39;</span>] <span class="op">=</span> site.xpath(<span class="st">&#39;a/@href&#39;</span>).extract()
+            items.append(post)
+        <span class="cf">for</span> post <span class="kw">in</span> items:
+            post.download()
+        <span class="cf">return</span> items</code></pre></div>
+<h4 id="post-1">Post</h4>
+<p>Esta clase auxiliar del modulo es la encargada de realizar la descarga de los contenidos y almacenarlos en documentos.html, para ello utiliza los datos proporcionados por la funcion <code>parse</code> de la clase MySpider. Estos datos son: * url: necesaria para la descarga * title: nombre del medicamento a descargar, este nombre es el que tomará el documento .hmtl.</p>
+<div class="sourceCode"><pre class="sourceCode python"><code class="sourceCode python"><span class="kw">class</span> Post(Item):
+    url <span class="op">=</span> Field()
+    title <span class="op">=</span> Field()
+
+    <span class="kw">def</span> download(<span class="va">self</span>):
+        url <span class="op">=</span> <span class="st">&#39;http://www.vademecum.es&#39;</span><span class="op">+</span><span class="bu">str</span>(<span class="va">self</span>[<span class="st">&#39;url&#39;</span>][<span class="dv">0</span>])
+        soup <span class="op">=</span> BeautifulSoup(urlopen(url))
+        div <span class="op">=</span> soup.findAll(<span class="st">&quot;div&quot;</span>, { <span class="st">&quot;class&quot;</span> : <span class="st">&quot;left&quot;</span> })
+        title <span class="op">=</span> <span class="bu">str</span>(<span class="va">self</span>[<span class="st">&#39;url&#39;</span>][<span class="dv">0</span>]).split(<span class="st">&#39;/&#39;</span>)
+        <span class="co">#gs = goslate.Goslate()</span>
+        <span class="co">#div = gs.translate(str(div), &#39;fr&#39;)</span>
+        f <span class="op">=</span> <span class="bu">open</span>(<span class="st">&quot;./vademecum/resultsMedicamentos/&quot;</span><span class="op">+</span>title[<span class="dv">1</span>] <span class="op">+</span><span class="st">&quot;.html&quot;</span>, <span class="st">&#39;w&#39;</span>)
+        f.write(<span class="st">&quot;&lt;!DOCTYPE html&gt;\</span>
+<span class="st">          &lt;html&gt;\</span>
+<span class="st">          &lt;head&gt;\</span>
+<span class="st">          &lt;meta http-equiv=&#39;Content-Type&#39; content=&#39;text/html; charset=utf-8&#39;/&gt;\</span>
+<span class="st">          &lt;/head&gt;\</span>
+<span class="st">          &lt;body&gt;&quot;</span>)
+        f.write(<span class="bu">str</span>(div))
+        f.write(<span class="st">&quot;&lt;/body&gt;\</span>
+<span class="st">            &lt;/html&gt;&quot;</span>)
+        f.close()</code></pre></div>
+<h3 id="librerías-externas-1">librerías externas</h3>
+<ul>
+<li><a href="https://scrapy.org/">Scrapy</a></li>
+<li><a href="https://pypi.python.org/pypi/goslate">goslate</a> ## Comunicacion</li>
+</ul>
+<h4 id="abstraccion-de-ftp">Abstraccion de FTP</h4>
+<div class="figure">
+<img src="http://asir.maristak.com/wp-content/uploads/2016/12/unnamed.png" />
+
+</div>
+<p>Ninguno de las dos zonas serviría para nada si no diseñamos un protocolo de comunicación para poder mantener el flujo de funcionamiento de MCloud.</p>
+<p>En MCloud hemos optado por elegir FTP como la tecnología que se encuentra debajo nuestra que se encargue de transferir el mínimo numero de bytes de extremo a extremo.</p>
+<p>Cita de Wikipedia:</p>
+<p><em>FTP (siglas en inglés de File Transfer Protocol, 'Protocolo de Transferencia de Archivos') en informática, es un protocolo de red para la transferencia de archivos entre sistemas conectados a una red TCP (Transmission Control Protocol), basado en la arquitectura cliente-servidor. Desde un equipo cliente se puede conectar a un servidor para descargar archivos desde él o para enviarle archivos, independientemente del sistema operativo utilizado en cada equipo.</em></p>
+<h4 id="encapsulando-la-información">Encapsulando la información</h4>
+<div class="figure">
+<img src="https://www.percona.com/sites/default/files/json-logo.png" />
+
+</div>
+<p>Desde que hemos hablado de hacer toda la parte cliente en el lenguaje javascript y con mongodb es evidente que un objeto de encapsulación como puede ser JSON era la respuesta evidente en cuanto a cualquier tipo de planteamiento que haga referencia a la forma de el envio de información.</p>
+<p>En MCloud transmitiremos todo a base de JSON con la mínima información necesaria que sea posible. Finalmente para poder enviar la información de la manera mas optima posible se decidió empaquetar todo en el formato tar.gz, esta decision de diseño es debida a la escasa subida y bajada del que disponen las zonas clientes de MCloud.</p>
+<h3 id="reglas">Reglas</h3>
+<p>El conjunto de reglas que define nuestro protocolo es el siguiente:</p>
+<h4 id="push">Push</h4>
+<p>Operación de escritura sobre el proveedor, itera en orden sobre toda las peticiones que se encuentran disponibles y las envía al Proveedor para que este las pueda almacenar y posteriormente procesar.</p>
+<h4 id="fetch">Fetch</h4>
+<p>Operación que pregunta al proveedor por paquetes listos para descargar, nos asegura mantener el orden de peticiones según su relevancia a la hora de descargar paquetes.</p>
+<h4 id="pull">Pull</h4>
+<p>Operación de bajada de datos, nos permite descargar del proveedor los distintos paquetes con toda la información necesaria, es necesario realizar antes la operación fetch para saber que paquetes y en que orden hay que descargar.</p>
+<h4 id="flush">Flush</h4>
+<p>Final de la transacción MCloud de extremo a extremo, una vez que se ha hecho correctamente el intercambio de paquetes esta acción realiza un borrado de todos las peticiones o paquetes que sobran del protocolo de comunicación.</p>
+<h1 id="casos-de-uso">Casos de uso</h1>
+<p>El modelo de casos de uso especifica la funcionalidad que el sistema debe ofrecer desde la perspectiva de los usuarios y cuales son las acciones que los usuarios pueden realizar con el sistema. En este sistema actualmente solo tenemos un tipo de usuario el cual utilizará la aplicación, este tipo de usuario es un usuario no registrado.</p>
+<h2 id="usuario">Usuario</h2>
+<p>Este perfil de usuario es que realizará las acciones principales con la aplicación, estas acciones se muestran en el siguiente modelo.</p>
+<h3 id="modelo">Modelo</h3>
+<div class="figure">
+<img src="http://i.imgur.com/CvVnuX3.png" />
+
+</div>
+<h3 id="ejemplo-de-uso-1">Ejemplo de uso</h3>
+<p>Cuando el usuario entra en la aplicación se encuentra con una ventana principal donde se le muestran cuales son los módulos de los cuales puede obtener información, en este momento el usuario puede seleccionar cualquiera de estos módulos simplemente haciendo click sobre los iconos representativos de cada modulo, estos iconos representativos son: * Wikipedia <img src="http://i.imgur.com/0nqjneh.png" alt="Wikipedia" /> * YouTube <img src="http://i.imgur.com/KQdeyZy.png" alt="YouTube" /> * Vademecum <img src="http://i.imgur.com/llJ40Vn.png" alt="Vademecum" /></p>
+<p>El usuario al seleccionar cualquiera de los modulos posibles, pasará a otra ventana donde se le mostrarán una serie de campos a rellenar, el campo principal que se muestra es un campo donde este podrá introducir unos terminos de busqueda, automáticamente, en cuanto que el usuario empiece a teclear cualquier palabra en el campo de busqueda, el sistema iniciará una busqueda de esas palabras clave sobre el sistema de almacenamiento y mostrará las coincidencias encontradas en la base de datos en relación a esas palabras, en la tabla de muestra de los resultados se le dará la posibilidad de acceder a la informacion que ya se encuentra en la base de datos. Si ninguno de las coincidencias encontradas coinciden con lo contenidos que el usuario quiere buscar, este puede realizar la petición de una búsqueda nueva al sistema pulsando sobre el botón con el icono <img src="http://i.imgur.com/U8UgV9C.png" />.</p>
+<p>Si el usuario pulsa sobre el botón de nueva petición, el sistema registrará su petición y cuando llegue la hora de comunicación con el sistema de Madrid, el sistema enviará la petición empaquetada para que pueda ser procesada y descargada la información.</p>
+<p>Cuando el proceso este completado, el usuario no tendrá mas que volver al día siguiente y realizar la misma búsqueda, lo cual le reportará los nuevos datos almacenados en el sistema y podrá acceder a la información.</p>

@@ -14,7 +14,7 @@ pandoc descripcion_mcloud.md                                                    
             hardware.md                                                                             \
                 material.md Intranet.md                                                             \
         casos_de_uso.md                                                                             \
-        >> memoria_principal.md                                                                              
+        >> memoria_principal.html                                                                           
                                             
 
                                                 

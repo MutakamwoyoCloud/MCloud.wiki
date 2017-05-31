@@ -1,3 +1,4 @@
+
 # Result
 
 Este es el componente más sencillo de todos, podríamos decir que es el componente mínimo que podemos crear en _ReactJS_, ya que su única funcionalidad es mostrar información los únicos métodos que tiene son el _constructor_ y el render para mostrar la información en formato _HTML_.
@@ -39,9 +40,9 @@ El componente se crea y recibe una array con los datos que deberá mostrar en su
 ```
 
 Este método render simplemente muestra el título del contenido que se está visualizando y a continuación el desarrollo del mismo.
-En la figura 8 se refleja la vista del componente, siguiendo con el ejemplo de la figura xxx del componente peticiones donde se mostraba una tabla con los resultados de la búsqueda.
+En la [figura 11] se refleja la vista del componente, siguiendo con el ejemplo de la [figura 10] del componente peticiones donde se mostraba una tabla con los resultados de la búsqueda.
 
-![](DocsMCloud/images/react/resultado_wiki.png)
-<p class="footer_image">Figura 8</p>
+![image11]
+<p class="footer_image">Figura 11: Muestra datos wikipedia</p>
 
  

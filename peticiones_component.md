@@ -1,3 +1,4 @@
+
 # Peticiones
 
 Este es el componente principal en el cual se representa el formulario para solicitar las nuevas peticiones de búsqueda y una tabla con los resultados (si los hubiera).
@@ -192,10 +193,10 @@ Este método se encarga de recoger los datos introducidos en el formulario y uti
     );
   }
 ```
-Pinta el componente teniendo en cuenta, en primer lugar que no se trate del módulo vademécum ya que este no tendrá una opción de búsqueda en el que se especifiquen el número de resultados que se desea recibir. El resto del método muestra el formulario que podemos apreciar en la [figura 7].
+Pinta el componente teniendo en cuenta, en primer lugar que no se trate del módulo vademécum ya que este no tendrá una opción de búsqueda en el que se especifiquen el número de resultados que se desea recibir. El resto del método muestra el formulario que podemos apreciar en la [figura 10].
 
-![](DocsMCloud/images/busqueda_tabla.jpg)
-<p class="footer_image">Figura 7</p>
+![image10]
+<p class="footer_image">Figura 10: Tabla resultados busqueda</p>
 
 
 # Table

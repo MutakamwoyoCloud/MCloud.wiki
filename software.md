@@ -71,5 +71,5 @@ Organizar el directorio de trabajo de este sistema no es tarea fácil como podem
 
 Una vez teniendo la base, hemos adaptado nosotros nuestra arquitectura creando las carpetas para los demás sistemas que queremos conectar como pueden ser el back End o la parte proveedor, todo organizado de una forma en la que se intenta que nunca tengas problema en reconocer la zona en la que estas y su código.
 
-![esquema_principal](http://i.imgur.com/vCjKuwz.png)
-<p class="footer_image">Figura 2</p>
+![image2]
+<p class="footer_image">Figura 2: Esquema del directorio</p>

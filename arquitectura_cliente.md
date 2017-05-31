@@ -1,10 +1,10 @@
 
 # Arquitectura cliente
 
-Como ya hemos comentado el cliente esta montado sobre Frameworks Javascript (explicaremos mas detalladamente las distintas partes de la zona cliente mas adelante), el siguiente diagrama [figura 5] nos muestra de forma general como funciona el flujo de llamadas y los distintos componentes que lo forman:
+Como ya hemos comentado el cliente esta montado sobre Frameworks Javascript (explicaremos mas detalladamente las distintas partes de la zona cliente mas adelante), el siguiente diagrama [figura 8] nos muestra de forma general como funciona el flujo de llamadas y los distintos componentes que lo forman:
 
-![esquema_cliente_soft](DocsMCloud/images/client_soft_architecture.png)
-<p class="footer_image">Figura 5</p>
+![image8]
+<p class="footer_image">Figura 8: Diagrama clases zona cliente</p>
 
 En este esquema podemos apreciar:
 

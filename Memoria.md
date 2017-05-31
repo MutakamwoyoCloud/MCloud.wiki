@@ -68,7 +68,6 @@
        * [Modulo principal](petition_handler)
        * [Modulo ftp](ftp)
        * [Modulo almacenamiento](storage)
- 
   * [zona proovedor](zona_provider)
      * [Arquitectura basica](provider_architecture)
      * [Modelo de ejecución](execution_flow)
