@@ -30,7 +30,7 @@ Para crear un script sencillo de motorización de directorio simple necesitaremo
 Iside esta pensado para que sea un servidor de escucha en el sistema de ficheros, el proceso python se dedicara a escuchar en una ruta esperando a recibir nuevos archivos (en nuestro caso peticiones de MCloud), una vez recibe cualquier tipo de cambio en el sistema de ficheros, Watchdog tiene preparados una serie de eventos que podemos utilizar para activar las funcionalidades:
 
 #### Interfaz
-```
+``` python
         """
         event.event_type
             'modified' | 'created' | 'moved' | 'deleted'
@@ -39,40 +39,38 @@ Iside esta pensado para que sea un servidor de escucha en el sistema de ficheros
         event.src_path
             path/to/observed/file
 ```
+### Métodos
+Watchdog nos deja esta interfaz de eventos para saber lo que ocurre en nuestro sistema de ficheros, como a nosotros nos interesa saber cuando llegan archivos por ftp, el evento usando principalmente sera __on_created__:
 
-Watchdog nos deja esta interfaz de eventos para saber lo que ocurre en nuestro sistema de ficheros, como a nosotros nos interesa saber cuando llegan archivos por ftp, el evento usando principalmente sera __created__:
-
-```python
-  def on_created(self, event):
-        print event.src_path
-        scheduler.enqueue(event.src_path)
-```
+#### Evento de creación
 
 El funcionamiento no podía ser mas simple, on_created nos indica si hay algún archivo nuevo en nuestra carpeta que no estuviera antes, si es así lo único que haces es decirle a nuestra clase principal que encole ese archivo para su proceso posterior.
 
+```python
+  def on_created(self, event):
+        scheduler.enqueue(event.src_path)
+```
+
 #### Inicio del servidor
+El servidor se basa en un bucle while true que esta constantemente a las escucha con unos observadores de por medio que para estar alerta a cualquier cambio, si hay alguna clase de petición en la cola se desencolara para procesarla.
 
 ```python
 def start_server(path):
     observer = Observer()
     observer.schedule(MyHandler(), path, recursive=True)
     observer.start()
-
-
     try:
         while True:
             time.sleep(1)
             if not scheduler.isEmpty():
                 scheduler.process()
-
     except KeyboardInterrupt:
             observer.stop()
-
     observer.join()
 
 ```
-
-El servidor se basa en un bucle while true que esta constantemente a las escucha con unos observadores de por medio que para estar alerta a cualquier cambio, si hay alguna clase de petición en la cola se desencolara para procesarla.
+#### Chequeando directorio
+Esta función se ejecuta antes del inicio del servidor, solo se dedica a comprobar en el sistema de ficheros si hay algún archivo que no haya podido ser atendido.
 
 ```python
 def check_directory(path):
@@ -83,7 +81,6 @@ def check_directory(path):
         scheduler.enqueue(path+filename)
         scheduler.process()
 ```
-Esta función se ejecuta antes del inicio del servidor, solo se dedica a comprobar en el sistema de ficheros si hay algún archivo que no haya podido ser atendido.
 
-##### Documentación complementaria.
+### Documentación complementaria.
 [Documentación](https://pythonhosted.org/watchdog/) sobre la última versión liberada.
