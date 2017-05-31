@@ -5,6 +5,8 @@ Debido a las dificultades a las que se tiene que enfrentar el proyecto, como la 
 Para elegir el modelo de miniordenador, buscamos la opción más ajustada en relación potencia-precio del mercado. Elegimos la Odroid-XU4 ya que satisface las necesidades de potencia del proyecto teniendo un precio ajustado.
 Las bondades de la Odroid-XU4 han sido demostradas en numerosos benchmarks, donde consigue resultados superiores a la Rapsberry Pi 2 y la Odroid-U3.
 ![](http://www.hardkernel.com/main/_Files/prdt/2016/201602/201506301905569693.jpg)
+<p class="footer_image">Figura 1: Benchmarks entre miniordenadores</p>
+
 Especificaciones Odroid-XU4:  
 ```
 Procesador: Samsung Exynos5422 Cortex™-A15 2Ghz and Cortex™-A7 Octa core CPUs
@@ -31,13 +33,13 @@ Distinguimos dos etapas para la implementación _Hardware_:
 1. **Implantación en el cibercafé**: Modelo básico de componentes mostrados en la [Figura 1] con un solo puesto montado en el cibercafé con todos los servicios disponibles, sin utilizar repetidores ni estar conectado a otro lugar.
 
 ![image1]
-<p class="footer_image">Figura 1: Presupuesto cibercafé</p>
+<p class="footer_image">Figura 2: Presupuesto cibercafé</p>
 
 2. **Extensión del servicio**: Ampliación de la intranet a más lugares, lo que conllevaría el montaje de más mini ordenadores y de repetidores, nombrados en la [Figura 2], en cada uno de los puestos de la intranet. 
 A continuación presentamos una lista con los componentes _Hardware_ necesarios para llevar a cabo este despliegue:
 
 ![image2]
-<p class="footer_image">Figura 2: Presupuesto extension</p>
+<p class="footer_image">Figura 3: Presupuesto extension</p>
            
 
 
