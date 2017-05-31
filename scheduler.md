@@ -51,109 +51,71 @@ def process(self, p = None):
 ```
 
 #### Enqueue
-Encola la peticion en el array de peticiones, si el archivo es de eliminacion (remove) llama a la eliminación de archivos.
+Encola la petición en el array de peticiones, si el archivo es de eliminación (remove) llama a la eliminación de archivos.
+**parámetros entrada**:
+* petition: peticion que se va a encolar en el sistema.
 ``` python
-def enqueue(self, x):
-        name = self.splitPath(x)[0]
-        if(name == "remove"):
-            self.remove_files(x)
-        else:
-            splitPetition = name.split("_")
-            typePetition = splitPetition[len(splitPetition)-1]
-            self.insertOrderListPetition(priority[typePetition], x)
+    def enqueue(self, petition):
 ```
 
 #### Dequeue
-Desencola la ultima peticion almacenada en el array de peticiones
+Desencola la ultima petición almacenada en el array de peticiones.
+**parámetros salida**:
+* petition: petición desencolada.
 ``` python
-def dequeue(self):
-        try:
-            return self.items.pop(0)
-        except:
-            raise ValueError("there are no petitions!")
+    def dequeue(self):
 ```
 
 #### Split Path
-recibe un path de peticion y realiza las acciones necesarias para devolver unicamente la informacion importante del path de la peticion
+recibe un path de petición y realiza las acciones necesarias para devolver únicamente la información importante del path de la petición.
+**parámetros entrada**:
+* petition: petición a tratar.
+**parámetros salida**:
+* names[]: array de strings de la petición tratada.
 ``` python
-
     def splitPath(self,petition):
-        names = petition.split("/")
-        names = names[len(names)-1].split(".")
-        return names
 ```
 
 #### Remove files
 Elimina todos los archivos nombrados en el archivo `remove` de la carpeta `../out/` comprobando siempre que el archivo exista, por ultimo, elimina el archivo `remove` de la carpeta `../received/`.
+**parámetros entrada**:
+* petition: petición a eliminar.
 ``` python
-def remove_files(self, petition):
-        with open(petition) as f:
-            elem = f.readlines()
-        for e in elem:
-            if os.path.isfile("../out/"+e.strip()+"_out.tar.gz"):
-                os.remove("../out/"+e.strip()+"_out.tar.gz");
-        os.remove(petition);
+    def remove_files(self, petition):
 ```
 
 #### Is Empty
-devuelve True si la lista de peticiones no tiene ningun elemento.
+devuelve True si la lista de peticiones no tiene ningún elemento.
+**parámetros salida**:
+* Boolean: booleano de lista vacía
 ``` python
-def isEmpty(self):
-        return self.items == []
+    def isEmpty(self):
 ```
 
 #### Insert Order List Petition
-realiza una inserccion en la lista de forma ordenada, esta ordenacion depende del tipo de modulo al que vaya destinado, estos modulos tienen una prioridad, la wikipedia es el modulo que mas prioridad tiene, seguido del vademecum y por ultimo el modulo youtube.
+realiza una inserción en la lista de forma ordenada, esta ordenación depende del tipo de modulo al que vaya destinado, estos módulos tienen una prioridad, la Wikipedia es el modulo que mas prioridad tiene, seguido del vademécum y por ultimo el modulo youtube.
+**parámetros entrada**:
+* num: numero de prioridad de la petición.
+* petition: petición a insertar en orden.
 ``` python
-def insertOrderListPetition(self, num, petition):
-        i = 0
-        if(len(self.items)>0):
-            name = self.splitPath(self.items[i])[0]
-            splitPetition = name.split("_")
-            typePetition = splitPetition[len(splitPetition)-1]
-            numType = priority[typePetition]
-            i+=1
-            while i < len(self.items) and numType <= num:
-                name = self.splitPath(self.items[i])[0]
-                splitPetition = name.split("_")
-                typePetition = splitPetition[len(splitPetition)-1]
-                numType = priority[typePetition]
-                i+=1
-
-            lenA = len(self.items)
-            for j, val in self.items:
-                self.items.insert(lenA-j, self.items[lenA-j-1])
-
-        self.items.insert(i, petition)
+    def insertOrderListPetition(self, num, petition):
 ```
 
 #### Call Thread
-Esta funcion crea un thread y le manda a ejecutar un comando enviado por el parametro popenArgs, la llamada `subprocess.call(popenArgs)` se queda bloqueada hasta que el comando ha terminado, cuando el comando ha terminado, llama al callback enviado en el parámetro `onExit`.
+Esta función crea un thread y le manda a ejecutar un comando enviado por el parámetro popenArgs, la llamada `subprocess.call(popenArgs)` se queda bloqueada hasta que el comando ha terminado, cuando el comando ha terminado, llama al callback enviado en el parámetro `onExit`.
+**parámetos entrada**:
+* onExit: callback que será llamado cuando el thread acabe.
+* popenArgs: argumentos de la llamada al sub-proceso.
+**parámetros salida**:
+* thread: thread que se va a ejecutar.
 ``` python
-def callThread(self, onExit, popenArgs):
-        def runInThread(onExit, popenArgs):
-            proc = subprocess.call(popenArgs)
-            #proc.wait()
-            onExit()
-            return
-        thread = threading.Thread(target=runInThread,args=(onExit, popenArgs))
-        thread.start()
-        return thread
+    def callThread(self, onExit, popenArgs):
 ```
 
 #### Job
-Esta funcion define un callback a ejecutar cuando el comando se termine de ejecutar y manda crear un thread con el comando `scrapy runspider vademecum/medicamentos.py`.
+Esta función define un callback a ejecutar cuando el comando se termine de ejecutar y manda crear un thread con el comando `scrapy runspider vademecum/medicamentos.py`.
 ``` python
-def job(self):
-        print "executing job"
-        def onExit():
-            compress_file = "medicamentos_vademecum_out.tar.gz"
-            listOut = os.listdir("./vademecum/resultsMedicamentos/")
-            compress(listOut,"./vademecum/resultsMedicamentos/"
-                      ,"./vademecum/resultsTar/"+compress_file)
-            #shutil.rmtree("./vademecum/resultsMedicamentos/")
-        self.callThread(onExit,["scrapy", "runspider"
-                        , "vademecum/medicamentos.py"])
+    def job(self):
 ```
 
 
