@@ -1,13 +1,16 @@
+
 A diferencia del resto, el módulo de correos tiene su propia pantalla principal, un componente específico ya que el tratamiento y el tipo de datos en nada se asemeja con el resto. Este componente no es más que un visualizador de la bandeja de entrada de correo, que nos permite realizar las gestiones básicas, leer los emails recibidos y enviar uno nuevo. 
-Si bien la funcionalidad no parece muy compleja si lo es por otra parte su diseño, ya que este componente aprovecha al máximo los fundamentos de ReactJs en cuanto a componentes se refiere. Sin entrar en demasiado detalle, en la figura xxx podremos ver difirenciados los distintos componentes que lo forman.
+Si bien la funcionalidad no parece muy compleja si lo es por otra parte su diseño, ya que este componente aprovecha al máximo los fundamentos de ReactJs en cuanto a componentes se refiere. Sin entrar en demasiado detalle, en la [figura 9] podremos ver difirenciados los distintos componentes que lo forman.
 
 ![](DocsMCloud/images/Correo1.jpg)
+<p class="footer_image">Figura 9</p>
 
 En esta figura podemos visualizar la bandeja de entrada junto con el contenido del correo que se ha seleccionado de la tabla que contiene todos los correos recibidos. 
 
-A continuación veremos en la siguiente figura el último componente que forma parte de nuestro gestor de correos que sólo se hará visible cuando pulsemos sobre el boton que nos permite redactar un correo nuevo. 
+A continuación veremos en la siguiente [figura 10] el último componente que forma parte de nuestro gestor de correos que sólo se hará visible cuando pulsemos sobre el boton que nos permite redactar un correo nuevo. 
 
 ![](DocsMCloud/images/Correo2.jpg)
+<p class="footer_image">Figura 10</p>
 
 Al ser tan extenso sólo mencionaremos el método render del componente que es el que se encarga de la visualización de todos estos componentes juntos.
 
@@ -62,6 +65,5 @@ render() {
 
 ``` 
 
-Podeemos ver al principio de la función como primeramente hace la comprobación de si se ha pulsao o no el boton para enviar un nuevo correo, de ser así muestra el componente _newEmail.js_ en caso contrario, si se ha seleccionado un correo, mostrará su contenido o en su defecto un mensaje de que no se ha seleccionado ninguno.
-
+Podemos ver al principio de la función como primeramente hace la comprobación de si se ha pulsado o no el botón para enviar un nuevo correo, de ser así muestra el componente _newEmail.js_ en caso contrario, si se ha seleccionado un correo, mostrará su contenido o en su defecto un mensaje de que no se ha seleccionado ninguno.
 
