@@ -1,0 +1,85 @@
+
+ ## Desarrollador
+
+ ### Tecnologías base del servicio.
+
+ #### [NodeJs](https://nodejs.org/es/) **Version 7.0**
+Lo utilizaremos tanto para realizar la conexion y la transmision de datos entre las maquinas del Congo y Madrid a traves del satelite.
+#### [ReactJS](https://facebook.github.io/react/) **Version 15.3.**
+Lo utilizaremos como libreria para crear el frontend en las maquina del congo y en la maquina de Madrid.
+
+ **_Consideraciones:_**
+_Todas las librerias que utilizemos, deberan ser instaladas y compiladas en el sistema, de tal forma que no necesiten conexion a internet para funcionar._
+
+ ### Entorno de desarrollo de github.
+Como ya se ha comentado anteriormente el código del proyecto se encuenta alojado en el repositorio [https://github.com/MutakamwoyoCloud/MCloud](https://github.com/MutakamwoyoCloud/MCloud) de github, para poder empezar a contribuir en el desarrollo de la herramienta deben seguirse los pasos que se describen el la siguiente sección.
+
+ ### Instalación
+**Paso 1. Clonar el repositorio.**
+
+```
+    $ git clone https://github.com/MutakamwoyoCloud/MCloud.git
+    $ cd Mcloud
+    $ sudo chmod +x install.sh    
+```
+**Paso 2. Zona cliente (con conexión a internet).**
+
+2.1 Instala los paquetes utilizando la opción provider.
+
+2.2 Asegurate de tener un servidor ftp instalado y corriendo (por ejemplo _proftpd_).
+
+2.3. Ejecuta el demonio watchdog.
+
+```
+    $ sudo ./install.sh provider
+    $ (sudo service proftpd start)
+    $ su mcloud 
+    $ (cd ~/MCloud/inet_side/mcloud_iside && python iside.py)
+```
+**Paso 3. Zona cliente.**
+
+3.1. Instala los paquetes utilizando la opción cliente.
+
+3.2  Asegurate de tener mongodb server instalado (con su correspondiente ruta de almacenamiento) y corriendo.
+
+3.3. Arranca el servidor.
+
+```
+    $ sudo ./install.sh client
+    $ sudo nohup mongod &
+    & npm start
+``` 
+### Configurando el entorno de trabajo.
+
+Haz un _fork_ del proyecto desde el repositorio de github.
+
+
+**_Opcional_** : _puedes bajar te el siguiente script (https://drive.google.com/file/d/0B3U8mjzmUP4dZzhmNjZrOUNVX3M/view?usp=sharing) si eres usuario de Linux y quieres que se configure todo automaticamente._
+
+##### _Script de arranque del repositorio._
+Este script pedirá al desarrollador que introduzca la url de su repositorio de git tras hacer el fork, posteriormente realizará la clonación del mismo y la unión al repositorio original a traves del comando `git remote`, para este proceso, se le preguntará al usuario como quiere que se llame el repositorio remoto.
+
+El script creará a continuación las siguientes ramas:
+   * **development**: Esta será la rama final de desarrollo donde se unirán todas las tecnologías para poder ser probadas antes de pasarse a la rama **master**
+   * **react**: Esta rama contendrá todo lo relativo al desarrollo del frontend, el cual se realizará en react.js
+   * **node**: Esta rama contendrá todo lo relativo al desarrollo del backend, el cual se realizará en node.js
+   * **inetside**: Esta rama contendrá el desarrollo realizado tanto para los servicios (wikipedia, youtube,...) como para el script de watchdog, todos ellos serán realizados en python.
+
+ **Para hacerlo de forma manual** debes seguir describimos a continuación los pasos que realiza el script:
+
+```
+git clone ${repositorio} 
+git remote add ${nombre_remoto} https://github.com/MutakamwoyoCloud/MCloud.git 
+git fetch --all
+git branch development ${nombre_remoto}/development
+git branch react ${nombre_remoto}/react 
+git branch node ${nombre_remoto}/node 
+git branch inetside ${nombre_remoto}/inetside 
+
+```
+ ##### **_Aclaración con variables del ejemplo:_**
+
+     **repositorio:** tu _fork_ https://github.com/[Nombre de tu usuario]/MCloud.git
+
+     **nombre_remoto:** nombre que quieras utilizar para identificar al remoto. _(por ejemplo: upstream)_
+
