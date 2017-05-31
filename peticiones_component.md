@@ -1,7 +1,7 @@
 # Peticiones
 
 Este es el componente principal en el cual se representa el formulario para solicitar las nuevas peticiones de búsqueda y una tabla con los resultados (si los hubiera).
-Como se comentó en la sección anterior una de las ventajas de ReactJS es que los componentes que la forman son reutilizables y muy fáciles de mantener al estar divididos en porciones pequeñas, por lo tanto este en concreto nos sirve para manejar tanto las peticiones del módulo de _Wipikedia_ como las de _YouTube_.
+Como se comentó en la sección anterior una de las ventajas de ReactJS es que los componentes que la forman son reutilizables y muy fáciles de mantener al estar divididos en porciones pequeñas, por lo tanto este en concreto nos sirve para manejar tanto las peticiones del módulo de _Wikipedia_ como las de _YouTube_.
 Este componente está formado por otros dos _NameForm_ y _Table_ que veremos más en detalle en la siguiente sección.
 
 ## Descripción de las funciones contenidas en el componente:
@@ -39,7 +39,7 @@ Crea el componente, hereda las propiedades (props) del componente desde el cual 
     });
   }
 ```
-Se encargada de realizar las peticiones (POST) para obtener los datos que el usuario ha solicitado durante su búsqueda, a continuación podremos ver como esta función será pasada al componente _NameForm_ que será el encargado de recoger dichos prámetros para poder ser procesados y enviados.
+Se encargada de realizar las peticiones (POST) para obtener los datos que el usuario ha solicitado durante su búsqueda, a continuación podremos ver como esta función será pasada al componente _NameForm_ que será el encargado de recoger dichos parámetros para poder ser procesados y enviados.
 
 ###
 
@@ -99,7 +99,7 @@ Este método es el encargado de indicar si hay datos relacionados con los parám
     );
   }
 ``` 
-Este es el métodoque hace visible el componente, puede apreciarse como se llama al componente _NameForm_ y el componente _Table_ pasándole como atributo los métodos mencionadas anteriomente para que ellos, como componente de forma independiente, realicen las funciones necesarias correspondientes.
+Este es el método que hace visible el componente, puede apreciarse como se llama al componente _NameForm_ y el componente _Table_ pasándola como atributo los métodos mencionadas anteriormente para que ellos, como componente de forma independiente, realicen las funciones necesarias correspondientes.
 
 
 ## NameForm
@@ -118,7 +118,7 @@ Este componente está incluido en el anterior, más concretamente es la parte qu
     this.handleSubmit = this.handleSubmit.bind(this);
   }
 ```
-Método que crea el componente, pordemos apreciar cómo hereda las propiedades(props) del componente que lo está utilizando (en este capo _Peticiones_) entre ellos el método _solicitaDatos_ que habíamos comentado en el apartado anterior.
+Método que crea el componente, podremos apreciar cómo hereda las propiedades(props) del componente que lo está utilizando (en este capo _Peticiones_) entre ellos el método _solicitaDatos_ que habíamos comentado en el apartado anterior.
 
 ### handleSubmit
 
@@ -192,14 +192,15 @@ Este método se encarga de recoger los datos introducidos en el formulario y uti
     );
   }
 ```
-Pinta el componente teniendo en cuenta, en primer lugar que no se trate del módulo vademecum ya que este no tendrá una opción de búsqueda en el que se especifiquen el número de resultados que se desea recibir. El resto del método muestra el formulario que podemos apreciar en la figura xxx.
+Pinta el componente teniendo en cuenta, en primer lugar que no se trate del módulo vademécum ya que este no tendrá una opción de búsqueda en el que se especifiquen el número de resultados que se desea recibir. El resto del método muestra el formulario que podemos apreciar en la [figura 7].
 
 ![](DocsMCloud/images/busqueda_tabla.jpg)
+<p class="footer_image">Figura 7</p>
 
 
 # Table
 Este es el otro componente que se incluye en _Peticiones_. Su finalidad es mostrar la tabla con los resultados de búsquedas que ya se han realizado previamente, mostrando en cada una de las filas los distintos contenidos relacionados con la misma.
-Cuando pulsemos en alguna de ellas el sistema nos rediccionará al componente _Result_ que es encargado de mostrar el contenido.
+Cuando pulsemos en alguna de ellas el sistema nos reaccionará al componente _Result_ que es encargado de mostrar el contenido.
 
 ## constructor
 
@@ -233,7 +234,7 @@ Crea el componente.
     event.preventDefault();
   }
 ```
-Cuando seleccionamos una fila de la tabla, se llama a esta función que nos trae el contenido con el que esta relacionado, si todo funciona correctamente se redirige al componente _Result_ por medio del _browserHistory.push_ añadiendo el salto a esa "ruta" (componente _Result_) y pasándole la información del contenido.
+Cuando seleccionamos una fila de la tabla, se llama a esta función que nos trae el contenido con el que esta relacionado, si todo funciona correctamente se redirige al componente _Result_ por medio del _browserHistory.push_ añadiendo el salto a esa "ruta" (componente _Result_) y pesándola la información del contenido.
 
 ## render
 
