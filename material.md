@@ -4,7 +4,7 @@ Debido a las dificultades a las que se tiene que enfrentar el proyecto, como la 
 
 Para elegir el modelo de miniordenador, buscamos la opción más ajustada en relación potencia-precio del mercado. Elegimos la Odroid-XU4 ya que satisface las necesidades de potencia del proyecto teniendo un precio ajustado.
 Las bondades de la Odroid-XU4 han sido demostradas en numerosos benchmarks, donde consigue resultados superiores a la Rapsberry Pi 2 y la Odroid-U3.
- 
+![](http://www.hardkernel.com/main/_Files/prdt/2016/201602/201506301905569693.jpg)
 Especificaciones Odroid-XU4:  
 ```
 Procesador: Samsung Exynos5422 Cortex™-A15 2Ghz and Cortex™-A7 Octa core CPUs
