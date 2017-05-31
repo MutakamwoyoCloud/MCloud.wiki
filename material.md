@@ -8,7 +8,7 @@ Especificaciones Odroid-XU4:
 ```
 Procesador: Samsung Exynos5422 Cortex™-A15 2Ghz and Cortex™-A7 Octa core CPUs
 GPU: Mali-T628 MP6
-Memoría RAM: 2Gbyte LPDDR3 RAM PoP stacked
+Memoría RAM: 2Gbyte LPDDR3 RAM (750Mhz, 12GB/s de ancho de banda, 2x32 bit bus)
 Periféricos: 
  2 x USB 3.0, 1 x USB 2.0 
  Gigabit Ethernet port
@@ -16,6 +16,7 @@ Periféricos:
 Toma de corriente: 5V - 4A
 Sistema operativo: Ubuntu 15.4
 Dimensiones: 82 x 58 x 22 mm approx. (peso: 60 g incluyendo ventilador / 38 g sin ventilador)
+
 ```
 Especificaciones AirFiber Wireless Adapter:
 ```
