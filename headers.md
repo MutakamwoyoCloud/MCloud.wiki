@@ -38,7 +38,6 @@ Hay que seguir la siguiente estructura de headers
     ### [comunicacion](comunicacion_zonas)
   ## [Casos de uso](casos_de_uso)
   # [Manual de uso](manual)
-  # [Resultados](resultados)
   # [Conclusiones && Repercusiones](repercusiones)
   # [Conclusion && Discussions](discussions)
   # [Bibliografia](bibliografia)
