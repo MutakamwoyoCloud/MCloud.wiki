@@ -1,13 +1,13 @@
 
-### Core
+#### Core
 
-#### Estructura
+##### Estructura
 
 Gracias a nuestro ecosistema nodeJS podemos hacer un desarrollo ligero y directo con un flujo de ejecución controlado.
 
 Las principales características de nuestro core son:
 
-##### Servidor Rest HTTP: server.js
+###### Servidor Rest HTTP: server.js
 
 Lo primero que buscamos en el cliente de este sistema es un proceso o servicio que atienda peticiones de los usuarios, lo mas sencillo para lograr esto es el ya bien conocido servidor HTTP, estas palabras en nodejs nos llevaron a Express una gran librería que nos da justamente eso, los métodos necesarios para tener un servicio de escucha atendiendo peticiones de la manera mas ligera posible.
 
@@ -16,7 +16,7 @@ Este entonces es el primer modulo de nuestro core a partir de el funciona todo e
 El modulo consiste en un servicio de escucha http con los métodos para contestar a todas las posibles peticiones, al ser el comienzo de la ejecución de el core se encargara también de crear el resto de módulos ademas de cargar posibles configuraciones.
 
 
-##### Modulo principal: petitionhandler.js
+###### Modulo principal:
 
 El modulo principal encargado de la funcionalidad de la parte cliente de MCloud es el manejador de peticiones.
 Se encargara del manejo de peticiones, su orden, el encapsulamiento de estas dentro de paquetes... El manejador de peticiones se dedicara a recoger la información brindada por nuestro servidor y convertirla en paquetes que almacenara en el sistema de ficheros de nuestro so.
@@ -25,13 +25,13 @@ En el también podremos definir el horario de envío de peticiones de MCloud y s
 
 Este modulo es el encargado de ejecutar los demás programas módulos para MCloud.
 
-##### Modulo comunicación: ftpwrapper.js
+###### Modulo comunicación:
 
 El modulo de comunicación es ftpwrapper, es un programa estático que envuelve el protocolo normal File Transmission Protocol y agrega el código de el propio protocolo que usamos en MCloud para la transferencia de peticiones.
 
 Como ya hemos dicho, el se dedicara de hacer llegar las peticiones al proveedor el que tendrá que tener un servidor ftp en escucha para atender las peticiones de este cliente.
 
-##### Modulo Almacenamiento: data.js
+###### Modulo Almacenamiento:
 
 Este seria el ultimo modulo principal de el core de el cliente, el se encargara de la tarea de almacenar todos los datos obtenidos delegando su almacenamiento final en disco a un servicio Mongodb personalizado para MCloud.
 
