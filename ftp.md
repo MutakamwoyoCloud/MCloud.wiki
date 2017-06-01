@@ -55,14 +55,14 @@ Esta es la función principal que enviara un objeto con los datos de conexión q
 
 
 **Implementación del protocolo de comunicaciones**
+
+Las principales acciones de nuestro protocolo de comunicaciones son: push, fetch, pull, flush
+Todas ellas se encargan de hacer llegar datos al otro extremo, básicamente se conectan por ftp al directorio remoto y acceden al sistema de ficheros del proveedor para hacer comprobaciones.
+
+A continuación pasaremos a describir cada una de ellas por separado:
+
+* **Push**
 ```javascript
-c.on('ready', function() {
-
-  switch (Number(status)) {
-
-              case action.idle:
-                  break;
-
               case action.push:
                 fs.readdir(pushFolder, (err, files) => {
                   if (err)
@@ -77,9 +77,11 @@ c.on('ready', function() {
                     });
                   });//foreach
                 });
-
               break;
+```
 
+* **Flush**
+``` javascript
               case action.flush:
               console.log("flush");
                 fs.readdir(flushFolder, (err, files) => {
@@ -94,8 +96,11 @@ c.on('ready', function() {
                     });
                   });//foreach
                 });
-
               break;
+```
+
+* **Pull**
+``` javascript
              case  action.pull:
                   if (handler){
                       handler.emitter.on('pull', function(item){
@@ -111,12 +116,13 @@ c.on('ready', function() {
                         }
                       });
                       handler.data.do(...);
-
                     }
                   break;
+```
 
+* **Fetch**
+``` javascript
               case action.fetch:
-
                   c.list(fetchFolder, function(err, list) {
                     console.log(list);
                     if (err) throw err;
@@ -132,12 +138,4 @@ c.on('ready', function() {
                     c.end();
                   });
                   break;
-
-          }
-});
-
-
 ```
-
-Las principales acciones de nuestro protocolo de comunicaciones son: push, fetch, pull, flush
-Todas ellas se encargan de hacer llegar datos al otro extremo, basicamente se conectan por ftp al directorio remoto y acceden al sistema de ficheros del proovedor para hacer comprobaciones.
