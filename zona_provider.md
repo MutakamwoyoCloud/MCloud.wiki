@@ -1,5 +1,5 @@
 
-# Proveedor
+### Proveedor
 
 El proveedor es una de las partes principales del sistema, este se encargará de administrar las descargas de todos los módulos disponibles en el sistema y presentarlos al sistema cliente, para que puedan ser descargados posteriormente. El sistema de ejecución que realiza este sistema se puede ver en la [Figura 12], esta ejecución se detallará mas adelante.
 
