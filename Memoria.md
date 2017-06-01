@@ -39,8 +39,8 @@ LA ESTRUCTURA DE HEADERS DE LA MEMORIA SE PUEDE VER EN EL SIGUIENTE LINK:
        * [Modulo Youtube](youtube)
 
   * [comunicacion](comunicacion_zonas)
-* [Manual de uso](manual)
-###### [Casos de uso](casos_de_uso)
+  * [Casos de uso](casos_de_uso)
+* [Manual de usuario](manual)
 ###### [Resultados](resultados)
 ###### [Conclusiones && Repercusiones](repercusiones)
 ###### [Conclusion && Discussions](discussions)
