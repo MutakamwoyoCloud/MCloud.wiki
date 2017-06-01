@@ -1,5 +1,5 @@
 
-## Diagrama de ejecución principal
+#### Modelo de ejecución
 
 ![image15]
 <p class="footer_image">Figura 15: Diagrama ejecución</p>
