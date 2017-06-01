@@ -22,3 +22,5 @@ Si ninguno de las coincidencias encontradas coinciden con lo contenidos que el u
 Si el usuario pulsa sobre el botón de nueva petición, el sistema registrará su petición y cuando llegue la hora de comunicación con el sistema de Madrid, el sistema enviará la petición empaquetada para que pueda ser procesada y descargada la información.
 
 Cuando el proceso este completado, el usuario no tendrá mas que volver al día siguiente y realizar la misma búsqueda, lo cual le reportará los nuevos datos almacenados en el sistema y podrá acceder a la información.
+
+<div style="page-break-after: always;"></div>
