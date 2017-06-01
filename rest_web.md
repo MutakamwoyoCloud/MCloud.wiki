@@ -1,16 +1,15 @@
-## Servidor HTTP (Server.js)
+
+##### Servidor HTTP
 
 Dependencias: 
-* **ExpressJS**
+* ExpressJS
 * fs de node
 
-Path: ./MCloud/src/core
+Clase principal del backend de la aplicación, en ella se encuentra el punto de entrada del motor node, y manejaremos todo lo relacionado a la infraestructura web, ayudándonos para ello de la librería Express.
 
-Clase principal del backend de la aplicación, en ella se encuentra el punto de entrada del motor node, y manejaremos todo lo relacionado a la infraestructura web, ayudandonos para ello de la libreria Express.
+Es responsable de la creación de los demás módulos pero sobre todo el modulo principal (petitionhandler.js) antes de ponerse a la escucha de peticiones
 
-Es responsable de la creacion de los demas modulos pero sobre todo el modulo principal (petitionhandler.js) antes de ponerse a la escucha de peticiones
-
-#### Ejemplo de uso
+###### Ejemplo de uso
 
 En server.js podemos escribir todo lo relacionado con la API web de una forma sencilla, una forma de hacer que nuestra aplicación respondiera a la petición get de nuestra aplicacion en la ruta /api seria:
 
@@ -27,11 +26,13 @@ app.get('/api', (req, res) => {
 ```
 **req** es un objeto que contiene información sobre las peticiones HTTP generadas en ese evento, **res** Es el objeto que vas a construir en respuesta a esa petición.
 
-### Puntos de entrada del servidor:
-##### [/api/search](https://github.com/MutakamwoyoCloud/MCloud/wiki/search)
-Realiza una peticion de una nueva descarga sobre el sistema, esta llamada necesita un json de busqueda.
-* Type: POST
-* json: ``` {search : "busqueda", num : "modulo" } ```
+###### Puntos de entrada del servidor:
+* Search
+
+Realiza una petición de una nueva descarga sobre el sistema, esta llamada necesita un json de búsqueda.
+
+   * Type: POST
+   * json: ``` {search : "busqueda", num : "modulo" } ```
 ```javascript
 app.get('/api/search', (req, res, next) => {
   const param = req.query.data;
