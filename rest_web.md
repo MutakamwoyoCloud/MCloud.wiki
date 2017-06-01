@@ -52,7 +52,7 @@ app.get('/api/search', (req, res, next) => {
 
 ```
 
-**form**
+**Form**
 Realiza una petición de una nueva descarga sobre el sistema, esta llamada necesita un json de búsqueda.
 * Type: POST
 * json: ``` {search : "búsqueda", num : "modulo" } ```
