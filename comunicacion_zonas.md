@@ -1,5 +1,5 @@
 
-## Comunicacion
+### Comunicacion
 
 #### Abstraccion de FTP
 ![](http://asir.maristak.com/wp-content/uploads/2016/12/unnamed.png)
@@ -23,20 +23,20 @@ Desde que hemos hablado de hacer toda la parte cliente en el lenguaje javascript
 
 En MCloud transmitiremos todo a base de JSON con la mínima información necesaria que sea posible. Finalmente para poder enviar la información de la manera mas optima posible se decidió empaquetar todo en el formato tar.gz, esta decision de diseño es debida a la escasa subida y bajada del que disponen las zonas clientes de MCloud.
 
-### Reglas
+#### Reglas
 
 El conjunto de reglas que define nuestro protocolo es el siguiente:
 
-#### Push
+##### Push
 
 Operación de escritura sobre el proveedor, itera en orden sobre toda las peticiones que se encuentran disponibles y las envía al Proveedor para que este las pueda almacenar y posteriormente procesar.
 
 
-#### Fetch
+##### Fetch
 Operación que pregunta al proveedor por paquetes listos para descargar, nos asegura mantener el orden de peticiones según su relevancia a la hora de descargar paquetes.
 
-#### Pull
+##### Pull
 Operación de bajada de datos, nos permite descargar del proveedor los distintos paquetes con toda la información necesaria, es necesario realizar antes la operación fetch para saber que paquetes y en que orden hay que descargar.
 
-#### Flush
+##### Flush
 Final de la transacción MCloud de extremo a extremo, una vez que se ha hecho correctamente el intercambio de paquetes esta acción realiza un borrado de todos las peticiones o paquetes que sobran del protocolo de comunicación.
