@@ -45,4 +45,4 @@ En la [figura 12] se refleja la vista del componente, siguiendo con el ejemplo d
 ![image11]
 <p class="footer_image">Figura 12: Muestra datos wikipedia</p>
 
- 
+ <div style="page-break-after: always;"></div>
