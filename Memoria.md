@@ -28,7 +28,7 @@ LA ESTRUCTURA DE HEADERS DE LA MEMORIA SE PUEDE VER EN EL SIGUIENTE LINK:
        * [Modulo principal](petition_handler)
        * [Modulo ftp](ftp)
        * [Modulo almacenamiento](storage)
-  * [zona proovedor](zona_provider)
+  * [zona proveedor](zona_provider)
      * [Arquitectura basica](provider_architecture)
      * [Modelo de ejecución](execution_flow)
      * [Iside](Iside)
