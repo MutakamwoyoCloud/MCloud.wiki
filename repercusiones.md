@@ -20,4 +20,9 @@ La idea principal era llevar Internet a la zona del Congo más concretamente al 
 
 ## Concurso software libre 2017
 
+¿Qué es...?
+
+Es un concurso de desarrollo de software, hardware y documentación técnica libre en el que pueden participar estudiantes universitarios de primer, segundo y tercer ciclo; así como estudiantes de bachillerato, ciclos de grado medio y superior; y universitarios (incluido grado, máster y doctorado) del ámbito estatal español. 
+<p class="footer_image">texto de [CUSL](https://www.concursosoftwarelibre.org/1617/)<p>
+
 <div style="page-break-after: always;"></div>
