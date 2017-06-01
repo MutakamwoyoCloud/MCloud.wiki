@@ -41,7 +41,7 @@ LA ESTRUCTURA DE HEADERS DE LA MEMORIA SE PUEDE VER EN EL SIGUIENTE LINK:
   * [Casos de uso](casos_de_uso)
 * [Manual de usuario](manual)
 ###### [Resultados](resultados)
-* [Conclusiones && Repercusiones](repercusiones)
+###### [Conclusiones && Repercusiones](repercusiones)
 ###### [Conclusion && Discussions](discussions)
 ###### [Bibliografia](bibliografia)
 
