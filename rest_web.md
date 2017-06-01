@@ -27,12 +27,12 @@ app.get('/api', (req, res) => {
 **req** es un objeto que contiene información sobre las peticiones HTTP generadas en ese evento, **res** Es el objeto que vas a construir en respuesta a esa petición.
 
 ###### Puntos de entrada del servidor:
-* Search
+**Search**
 
 Realiza una petición de una nueva descarga sobre el sistema, esta llamada necesita un json de búsqueda.
 
    * Type: POST
-   * json: ``` {search : "busqueda", num : "modulo" } ```
+   * json: ``` {search : "búsqueda", num : "modulo" } ```
 ```javascript
 app.get('/api/search', (req, res, next) => {
   const param = req.query.data;
@@ -52,21 +52,21 @@ app.get('/api/search', (req, res, next) => {
 
 ```
 
-##### [/api/form](https://github.com/MutakamwoyoCloud/MCloud/wiki/form)
-Realiza una peticion de una nueva descarga sobre el sistema, esta llamada necesita un json de busqueda.
+**form**
+Realiza una petición de una nueva descarga sobre el sistema, esta llamada necesita un json de búsqueda.
 * Type: POST
-* json: ``` {search : "busqueda", num : "modulo" } ```
+* json: ``` {search : "búsqueda", num : "modulo" } ```
 ```javascript
 app.post('/api/form', (req, res) => {
-    console.log("generando peticion...");
+    console.log("generando petición...");
     petition_handler.add_petition((req.body));
     return true;
 });
 
 ```
 
-##### LLamadas API TEST
-Tambien tenemos entradas para probar las funcionalidades de MCloud o arreglar bugs en el que caso de que ocurrieran:
+###### LLamadas API TEST
+También tenemos entradas para probar las funcionalidades de MCloud o arreglar bugs en el que caso de que ocurrieran:
 * /api/
    * push
    * pull
@@ -74,6 +74,6 @@ Tambien tenemos entradas para probar las funcionalidades de MCloud o arreglar bu
    * flush
    * generate
 
-Son de tipo Get para su acceso a traves de URL, sirven para comunicarse con el modulo principal de forma manual.
+Son de tipo Get para su acceso a través de URL, sirven para comunicarse con el módulo principal de forma manual.
 
 
