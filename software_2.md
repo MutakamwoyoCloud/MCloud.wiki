@@ -1,4 +1,5 @@
-# Software
+
+## Software
 
 Al consistir en un proyecto cloud podría decirse que la parte software y la parte hardware son las dos de igual importancia. Sin embargo, como en este proyecto de fin de grado estamos **implementando nosotros mismos** el software que vamos a utilizar y escribiéndolo de cero, supone una carga de trabajo mucho mayor.
 
@@ -7,21 +8,21 @@ Para ello, un controlador de versiones es indispensable, nosotros hemos utilizad
 Una vez elegido el hosting, y el sistema controlador de versiones nos toca pensar en Frameworks y lenguajes, en MCloud nos hemos decidido por usar Python y JavaScript como lenguajes principales:
 
 
-## Javascript
+### Javascript
 ![](https://www.javatpoint.com/images/javascript/javascript_logo.png)
 
 Por lo popular que es y la facilidad que tiene para el desarrollo open source, nos permite tener una fuente de documentación muy amplia ademas de una variedad de frameworks muy buena.
 
 Con el hemos decidido usar famosos frameworks como pueden ser **Node** o **React**, hablaremos sobre ellos en las secciones correspondientes de la _zona cliente_.
 
-### ReactJS.
+#### ReactJS.
                          
 .![React](http://enriquev.github.io/images/react.png)         
 
 
 El frontend está desarrollado con _ReactJS_ una librería  _JavaScript_ para el diseño de interfaces de usuario con un diseño modular basado en componentes. En lugar de escribir densos archivos de código podemos escribir varios trozos más pequeños y reutilizables, esto nos proporciona una forma sencilla y rápida de desarrollar aplicaciones de una sola página (SPA).
 
-#### Características principales de ReactJS.
+##### Características principales de ReactJS.
 
 **_JSX_** es una extensión de _JavaScript_ que fue escrita para ser utilizada con React. Su sintaxis muy parecida a HTML. Cuando decimos que _JSX_ es una extensión de _JavaScript_ quiere decir que no es un _JavaScript_ válido, los navegadores no pueden leerlo. Si un fichero _JavaScript_ contiene _JSX_ entonces este debe compilarse. Esto significa que antes de llegar al navegador un compilador traduce el JSX a JavaScript.
 
@@ -32,7 +33,7 @@ Las [_SPA_](https://es.wikipedia.org/wiki/Single-page_application) no sólo perm
 
 **_ROUTING_** Cuando desarrollamos una _SPA_ la parte difícil llega cuando hablamos del enrutado ya que sólo existe una página y lo único que cambia es el contenido, debemos asegurarnos de que la url que mostramos en barra de direcciones se corresponde con el contenido y el botón de atrás de la navegación funciona correctamente. Necesitamos mapear las url a páginas que no son físicas, si no a componentes de vista. Para ello hacemos uso de _ReactRouer_ librería de _JavaScript_.
 
-### Nodejs
+#### Nodejs
 ![](http://thisdavej.com/wp-content/uploads/2016/02/nodejs-logo.png)
 
 Una vez explicada la interfaz de nuestra aplicación falta el núcleo de esta. A el núcleo que proceso todo y es el corazón de la zona cliente lo llamamos Core.
@@ -40,18 +41,18 @@ Una vez explicada la interfaz de nuestra aplicación falta el núcleo de esta. A
 El core de MCloud como ya sabemos también esta construido en javascript y debido al alto populismo y la cantidad de artículos que existen sobre el, el framework utilizado es NODEJS que nos deja unas nuevas librerías pontentes y fiables para trabajar con javascript de el lado del servidor.
 
 
-#### Que es?
+##### Que es?
 
 Node.js® es un entorno de ejecución para JavaScript construido con el motor de JavaScript V8 de Chrome. Node.js usa un modelo de operaciones E/S sin bloqueo y orientado a eventos, que lo hace liviano y eficiente. El ecosistema de paquetes de Node.js, npm, es el ecosistema mas grande de librerías de código abierto en el mundo.
 
-## Python
+### Python
 ![](http://computerfloss.com/wp-content/uploads/2012/05/python-logo.png)
 
 Elegimos Python por ser un lenguaje simple, muy fácil de leer, algo muy relevante en un proyecto de software libre. Ademas al ser un lenguaje tan popular como JS nos da la posibilidad de tener una fuente de documentación muy amplia.
 
 Con el hemos usado librerías como Watchdog, o APIs para poder sacar información mas fácilmente de Wikipedia, hablaremos de ellas en sus correspondientes secciones.
 
-## Software Libre y gestión de librerías externas
+### Software Libre y gestión de librerías externas
 
 En Mutokamwoyo Cloud creemos en el modelo de software libre, y sobre todo para un tipo de proyecto donde la caridad y ayudar a los demás es lo mas importante. Este paradigma comunitario encaja totalmente con nuestro proyecto y nos ayuda a la hora de trabajar, ya que podemos aprovechar todas las características de github y dejamos el código libre para que cualquier persona pueda colaborar en el proyecto de la forma que quiera.
 
