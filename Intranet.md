@@ -1,5 +1,5 @@
 
-## Intranet del proyecto
+### Intranet del proyecto
 ![image3]
 <p class="footer_image">Figura 4: Mapa poblado(República democrática del Congo)</p>
 
