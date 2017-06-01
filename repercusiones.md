@@ -19,3 +19,5 @@ La idea principal era llevar Internet a la zona del Congo más concretamente al 
 # Repercusiones.
 
 ## Concurso software libre 2017
+
+<div style="page-break-after: always;"></div>
