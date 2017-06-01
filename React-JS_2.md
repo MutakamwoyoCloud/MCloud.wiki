@@ -1,6 +1,7 @@
-## Cliente
 
-## Estructura de la aplicación.
+#### GUI
+
+##### Estructura de la aplicación.
 
 La aplicación corre sobre el puerto 3000, React se encarga de dejarnos una arquitectura que nos permite definir módulos visuales para poder representar la interfaz de la aplicación.
 
@@ -20,7 +21,7 @@ Su desarrollo es imprescindible ya que es la manera que tiene el usuario de mand
      
 * **Correo**: Pantalla en la que podemos visualizar la bandeja de correos y enviar uno nuevo.
      
-## Componentes externos utilizados
+##### Componentes externos utilizados
 
 * React-Foundation
 * React-Fa
