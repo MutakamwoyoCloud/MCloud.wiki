@@ -17,4 +17,5 @@ Our system creation is just the first step to carry out this purpose, the next p
 *  **2. Spreading the service to the hospital and school area.** Once the basic system will be working properly we have in mind the possibility of spread the service in a wireless way by using range extender _WiFi_ antennas.
 
 
+<div style="page-break-after: always;"></div>
  
