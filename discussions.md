@@ -20,11 +20,12 @@ Our system creation is just the first step to carry out this purpose, the next p
 
 ## Free Software competition 2017
 
+What is..?
 It is a contest for the development of software, hardware and free technical documentation in which first, second and third cycle university students can participate; As well as students of high school, cycles of average degree and superior; And university (including degree, masters and doctorate) of the Spanish state.
 
 <p class="footer_image">text of [CUSL](https://www.concursosoftwarelibre.org/1617/)</p>
 
-In this contest we were given the prize for the best Cloud project.
+In this contest we won the prize for the best Cloud project.
 
 <div style="page-break-after: always;"></div>
  
