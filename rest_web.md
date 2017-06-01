@@ -45,7 +45,7 @@ const express = require('express');
 const app = express();
 
 app.get('/api', (req, res) => {
-    alert("Hola mundo");
+    alert("Ejemplo de llamada");
 });
 
 ```
@@ -76,14 +76,14 @@ app.post('/api/form', (req, res) => { code });
 ```
 
 ###### LLamadas API TEST
-También tenemos entradas para probar las funcionalidades de MCloud o arreglar bugs en el que caso de que ocurrieran:
+También tenemos entradas para probar las funcionalidades de MCloud o arreglar fallos en el que caso de que ocurrieran, estas distintas llamadas del formato /api/llamada interactúan con las principales funciones del módulo de comunicación:
 * /api/
 ```
-   * push
-   * pull
-   * fetch
-   * flush
-   * generate
+   * push:  realiza una llamada push del protocolo de comunicación
+   * pull: realiza una llamada pull del protocolo de comunicación
+   * fetch: realiza una llamada fetch del protocolo de comunicación
+   * flush: realiza una llamada flush del protocolo de comunicación
+   * generate: genera una batería de peticiones de prueba
 ```
 Son de tipo Get para su acceso a través de URL, sirven para comunicarse con el módulo principal de forma manual.
 
