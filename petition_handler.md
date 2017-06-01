@@ -1,18 +1,17 @@
-## Modulo Principal (PetitionHandler.js)
+
+##### Modulo Principal
 
 Dependencias: 
 * modulo Archiver.
 * fs de node
 
-localizacion: ./MCloud/src/core
-
 Clase de la parte backend de la aplicación que se encargará de manejar las peticiones que se van a enviar al otro extremo y comprimirlas en paquetes.
 
-Es el modulo principal del core, se encargara de manejar otros modulos al igual de atender a las peticiones que le pase nuestro servidor.
+Es el modulo principal del core, se encargara de manejar otros módulos al igual de atender a las peticiones que le pase nuestro servidor.
 
-## Metodos Principales
+###### Metodos Principales
 
-### Constructor
+**Constructor**
 ```javascript
 var PH = module.exports = function(package_size){
 
@@ -35,46 +34,14 @@ var PH = module.exports = function(package_size){
 };
 ```
 Usado para instanciar un objeto manejador de peticiones.
-El parametro package_size sirve para determinar el tamaño que va a tener en peticiones cada paquete comprimido.
+El parámetro package_size sirve para determinar el tamaño que va a tener en peticiones cada paquete comprimido.
 packa_size = 3 significa que cada paquete va a tener 3 peticiones.
 
-qoldix y qnewidx son indices que nos sirven para saber el estado o el número de elementos de nuestra cola, qstorage será la memoria que guarde las preparadas en la cola preparadas para ser encoladas mientras que _petitions se encargaŕa de tener guardadas en memoria las peticiones hasta que se alcance el número de paquetes deseado.
+qoldix y qnewidx son indices que nos sirven para saber el estado o el número de elementos de nuestra cola, qstorage será la memoria que guarde las preparadas en la cola preparadas para ser encoladas mientras que _petitions se encargará de tener guardadas en memoria las peticiones hasta que se alcance el número de paquetes deseado.
 
-La relacion del modulo principal con el modulo de almacenamiento es 1:1 por lo tanto sera tambien el encargado de crearlo y su control.
+La relación del modulo principal con el modulo de almacenamiento es 1:1 por lo tanto sera también el encargado de crearlo y su control.
 
-### Funciones relacionadas a la cola de peticiones
-```javascript
-
-PH.prototype.size = function(){
-  return this._qnewidx - this._qoldidx;
-};
-
-PH.prototype.enqueue = function(data) {
-  this._qstorage[this._qnewidx] = data;
-  this._qnewidx++;
-};
-
-PH.prototype.dequeue = function(){
-  var oldIdx = this._qoldidx,
-      newIdx = this._qnewidx,
-      toDelete;
-
-  if (oldIdx !== newIdx){
-    toDelete = this._qstorage[oldIdx];
-    delete this._qstorage[oldIdx];
-    this._qoldidx++;
-
-    return toDelete;
-  }
-};
-
-```
-Funciones standar de una cola:
-* size: nos devuelve el numero de elementos
-* enqueue: encola el elemento data, normalmente un identificador para respetar el orden.
-* dequeue: quita un elemento de la cola y lo devuelve
-
-### add_petition
+**Añadir petición**
 ```javascript
 PH.prototype.add_petition= function(data){
 
@@ -94,9 +61,9 @@ PH.prototype.add_petition= function(data){
 
 ```
 
-Esta funcion se encarga de almacenar una petición en memoria y de crear un paquete en caso de que se haya alcanzado package_size, el paquete se encolara para respetar su orden y su tipo ya que al ser MCloud un sistema modular de conocimientos podremos tener distintos tipos de peticiones.
+Esta función se encarga de almacenar una petición en memoria y de crear un paquete en caso de que se haya alcanzado package_size, el paquete se encolara para respetar su orden y su tipo ya que al ser MCloud un sistema modular de conocimientos podremos tener distintos tipos de peticiones.
 
-### create_package
+**Crear Paquete**
 ```javascript
 //this function create a package and enqueue
 function create_package(self, type){
@@ -135,9 +102,9 @@ self.data.do(...);
 }
 
 ```
-Función estatica de la clase que se encarga de generar un paquete con el identificador (id) de la petición pasado por parametros y la referencia a memoria (petitions) donde se encuentren nuestras peticiones almacenadas.
+Función estática de la clase que se encarga de generar un paquete con el identificador (id) de la petición pasado por parámetros y la referencia a memoria (petitions) donde se encuentren nuestras peticiones almacenadas.
 
-### receive_package
+**Recepción de paquete"
 ```javascript
 function receive_package(self){
   var pull_folder = pullFolder;
@@ -192,7 +159,7 @@ function receive_package(self){
 Función estatica de la clase que se encarga de descomprimir todo lo que se encuentre en la ./pull/ y almacenar todos los json resultantes con los datos en la base de datos. Elimina todos los archivos descargados y descomprimidos cuando estos se han guardado en la base de datos.
 
 
-### Scheduler
+**Programador de tiempos**
 
 ```javascript
 var executeJobTime = "";
@@ -215,12 +182,51 @@ schedule.scheduleJob(timeFinish, function(){
 });
 
 ```
-Conjunto privado de objetos y funciones de nuestro modulo principal, se encarga de planificar el horario de comunicacion con el otro extremo del sistema y programar trabajos.
+Conjunto privado de objetos y funciones de nuestro modulo principal, se encarga de planificar el horario de comunicación con el otro extremo del sistema y programar trabajos.
 
-### Prueba de uso
+###### Funciones relacionadas a la cola de peticiones
+**Size**
 
-En el siguiente ejemplo vamos a crear un manejador que cree paquetes cada dos peticiones y despues vamos a recorrer un bucle guardando "prueba" en cada peticion.
- 
+Nos devuelve el numero de elementos.
+```javascript
+
+PH.prototype.size = function(){
+  return this._qnewidx - this._qoldidx;
+};
+```
+
+**enqueue**
+
+Encola el elemento data, normalmente un identificador para respetar el orden.
+```javascript
+PH.prototype.enqueue = function(data) {
+  this._qstorage[this._qnewidx] = data;
+  this._qnewidx++;
+};
+```
+
+**dequeue**
+
+Quita un elemento de la cola y lo devuelve
+```javascript
+PH.prototype.dequeue = function(){
+  var oldIdx = this._qoldidx,
+      newIdx = this._qnewidx,
+      toDelete;
+
+  if (oldIdx !== newIdx){
+    toDelete = this._qstorage[oldIdx];
+    delete this._qstorage[oldIdx];
+    this._qoldidx++;
+
+    return toDelete;
+  }
+};
+```
+
+###### Prueba de uso
+
+En el siguiente ejemplo vamos a crear un manejador que cree paquetes cada dos peticiones y después vamos a recorrer un bucle guardando "prueba" en cada petición.
 
 ```javascript
 var n = 2;
