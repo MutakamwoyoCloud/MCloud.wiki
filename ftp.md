@@ -1,13 +1,11 @@
 
-## FTP
+#### FTP
 
 Dependencia: modulo FTP.
 
-localizacion: ./MCloud/src/core
-
 Funcionalidad de la parte backend del servidor (node) que se encargará de la parte cliente-servidor relativa al protocolo de comunicaciones necesario para enviar los paquetes con peticiones.
 
-Es el responsable de la implementacion de las distintas funcionalidades de nuestro protocolo de comunicaciones sobre ftp:
+Es el responsable de la implementación de las distintas funcionalidades de nuestro protocolo de comunicacones sobre ftp:
 ```javascript
 var action = {
     idle : 0,
@@ -18,20 +16,18 @@ var action = {
 };
 
 ```
+##### Métodos principales
 
-
-### metodos principales
-
-#### make_operations
+###### make_operations
 ```javascript
 function make_operations(list){
   console.log("estoy dentro del directorio");
   console.dir(list);
 }
 ```
-Función que se llamará una vez la petición de **entrada** ftp tenga exito, en este caso lo único que haría es listar el contenido del sistema de ficheros de entrada de nuestro servidor ftp.
+Función que se llamará una vez la petición de **entrada** ftp tenga éxito, en este caso lo único que haría es listar el contenido del sistema de ficheros de entrada de nuestro servidor ftp.
 
-#### Evento ready
+###### Evento ready
 ```javascript
 c.on('ready', function() {
   c.list(function(err, list) {
@@ -43,9 +39,9 @@ c.on('ready', function() {
 }
 ```
 c es el objeto sacado de la dependencia ftp donde guardamos la estancia del cliente que accede al servidor.
-Una vez que la conexion ftp se ha realizado con exito (cliente->servidor) la libreria ftp dispara un evento llamado "ready", esta es la definición de ese evento que ejecutara un callback pasado por parametro a list(callback), ese es el motivo de que la siguiente funcion que llamemos sea make_operations (solo se ejecutará una vez se realize la conexion), c.list() recibe como parametro el objeto list que contiene la lista de archivos/carpetas dentro del sistema de ficheros que se ha accedido
+Una vez que la conexión ftp se ha realizado con éxito (cliente->servidor) la librería ftp dispara un evento llamado "ready", esta es la definición de ese evento que ejecutara un callback pasado por parámetro a list(callback), ese es el motivo de que la siguiente función que llamemos sea make_operations (solo se ejecutará una vez se realize la conexión), c.list() recibe como parámetro el objeto list que contiene la lista de archivos/carpetas dentro del sistema de ficheros que se ha accedido
 
-#### send_info
+###### send_info
 ```javascript
 function send_info(){
   var options = {
@@ -55,10 +51,10 @@ function send_info(){
   c.connect(options);
 }
 ```
-Esta es la funcion principal que enviara un objeto con los datos de conexión que requiere el servidor para conectarse tales como la password, el usuario...
+Esta es la función principal que enviara un objeto con los datos de conexión que requiere el servidor para conectarse tales como la password, el usuario...
 
 
-#### Implementacion del protocolo de comunicaciones
+###### Implementacion del protocolo de comunicaciones
 ```javascript
 c.on('ready', function() {
 
