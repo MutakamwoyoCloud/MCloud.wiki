@@ -5,7 +5,7 @@ pandoc -t html5 --css pandoc_github.css images_and_figures.md                   
                                         descripcion_mcloud_2.md                                                                     \
                                         software_2.md                                                                               \
                                         hardware.md                                                                                 \
-                                            material.md Intranet.md                                                                 \
+                                        material.md Intranet.md                                                                 \
                                         sistema.md                                                                                  \
                                                 zona_cliente.md                                                                     \
                                                     arquitectura_cliente.md                                                         \

@@ -17,4 +17,6 @@ TRABAJO FIN DE GRADO EN ESPECIALIDAD EN INGENIERÍA INFORMÁTICA
 
 Director: José Luis Vázquez Poletti
 
-Colaborador: José Manuel Velasco Cabo
+Codirector: José Manuel Velasco Cabo
+
+<div style="page-break-after: always;"></div>
