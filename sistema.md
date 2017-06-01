@@ -1,5 +1,5 @@
 
-# Sistema
+## Sistema
 
 En esta sección de la memoria se procederá a explicar en detalle todo lo relacionado con el sistema que se ha desarrollado, para empezar, este sistema esta separado en dos secciones principales como podemos ver en la [figura 5]:
 
