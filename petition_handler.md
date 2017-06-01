@@ -9,9 +9,16 @@ Clase de la parte backend de la aplicación que se encargará de manejar las pet
 
 Es el modulo principal del core, se encargara de manejar otros módulos al igual de atender a las peticiones que le pase nuestro servidor.
 
-###### Metodos Principales
-
 **Constructor**
+
+Usado para instanciar un objeto manejador de peticiones.
+El parámetro package_size sirve para determinar el tamaño que va a tener en peticiones cada paquete comprimido.
+packa_size = 3 significa que cada paquete va a tener 3 peticiones.
+
+qoldix y qnewidx son indices que nos sirven para saber el estado o el número de elementos de nuestra cola, qstorage será la memoria que guarde las preparadas en la cola preparadas para ser encoladas mientras que _petitions se encargará de tener guardadas en memoria las peticiones hasta que se alcance el número de paquetes deseado.
+
+La relación del modulo principal con el modulo de almacenamiento es 1:1 por lo tanto sera también el encargado de crearlo y su control.
+
 ```javascript
 var PH = module.exports = function(package_size){
   Inicializadores:
@@ -25,198 +32,159 @@ var PH = module.exports = function(package_size){
                   _petitionsNum 
 };
 ```
-Usado para instanciar un objeto manejador de peticiones.
-El parámetro package_size sirve para determinar el tamaño que va a tener en peticiones cada paquete comprimido.
-packa_size = 3 significa que cada paquete va a tener 3 peticiones.
 
-qoldix y qnewidx son indices que nos sirven para saber el estado o el número de elementos de nuestra cola, qstorage será la memoria que guarde las preparadas en la cola preparadas para ser encoladas mientras que _petitions se encargará de tener guardadas en memoria las peticiones hasta que se alcance el número de paquetes deseado.
+##### Mecanica Principal del modulo
 
-La relación del modulo principal con el modulo de almacenamiento es 1:1 por lo tanto sera también el encargado de crearlo y su control.
+###### Crear Paquete
 
-**Añadir petición**
-```javascript
-PH.prototype.add_petition= function(data){
+Función estática de la clase que se encarga de generar un paquete con el identificador (id) de la petición pasado por parámetros y la referencia a memoria (petitions) donde se encuentren nuestras peticiones almacenadas.
 
-  if (!this._petitionsObj[data.type]){
-    this._petitionsObj[data.type] = [];
-    this._petitionsNum[data.type] = 0;
-  }
+En su funcionamiento:
+* Crea un evento para inyectar codigo una vez de que el paquete se haya creado:
+   * comprueba posibles errores
+   * crea un stream de escritura en el que escribirá dentro de los binarios
+   * Cerramos el stream
+   * Juntamos todas las peticiones para la compresión
+* Insertamos en la colección fetch del modelo de datos nuestro package id 
 
-  this._petitionsObj[data.type][this._petitionsNum[data.type]] = data;
-  this._petitionsNum[data.type]++;
-  console.log(this._petitionsNum[data.type]);
-  console.log(this._package_size);
-  if (this._petitionsNum[data.type] === this._package_size){
-    create_package(this, data.type);
-  }
-};
-
-```
-
-Esta función se encarga de almacenar una petición en memoria y de crear un paquete en caso de que se haya alcanzado package_size, el paquete se encolara para respetar su orden y su tipo ya que al ser MCloud un sistema modular de conocimientos podremos tener distintos tipos de peticiones.
-
-**Crear Paquete**
 ```javascript
 //this function create a package and enqueue
 function create_package(self, type){
 
   self.emitter.on("newPackage", function(id){
+    var archive = archiver("tar",options); 
 
-    var archive = archiver("tar", {
-      gzip: true,
-      store: true // Sets the compression method to STORE.
-    });
+    //good practice to catch this error explicitly
+    archive.on("error", function(err) { ... });
 
-    // good practice to catch this error explicitly
-    archive.on("error", function(err) {
-      throw err;
-    });
-
-    var output = fs.createWriteStream(...);
+    // write stream
+    var output = fs.createWriteStream( ... );
 
     // listen for all archive data to be written
-    output.on("close", function() {
-    });
-
+    output.on("close", function() { ... });
     archive.pipe(output);
-
     self.enqueue(id);
 
+    //Creating the package
     for (var i = 0, len = self._petitionsObj[type].length; i < len; i++){
-      archive.append(...);
+      archive.append();
     }
     archive.finalize();
     self.reset(type);
   });
-
-self.data.do(...);
-
+//Data model need to process the data required for fetch operation
+self.data.do();  
 }
-
 ```
-Función estática de la clase que se encarga de generar un paquete con el identificador (id) de la petición pasado por parámetros y la referencia a memoria (petitions) donde se encuentren nuestras peticiones almacenadas.
 
-**Recepción de paquete**
+###### Recepción de paquete
+
+Función privada de la clase que se encarga de descomprimir todo lo que se encuentre en la ./pull/ y almacenar todos los json resultantes con los datos en la base de datos. Elimina todos los archivos descargados y descomprimidos cuando estos se han guardado en la base de datos.
+
+En su funcionamiento:
+* Compramos el sistema de ficheros (carpeta pull)
+* Iteramos sobre los paquetes que encontremos dentro:
+  * Descomprimíos cada paquete
+  * Leemos el contenido de cada paquete:
+     * Según cada tipo de peticiones procesamos la información y la metemos al modelo
+  * Creamos un observador que se encarga de meter los ids tratados en una lista (remove) para poder realizar la operación flush una vez acabado el proceso.
 ```javascript
 function receive_package(self){
-  var pull_folder = pullFolder;
-  var myself = self;
+  //we check in pull folder if we have receive_packages to process
   fs.readdir(pull_folder, (err, files) => {
-    files.forEach(file => {
-      var typePetition = ...
-      var distFolder = ;...
-      if (typePetition === "youtube"){
-        distFolder = ...
-      }
-      fs.mkdirSync(distFolder);
-      tar.x({
-        file: pull_folder+file,
-        cwd : distFolder
-        }).then(_=> {
-        fs.readdirSync(distFolder).forEach(function(file_decompress,index){
-          var name_search = ...
-          var json_insert = {};
-          console.log(file.split("_")[0]);
-          if(typePetition !== "youtube"){
-            ...
-          } else {
-            ...
-          }
-          if (typePetition === "wiki"){
-            ...
-          } else if (typePetition === "vademecum"){
-            ...
-          }
-        });
-      });
-      self.emitter.on("pulled", function(){
-        fs.appendFile(...) {
-            if(err) {
-                return console.log(err);
-            }
-            console.log("The file was saved!");
-        });
-        if( fs.existsSync(...) ) {
-          deleteFolderRecursive(...);
-          self.data.do(...);
-          console.log(file);
-          fs.unlinkSync(__dirname+"/pull/"+file);
-        }
-      })
+
+    //we iterate over the files checking the petition type
+    files.forEach(file => { 
+
+      //tar is in charge to access binary data and call the function to process
+      tar.x({ ... }).then(_=> {
+         fs.readdirSync(distFolder).forEach(function(file_decompress,index){ ... }
+       }); 
+
+      //Observer dedicated to check pull folder
+      self.emitter.on("pulled", function(){ 
+          fs.append(remove) //needed for flush
+          self.data.do( ... ); //model operations
+      });   
     });
   });
-}
 
 ```
-Función estatica de la clase que se encarga de descomprimir todo lo que se encuentre en la ./pull/ y almacenar todos los json resultantes con los datos en la base de datos. Elimina todos los archivos descargados y descomprimidos cuando estos se han guardado en la base de datos.
 
+##### Funciones
 
-**Programador de tiempos**
+###### Añadir petición
+
+Esta función se encarga de almacenar una petición en memoria (data) y de crear un paquete en caso de que se haya alcanzado package_size, el paquete se encolara para respetar su orden y su tipo ya que al ser MCloud un sistema modular de conocimientos podremos tener distintos tipos de peticiones.
 
 ```javascript
-var executeJobTime = "";
-var time = {};
-  time.hour = 22;
-  time.minute = 0;
-var timeFinish = {};
-  timeFinish.hour = 7;
-  timeFinish.minute = 0;
-schedule.scheduleJob(time, function(){
-  ftpw.exec(ftpw.action.push);
-  executeJobTime = setTimeout(function(){
-    ftpw.exec(ftpw.action.pull);
-  }, 1000*60*60);
-});
-schedule.scheduleJob(timeFinish, function(){
-  if(executeJobTime !== ""){
-    clearTimeout(executeJobTime);
-  }
-});
-
+PH.prototype.add_petition= function(data){ ... };
 ```
-Conjunto privado de objetos y funciones de nuestro modulo principal, se encarga de planificar el horario de comunicación con el otro extremo del sistema y programar trabajos.
 
-###### Funciones relacionadas a la cola de peticiones
-**Size**
+
+###### Seccion Zona horaria
+
+Conjunto privado de objetos y funciones de nuestro moduló principal, se encarga de planificar el horario de comunicación con el otro extremo del sistema y programar trabajos.
+Puede almacenar objetos time que sirven entre otras cosas para indicar tiempos de activación del sistema o de desactivación.
+La función de scheduleJob es un bloque en el que podemos escribir codigo que se ejecutara cuando llegue la hora y minutos indicados por el objeto time.
+
+En MCloud gracias a esta interfaz podemos programar que se ejecuten operaciones de tipo push flush o pull a determinadas horas del día, ya que lo único que habría que hacer es llamar a las funciones que activan el módulo FTP.
+```javascript
+
+//att
+object time
+
+schedule.scheduleJob(time, function(){ ... });
+```
+###### search
+Función al que pasados un dato a buscar comprueba en el modelo de datos su existencia y la retorna en caso de éxito.
+Nos da la opción de pasar un callback para ejecutar codigo junto con la búsqueda.
+Podemos interactuar con un conjunto de resultados.
+javascript
+```
+PH.prototype.search= function(callback, data, type){ ... }
+```
+###### reset
+Funcion que se dedica a resetear la cola de peticiones dado un tipo.
+javascript
+```
+PH.prototype.reset = function(type){ ... }
+```
+
+###### searchOne
+Función al que pasados un dato a buscar comprueba en el modelo de datos su existencia y la retorna en caso de éxito.
+Nos da la opción de pasar un callback para ejecutar codigo junto con la búsqueda.
+A diferencia de search en esta función podemos interactuar solo sobre 1 elemento y no un conjunto.
+javascript
+```
+PH.prototype.searchOne= function(callback, data, type){ ... }
+```
+##### Funciones relacionadas a la cola de peticiones
+###### Size 
 
 Nos devuelve el numero de elementos.
-```javascript
 
-PH.prototype.size = function(){
-  return this._qnewidx - this._qoldidx;
-};
+```javascript
+PH.prototype.size = function(){ ... };
 ```
 
-**enqueue**
+###### enqueue
 
 Encola el elemento data, normalmente un identificador para respetar el orden.
+
 ```javascript
-PH.prototype.enqueue = function(data) {
-  this._qstorage[this._qnewidx] = data;
-  this._qnewidx++;
-};
+PH.prototype.enqueue = function(data) { ... };
 ```
 
-**dequeue**
+###### dequeue 
 
 Quita un elemento de la cola y lo devuelve
+
 ```javascript
-PH.prototype.dequeue = function(){
-  var oldIdx = this._qoldidx,
-      newIdx = this._qnewidx,
-      toDelete;
-
-  if (oldIdx !== newIdx){
-    toDelete = this._qstorage[oldIdx];
-    delete this._qstorage[oldIdx];
-    this._qoldidx++;
-
-    return toDelete;
-  }
-};
+PH.prototype.dequeue = function(){ };
 ```
 
-###### Prueba de uso
+##### Ejemplo de uso
 
 En el siguiente ejemplo vamos a crear un manejador que cree paquetes cada dos peticiones y después vamos a recorrer un bucle guardando "prueba" en cada petición.
 
