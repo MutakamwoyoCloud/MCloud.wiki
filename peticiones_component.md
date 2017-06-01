@@ -7,7 +7,7 @@ Este componente está formado por otros dos _NameForm_ y _Table_ que veremos má
 
 ###### Descripción de las funciones contenidas en el componente:
 
-####### constructor
+* **Constructor**
 
 ``` javascript
       constructor(props){
@@ -21,7 +21,7 @@ Este componente está formado por otros dos _NameForm_ y _Table_ que veremos má
 ```
 Crea el componente, hereda las propiedades (props) del componente desde el cual es llamado (en este caso la propiedad name que recibe desde el componente _Principal_) y define los atributos propios del componente.
 
-####### solicitaDatos
+* **solicitaDatos**
 
 ``` javaScript
      solicitaDatos(data, resource, path, myThis){
@@ -42,7 +42,7 @@ Crea el componente, hereda las propiedades (props) del componente desde el cual 
 ```
 Se encargada de realizar las peticiones (POST) para obtener los datos que el usuario ha solicitado durante su búsqueda, a continuación podremos ver como esta función será pasada al componente _NameForm_ que será el encargado de recoger dichos parámetros para poder ser procesados y enviados.
 
-###### Evento de cambio
+* **Evento de cambio**
 
 ``` javaScript
 handleChange(event){
@@ -64,7 +64,7 @@ handleChange(event){
 ``` 
 Este método es el encargado de indicar si hay datos relacionados con los parámetros de búsqueda introducidos por el usuario,diferenciando si la búsqueda se está realizando desde el módulo de _Wikipedia_ o de _Youtube_ esta función será utilizada en el componente _Table_.que hará que la tabla se muestre o no en función de si existen coincidencias entre los datos introducidos y los previamente almacenados.
 
-####### render
+* **render**
 
 ``` javaScript
  render() {
@@ -107,7 +107,8 @@ Este es el método que hace visible el componente, puede apreciarse como se llam
 
 Este componente está incluido en el anterior, más concretamente es la parte que corresponde al formulario de búsqueda de nuevas peticiones. Pasamos a analizar los métodos principales que hemos comentado en el apartado anterior.
 
-####### constructor 
+
+* **constructor** 
 ``` javaScript
       constructor(props) {
     super(props);
@@ -121,7 +122,8 @@ Este componente está incluido en el anterior, más concretamente es la parte qu
 ```
 Método que crea el componente, podremos apreciar cómo hereda las propiedades(props) del componente que lo está utilizando (en este capo _Peticiones_) entre ellos el método _solicitaDatos_ que habíamos comentado en el apartado anterior.
 
-####### handleSubmit
+
+* **handleSubmit**
 
 ```  javaScript
 handleSubmit(event) {
@@ -153,7 +155,8 @@ handleSubmit(event) {
 
 Este método se encarga de recoger los datos introducidos en el formulario y utilizando la función _solicitarDatos_ del componente _NameForm_ realiza las peticiones, se muestra un mensaje de confirmación en caso de que la petición se haya realizado con éxito o de error si por el contrario, no se ha introducido ningún criterio de búsqueda en el formulario.
 
-####### render
+
+* **render**
 ``` javaScript
    render() {
     var numAndSearch = "";
@@ -200,10 +203,12 @@ Pinta el componente teniendo en cuenta, en primer lugar que no se trate del mód
 
 
 ###### Table
+
 Este es el otro componente que se incluye en _Peticiones_. Su finalidad es mostrar la tabla con los resultados de búsquedas que ya se han realizado previamente, mostrando en cada una de las filas los distintos contenidos relacionados con la misma.
 Cuando pulsemos en alguna de ellas el sistema nos reaccionará al componente _Result_ que es encargado de mostrar el contenido.
 
-####### constructor
+
+* **constructor**
 
 ``` javaScript
     constructor(props) {
@@ -214,7 +219,8 @@ Cuando pulsemos en alguna de ellas el sistema nos reaccionará al componente _Re
 ```
 Crea el componente.
 
-####### handleSubmit
+
+* **handleSubmit**
 
 ``` javaScript
     handleSubmit(event) {
@@ -237,7 +243,7 @@ Crea el componente.
 ```
 Cuando seleccionamos una fila de la tabla, se llama a esta función que nos trae el contenido con el que esta relacionado, si todo funciona correctamente se redirige al componente _Result_ por medio del _browserHistory.push_ añadiendo el salto a esa "ruta" (componente _Result_) y pesándola la información del contenido.
 
-####### render
+* **render**
 
 ``` javaScript
     render(){
