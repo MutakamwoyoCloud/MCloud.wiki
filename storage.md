@@ -12,6 +12,7 @@ Contiene una serie de métodos que nos permiten comunicarnos con estancias mongo
 El funcionamiento del modulo de almacenamiento es bastante simple se dedica a ejecutar código sobre una suite de operaciones y llamadas que define este propio modulo para el core de MCloud:
 
 ###### Do operation
+Este método es el encargado de ejecutar operaciones y llamadas en el core de MCloud, a continuación veremos las implementaciones.
 
 ```javascript
 _Data.prototype.do = function(callback, query, data, emitter, type){
@@ -32,13 +33,13 @@ _Data.prototype.do = function(callback, query, data, emitter, type){
 }
 
 ```
-Este método es el encargado de ejecutar operaciones y llamadas en el core de MCloud, a continuación veremos las implementaciones.
+
 
 #####  Interfaces de almacenamiento
 
 **operation:**
+Namespace que almacena los métodos con acceso de escritura en el servicio de almacenamiento, en el encontramos operaciones como insertar, modificar o borrar.
 
-Namespace en el que residen los métodos con acceso de lectura a nuestro servicio de almacenamiento. Este conjunto de métodos está dedicado para servir información a la aplicación que lo requiera.
 
 Las cabeceras de las funciones de este namespace siguen siempre el mismo patrón:
 * db: La base de datos a la que apunta MCloud.
@@ -70,36 +71,32 @@ Función que dada una query, buscará el objeto que coincida y lo borrará de el
 ```javascript
     remove: function(db, query, toModify,type, emmiter){ ... }
 ```
-Namespace que almacena los métodos con acceso de escritura en el servicio de almacenamiento, en el encontramos operaciones como insertar, modificar o borrar.
+
 
 **content:**
 
+Namespace en el que residen los métodos con acceso de lectura a nuestro servicio de almacenamiento. Este conjunto de métodos está dedicado para servir información a la aplicación que lo requiera.
+
+* db: La base de datos a la que apunta MCloud.
+* query: El objeto hash que contiene las tuplas del criterio de búsqueda por el que filtraremos
+* type: El tipo de modelo con el que interactuamos.
+* emitter: Este objeto observador transpasara la información consultada al modulo principal una vez acabada la operación.
+
 ###### GetAll
+Nos devuelve todos los objetos almacenados en un modelo.
 ```javascript
-    getAll : function(db, query, data, type, emitter){
-        db.collection(type).find().forEach(function(item, err) {
-                    emitter.emit('pull', item);
-                });
-    },
+    getAll : function(db, query, data, type, emitter){ ... }
 ```
 
 ###### GetSome
+Nos devuelve un conjunto de objetos que coinciden con un criterio query.
 ```javascript
-    getSome : function(db, query, data, type, emitter){
-        var data_reg = new RegExp(".*"+data+".*", "i");
-        db.collection(type).find({ name : data_reg}).toArray(...) {
-            emitter.emit('findSomeone', results);
-        });
-    },
+    getSome : function(db, query, data, type, emitter){ ... }
 ```
 ###### Get
+Función que nos retorna un solo objeto que coincida con el criterio query.
 ```javascript
-    get : function(db, query, data, type, emitter){
-        console.log("data: "+data);
-        db.collection(type).findOne({name : data}, function(...){
-            emitter.emit('findOne', result);
-        });
-    }
+    get : function(db, query, data, type, emitter){ ... }
 ```
 
 
