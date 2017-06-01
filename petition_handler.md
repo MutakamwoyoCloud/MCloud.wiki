@@ -37,7 +37,7 @@ var PH = module.exports = function(package_size){
 
 ###### Crear Paquete
 
-Función estática de la clase que se encarga de generar un paquete con el identificador (id) de la petición pasado por parámetros y la referencia a memoria (petitions) donde se encuentren nuestras peticiones almacenadas.
+Función privada de la clase que se encarga de generar un paquete con el identificador (id) de la petición pasado por parámetros y la referencia a memoria (petitions) donde se encuentren nuestras peticiones almacenadas.
 
 En su funcionamiento:
 * Crea un evento para inyectar codigo una vez de que el paquete se haya creado:
