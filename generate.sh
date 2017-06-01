@@ -3,6 +3,7 @@
 
 pandoc -t html5 --css pandoc_github.css images_and_figures.md                                                                       \
                                         portada_memoria.md                                                                          \
+                                        autorizacion.md                                                                             \
                                         index.md                                                                                    \
                                         Agradecimientos.md                                                                          \
                                         Resumen.md Abstract.md                                                                      \
@@ -13,6 +14,7 @@ pandoc -t html5 --css pandoc_github.css images_and_figures.md                   
                                         hardware.md                                                                                 \
                                             material.md Intranet.md                                                                 \
                                         sistema.md                                                                                  \
+                                                comunicacion_zonas.md                                                               \
                                                 zona_cliente.md                                                                     \
                                                     arquitectura_cliente.md                                                         \
                                                         React-JS_2.md peticiones_component.md result.md                             \
@@ -20,7 +22,6 @@ pandoc -t html5 --css pandoc_github.css images_and_figures.md                   
                                                 zona_provider.md                                                                    \
                                                         provider_architecture.md execution_flow.md Iside.md scheduler.md            \
                                                         modulos.md wikipedia.md vademecum_medicamentos.md vademecum_medicamentos.md \
-                                                comunicacion_zonas.md                                                               \
                                                 casos_de_uso.md                                                                     \
                                         repercusiones.md discussions.md                                                             \
                                         bibliografia.md                                                                             \

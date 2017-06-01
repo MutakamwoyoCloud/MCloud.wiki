@@ -13,6 +13,7 @@
     * Material y consideraciones
     * Intranet
   * Sistema
+    * comunicación
     * zona cliente
       * Arquitectura
       * Gui
@@ -34,7 +35,6 @@
         * Modulo Vademecum medicamentos
         * Modulo Vademecum enfermedades
         * Modulo Youtube
-    * comunicacion
     * Casos de uso
 * Resultados
 * Conclusiones y Repercusiones
