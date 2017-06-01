@@ -29,7 +29,7 @@ Algunos de los aspectos principales del cliente de MCloud son:
   * En nuestros esquemas mostrados en la [figura 7] se usa el satélite como el medio de conexión de alto coste y bajo rendimiento
 
 ![image7]
-<p class="footer_image">Figura 7: Estructura cliente</p>
+<p class="footer_image">Figura 8: Estructura cliente</p>
 
 
 
