@@ -1,10 +1,10 @@
 
-## Scheduler
+#### Manejador
 
 Este componente es el manejador principal del sistema, realiza las tareas de encolado y desencolado de las peticiones de descarga sobre un array de elementos, posteriormente permite procesar estas peticiones de una en una, en este proceso, realiza una serie de comprobaciones y tratamientos sobre el path del archivo, para posteriormente pasar a descomprimir el archivo, solicitar los datos necesarios al modulo especificado en el nombre del archivo y volver a comprimir los resultados en la carpeta ../out/.
 
-### Funciones
-#### Process
+##### Funciones
+###### Process
 función mas importante del componente, esta función realiza la descompresión, tratamiento y compresión de todas las peticiones, eliminando los archivos de la carpeta `../received/` una vez han sido utilizados. Llama a un modulo distinto dependiendo del tipo de petición de información que venga marcado en el path del archivo.
 ``` python
 def process(self, p = None):
@@ -48,17 +48,17 @@ def process(self, p = None):
 ```
 <p class="footer_code">Función process</p>
 
-#### Enqueue
+###### Enqueue
 Encola la petición en el array de peticiones, si el archivo es de eliminación (remove) llama a la eliminación de archivos.
 
 **parámetros entrada**:
 
-* petition: peticion que se va a encolar en el sistema.
+* petition: petición que se va a encolar en el sistema.
 ``` python
     def enqueue(self, petition):
 ```
 
-#### Dequeue
+###### Dequeue
 Desencola la ultima petición almacenada en el array de peticiones.
 
 **parámetros salida**:
@@ -68,7 +68,7 @@ Desencola la ultima petición almacenada en el array de peticiones.
     def dequeue(self):
 ```
 
-#### Split Path
+###### Split Path
 recibe un path de petición y realiza las acciones necesarias para devolver únicamente la información importante del path de la petición.
 
 **parámetros entrada**:
@@ -82,7 +82,7 @@ recibe un path de petición y realiza las acciones necesarias para devolver úni
     def splitPath(self,petition):
 ```
 
-#### Remove files
+###### Remove files
 Elimina todos los archivos nombrados en el archivo `remove` de la carpeta `../out/` comprobando siempre que el archivo exista, por ultimo, elimina el archivo `remove` de la carpeta `../received/`.
 
 **parámetros entrada**:
@@ -92,7 +92,7 @@ Elimina todos los archivos nombrados en el archivo `remove` de la carpeta `../ou
     def remove_files(self, petition):
 ```
 
-#### Is Empty
+###### Is Empty
 devuelve True si la lista de peticiones no tiene ningún elemento.
 
 **parámetros salida**:
@@ -102,7 +102,7 @@ devuelve True si la lista de peticiones no tiene ningún elemento.
     def isEmpty(self):
 ```
 
-#### Insert Order List Petition
+###### Insert Order List Petition
 realiza una inserción en la lista de forma ordenada, esta ordenación depende del tipo de modulo al que vaya destinado, estos módulos tienen una prioridad, la Wikipedia es el modulo que mas prioridad tiene, seguido del vademécum y por ultimo el modulo youtube.
 
 **parámetros entrada**:
@@ -114,7 +114,7 @@ realiza una inserción en la lista de forma ordenada, esta ordenación depende d
     def insertOrderListPetition(self, num, petition):
 ```
 
-#### Call Thread
+###### Call Thread
 Esta función crea un thread y le manda a ejecutar un comando enviado por el parámetro popenArgs, la llamada `subprocess.call(popenArgs)` se queda bloqueada hasta que el comando ha terminado, cuando el comando ha terminado, llama al callback enviado en el parámetro `onExit`.
 
 **parámetos entrada**:
@@ -130,14 +130,14 @@ Esta función crea un thread y le manda a ejecutar un comando enviado por el par
     def callThread(self, onExit, popenArgs):
 ```
 
-#### Job
+###### Job
 Esta función define un callback a ejecutar cuando el comando se termine de ejecutar y manda crear un thread con el comando `scrapy runspider vademecum/medicamentos.py`.
 ``` python
     def job(self):
 ```
 
 
-### Fichero de eliminado (remove)
+##### Fichero de eliminado (remove)
 Este fichero es enviado desde el servidor, contiene una lista de nombres de archivos que deben ser eliminados de la carpeta `../out/`, ya que estos archivos ya se encuentran almacenados en el sistema del servidor.
 
 El formato de este archivo es:
