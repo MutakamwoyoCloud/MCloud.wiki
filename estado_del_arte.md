@@ -42,3 +42,4 @@ La energía usada por los dispositivos de los globos es impulsada a través de s
 
 Google comenzó el 17 de junio de 2013 un programa piloto en Nueva Zelanda, donde lanzaron a la estratosfera 12 globos.
 
+<div style="page-break-after: always;"></div>
