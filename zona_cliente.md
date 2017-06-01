@@ -1,4 +1,5 @@
-# Zona cliente
+
+### Zona cliente
 
 Por si no ha quedado claro al dividir nuestro sistema cloud la **zona cliente** es la parte de nuestro sistema que tiene que ser instalada en una zona sin acceso a internet, ya sea por problemas geográficos, económicos o de no tener la tecnología suficiente. La zona cliente funcionara a su vez a modo de **Intranet** proporcionando así ademas del servicio primario de la aplicación otro servicio cloud **privado** que actuara sobre esa intranet de modo que cualquiera pueda tener acceso a esos recursos.
 
@@ -27,10 +28,8 @@ Algunos de los aspectos principales del cliente de MCloud son:
   * Se crea un protocolo de comunicación MCloud alrededor de ftp
   * En nuestros esquemas mostrados en la [figura 7] se usa el satélite como el medio de conexión de alto coste y bajo rendimiento
 
-***
 ![image7]
-<p class="footer_image">Figura 8: Estructura cliente</p>
+<p class="footer_image">Figura 7: Estructura cliente</p>
 
-***
 
 
