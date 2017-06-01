@@ -1,22 +1,22 @@
 
-# Casos de uso
+## Casos de uso
 
 El modelo de casos de uso especifica la funcionalidad que el sistema debe ofrecer desde la
 perspectiva de los usuarios y cuales son las acciones que los usuarios pueden realizar con el sistema. En este sistema actualmente solo tenemos un tipo de usuario el cual utilizará la aplicación, este tipo de usuario es un usuario no registrado.
 
-## Usuario
+### Usuario
 Este perfil de usuario es que realizará las acciones principales con la aplicación, estas acciones se muestran en el siguiente modelo.
 
-### Modelo
+#### Modelo
 ![](http://i.imgur.com/CvVnuX3.png)
 
-### Ejemplo de uso
+#### Ejemplo de uso
 Cuando el usuario entra en la aplicación se encuentra con una ventana principal donde se le muestran cuales son los módulos de los cuales puede obtener información, en este momento el usuario puede seleccionar cualquiera de estos módulos simplemente haciendo click sobre los iconos representativos de cada modulo, estos iconos representativos son:
 * Wikipedia ![Wikipedia](http://i.imgur.com/0nqjneh.png)
 * YouTube ![YouTube](http://i.imgur.com/KQdeyZy.png)
 * Vademecum ![Vademecum](http://i.imgur.com/llJ40Vn.png)
 
-El usuario al seleccionar cualquiera de los modulos posibles, pasará a otra ventana donde se le mostrarán una serie de campos a rellenar, el campo principal que se muestra es un campo donde este podrá introducir unos terminos de busqueda, automáticamente, en cuanto que el usuario empiece a teclear cualquier palabra en el campo de busqueda, el sistema iniciará una busqueda de esas palabras clave sobre el sistema de almacenamiento y mostrará las coincidencias encontradas en la base de datos en relación a esas palabras, en la tabla de muestra de los resultados se le dará la posibilidad de acceder a la informacion que ya se encuentra en la base de datos.
+El usuario al seleccionar cualquiera de los módulos posibles, pasará a otra ventana donde se le mostrarán una serie de campos a rellenar, el campo principal que se muestra es un campo donde este podrá introducir unos términos de búsqueda, automáticamente, en cuanto que el usuario empiece a teclear cualquier palabra en el campo de búsqueda, el sistema iniciará una búsqueda de esas palabras clave sobre el sistema de almacenamiento y mostrará las coincidencias encontradas en la base de datos en relación a esas palabras, en la tabla de muestra de los resultados se le dará la posibilidad de acceder a la información que ya se encuentra en la base de datos.
 Si ninguno de las coincidencias encontradas coinciden con lo contenidos que el usuario quiere buscar, este puede realizar la petición de una búsqueda nueva al sistema pulsando sobre el botón con el icono ![](http://i.imgur.com/U8UgV9C.png).
 
 Si el usuario pulsa sobre el botón de nueva petición, el sistema registrará su petición y cuando llegue la hora de comunicación con el sistema de Madrid, el sistema enviará la petición empaquetada para que pueda ser procesada y descargada la información.
