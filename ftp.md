@@ -1,5 +1,5 @@
 
-##### FTP
+#### FTP
 
 Dependencia: modulo FTP.
 
@@ -16,99 +16,52 @@ var action = {
 };
 
 ```
-###### Métodos principales
-
-**make_operations**
-```javascript
-function make_operations(list){
-  console.log("estoy dentro del directorio");
-  console.dir(list);
-}
-```
-Función que se llamará una vez la petición de **entrada** ftp tenga éxito, en este caso lo único que haría es listar el contenido del sistema de ficheros de entrada de nuestro servidor ftp.
-
-**Evento ready**
-```javascript
-c.on('ready', function() {
-  c.list(function(err, list) {
-    if (err) throw err;
-    make_operations(list);
-    c.end();
-  });
-});
-}
-```
-c es el objeto sacado de la dependencia ftp donde guardamos la estancia del cliente que accede al servidor.
-Una vez que la conexión ftp se ha realizado con éxito (cliente->servidor) la librería ftp dispara un evento llamado "ready", esta es la definición de ese evento que ejecutara un callback pasado por parámetro a list(callback), ese es el motivo de que la siguiente función que llamemos sea make_operations (solo se ejecutará una vez se realize la conexión), c.list() recibe como parámetro el objeto list que contiene la lista de archivos/carpetas dentro del sistema de ficheros que se ha accedido
-
-**send_info**
-```javascript
-function send_info(){
-  var options = {
-    user:"",
-    password:""
-  };
-  c.connect(options);
-}
-```
-Esta es la función principal que enviara un objeto con los datos de conexión que requiere el servidor para conectarse tales como la password, el usuario...
 
 
-###### Implementación del protocolo de comunicaciones
+
+
+##### Implementación del protocolo de comunicaciones
 
 Las principales acciones de nuestro protocolo de comunicaciones son: push, fetch, pull, flush
 Todas ellas se encargan de hacer llegar datos al otro extremo, básicamente se conectan por ftp al directorio remoto y acceden al sistema de ficheros del proveedor para hacer comprobaciones.
 
-A continuación pasaremos a describir cada una de ellas por separado:
+En esta sección se comentara los detalles de implementación que tiene el protocolo de comunicación de Mcloud, para comprobar los detalles de diseño que tiene este protocolo visite la sección anterior comunicación dentro del apartado Sistema.
 
-* **Push**
+A continuación pasaremos a describir cada bloque de codigo por separado:
+
+###### Push
+Este bloque se dedica a iterar sobre todos los paquetes almacenados en la carpeta de push, en cada iteración y a través de un socket FTP envía la información a la zona proveedora.
 ```javascript
               case action.push:
                 fs.readdir(pushFolder, (err, files) => {
-                  if (err)
-                    console.log("provider not reached\n");
                   files.forEach(file => {
-                    console.log(file);
-                    c.put(..., function(err) {
-                      if (err) //throwable -> throw err
-                        throw err;
-                      fs.unlinkSync(pushFolder+file);
-                      c.end();
-                    });
-                  });//foreach
+                    c.put(function(err) { ... });
+                  });
                 });
               break;
 ```
 
-* **Flush**
+###### Flush
+Esta operación es la encargada de borrar los paquetes de peticiones que ya tengamos procesados por el proveedor y almacenados en nuestro modelo.
+
+Principalmente lo que hace es iterar sobre la carpeta borrando todo lo que no necesitemos.
 ``` javascript
               case action.flush:
-              console.log("flush");
                 fs.readdir(flushFolder, (err, files) => {
-                  console.log(files);
                   files.forEach(file => {
-                    console.log(file);
-                    c.put(...) {
-                      if (err) //throwable -> throw err
-                        throw err;
-                      fs.unlinkSync(flushFolder+file);
-                      c.end();
-                    });
-                  });//foreach
+                    c.put(...) { ... });
+                  });
                 });
               break;
 ```
 
-* **Pull**
+###### Pull
+La operación pull tiene el papel de descargar del proovedor los paquetes procesados necesarios, una vez recogida toda la información tenemos que decirle a nuestro modelo de datos que se ha efectuado dicha descarga.
 ``` javascript
              case  action.pull:
                   if (handler){
                       handler.emitter.on('pull', function(item){
-                        if (item.ready){
-                          var name = ...;
                           c.get(fetchFolder+name , function(err, stream) {
-                            if (err) throw err;
-                            console.log(name);
                             stream.once('close', function() { c.end(); });
                             stream.pipe(fs.createWriteStream(pullFolder+name));
                             handler.pull();
@@ -119,15 +72,14 @@ A continuación pasaremos a describir cada una de ellas por separado:
                     }
                   break;
 ```
+###### Fetch
+Este bloque de código es el encargado de consultar si esta disponible un dato para la descarga, apoyándose en el manejador que consulta el modelo, básicamente consulta en unos datos cacheados los paquetes pendientes de descarga y marca una flag cuando están preparados.
 
-* **Fetch**
+Entre otras cosas también nos sirve para mantener un orden a la hora de descargar todos los paquetes.
 ``` javascript
               case action.fetch:
                   c.list(fetchFolder, function(err, list) {
-                    console.log(list);
-                    if (err) throw err;
                       list.forEach(function(elem){
-                        console.log(elem.name.split("_")[0]);
                         if (...) {
                           handler.data.do(...)
                         }
@@ -138,4 +90,25 @@ A continuación pasaremos a describir cada una de ellas por separado:
                     c.end();
                   });
                   break;
+```
+##### Métodos principales
+
+###### make_operations
+Función que se llamará una vez la petición de **entrada** ftp tenga éxito, en este caso lo único que haría es listar el contenido del sistema de ficheros de entrada de nuestro servidor ftp.
+```javascript
+function make_operations(list){ ... }
+```
+
+
+###### Evento ready
+c es el objeto sacado de la dependencia ftp donde guardamos la estancia del cliente que accede al servidor.
+Una vez que la conexión ftp se ha realizado con éxito (cliente->servidor) la librería ftp dispara un evento llamado "ready", esta es la definición de ese evento que ejecutara un callback pasado por parámetro a list(callback), ese es el motivo de que la siguiente función que llamemos sea make_operations (solo se ejecutará una vez se realize la conexión), c.list() recibe como parámetro el objeto list que contiene la lista de archivos/carpetas dentro del sistema de ficheros que se ha accedido
+```javascript
+c.on('ready', function() { ... });
+
+```
+###### send_info
+Esta es la función principal que enviara un objeto con los datos de conexión que requiere el servidor para conectarse tales como la password, el usuario...
+```javascript
+function send_info(){ ... }
 ```
