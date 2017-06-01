@@ -54,7 +54,7 @@ function send_info(){
 Esta es la función principal que enviara un objeto con los datos de conexión que requiere el servidor para conectarse tales como la password, el usuario...
 
 
-**Implementación del protocolo de comunicaciones**
+###### Implementación del protocolo de comunicaciones
 
 Las principales acciones de nuestro protocolo de comunicaciones son: push, fetch, pull, flush
 Todas ellas se encargan de hacer llegar datos al otro extremo, básicamente se conectan por ftp al directorio remoto y acceden al sistema de ficheros del proveedor para hacer comprobaciones.
