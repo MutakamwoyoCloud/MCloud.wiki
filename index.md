@@ -2,44 +2,41 @@
 # **Índice**
 ***
 
-### [Agradecimientos](Agradecimientos)
-### [Resumen](resumen)
-### [Abstract](abstract)
-### [Motivacion e introduccion](motivacion_introduccion)
-### [Estado del arte](estado_del_arte)
-### [Descripcion](descripcion_mcloud_2)
-
-    #### [Software](software_2)
-    #### [Hardware](hardware)
-         ##### [Material y consideraciones](material)
-         ##### [Intranet](Intranet)
-    #### [Sistema](sistema)
-  * [zona cliente](zona_cliente)
-     * [Arquitectura](arquitectura_cliente)
-     * [Gui](React-JS_2)
-       * [Modulo Peticiones](peticiones_component)
-       * [Modulo Resultados](result)
-       * [Modulo Correo](correo)
-     * [Core](core_2)
-       * [Servidor web](rest_web)
-       * [Modulo principal](petition_handler)
-       * [Modulo ftp](ftp)
-       * [Modulo almacenamiento](storage)
-  * [zona proovedor](zona_provider)
-     * [Arquitectura basica](provider_architecture)
-     * [Modelo de ejecución](execution_flow)
-     * [Iside](Iside)
-     * [Manejador](scheduler)
-     * [Modulos](modulos)
-       * [Modulo Wikipedia](wikipedia)
-       * [Modulo Vademecum medicamentos](vademecum_medicamentos)
-       * [Modulo Vademecum enfermedades](vademecum_enfermedades)
-       * [Modulo Youtube](youtube)
-
-  * [comunicacion](comunicacion_zonas)
-  * [Casos de uso](casos_de_uso)
-###### [Manual de usuario](manual)
-###### [Resultados](resultados)
-###### [Conclusiones && Repercusiones](repercusiones)
-###### [Conclusion && Discussions](discussions)
-###### [Bibliografia](bibliografia)
+* Agradecimientos
+* Resumen
+* Abstract
+* Motivación e introduccion
+* Estado del arte
+* Descripcion
+  * Software
+  * Hardware
+    * Material y consideraciones
+    * Intranet
+  * Sistema
+    * zona cliente
+      * Arquitectura
+      * Gui
+        * Modulo Peticiones
+        * Modulo Resultados
+        * Modulo Correo
+      * Core
+        * Servidor web
+        * Modulo principal
+        * Modulo ftp
+        * Modulo almacenamiento
+    * zona proveedor
+      * Arquitectura básica
+      * Modelo de ejecución
+      * Iside
+      * Manejador
+      * Modulos
+        * Modulo Wikipedia
+        * Modulo Vademecum medicamentos
+        * Modulo Vademecum enfermedades
+        * Modulo Youtube
+    * comunicacion
+    * Casos de uso
+* Resultados
+* Conclusiones y Repercusiones
+* Conclusion && Discussions
+* Bibliografía
