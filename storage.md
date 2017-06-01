@@ -115,3 +115,5 @@ Namespace que almacena los métodos con acceso de escritura en el servicio de al
 ```
 
 Namespace en el que residen los métodos con acceso de lectura a nuestro servicio de almacenamiento. Este conjunto de métodos están dedicados para servir información a la aplicación que lo requiera.
+
+<div style="page-break-after: always;"></div>
