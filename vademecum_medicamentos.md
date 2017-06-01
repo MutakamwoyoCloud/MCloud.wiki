@@ -79,7 +79,7 @@ class Post(Item):
         f.close()
 ```
 
-##### librerías externas
+###### librerías externas
 
 * Scrapy
 * Goslate
