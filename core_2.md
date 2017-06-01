@@ -1,7 +1,7 @@
 
-## Core
+### Core
 
-### Estructura
+#### Estructura
 
 Gracias a nuestro ecosistema nodeJS podemos hacer un desarrollo ligero y directo con un flujo de ejecución controlado.
 
