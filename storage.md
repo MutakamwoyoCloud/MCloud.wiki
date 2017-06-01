@@ -36,7 +36,7 @@ Este método es el encargado de ejecutar operaciones y llamadas en el core de MC
 
 * **operation**
 
-**Insert**
+1. **Insert**
 ```javascript
     insert: function(db,query, toInsert, type, emitter){
         db.collection(type).insert(toInsert, function(err, res){
@@ -46,7 +46,7 @@ Este método es el encargado de ejecutar operaciones y llamadas en el core de MC
     },
 ```
 
-**InsertData**
+2. **InsertData**
 ``` javascript
     insertData: function(db,query, toInsert, type, emitter){
         db.collection(type).insert(toInsert, function(err, res){
@@ -55,7 +55,7 @@ Este método es el encargado de ejecutar operaciones y llamadas en el core de MC
     },
 ```
 
-**Update**
+3. **Update**
 ```javascript
     update: function(db, query, toModify, type, emmiter){
         console.log(query);
@@ -75,7 +75,7 @@ Este método es el encargado de ejecutar operaciones y llamadas en el core de MC
     },
 ```
 
-**Remove**
+4. **Remove**
 ```javascript
     remove: function(db, query, toModify,type, emmiter){
         console.log("remove:'"+query+"'")
@@ -86,7 +86,7 @@ Namespace que almacena los métodos con acceso de escritura en el servicio de al
 
 * **content**
 
-**GetAll**
+1. **GetAll**
 ```javascript
     getAll : function(db, query, data, type, emitter){
         db.collection(type).find().forEach(function(item, err) {
@@ -95,7 +95,7 @@ Namespace que almacena los métodos con acceso de escritura en el servicio de al
     },
 ```
 
-**GetSome**
+2. **GetSome**
 ```javascript
     getSome : function(db, query, data, type, emitter){
         var data_reg = new RegExp(".*"+data+".*", "i");
@@ -104,7 +104,7 @@ Namespace que almacena los métodos con acceso de escritura en el servicio de al
         });
     },
 ```
-**Get**
+3. **Get**
 ```javascript
     get : function(db, query, data, type, emitter){
         console.log("data: "+data);
