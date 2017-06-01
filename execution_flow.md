@@ -2,11 +2,11 @@
 #### Modelo de ejecución
 
 ![image15]
-<p class="footer_image">Figura 15: Diagrama ejecución</p>
+<p class="footer_image">Figura 18: Diagrama ejecución</p>
 
-Este esquema ([Figura 14]) muestra cual es el flujo principal de ejecución de todos los componentes del sistema Provider, muestra las llamadas que realizan estos componentes durante el procesamiento de una petición, desde que un archivo entra en la carpeta `../received/` hasta que se comprimen los archivos finales con la información descargada en la carpeta `../out/`
+Este esquema ([Figura 17]) muestra cual es el flujo principal de ejecución de todos los componentes del sistema Provider, muestra las llamadas que realizan estos componentes durante el procesamiento de una petición, desde que un archivo entra en la carpeta `../received/` hasta que se comprimen los archivos finales con la información descargada en la carpeta `../out/`
 
-La proceso de ejecución mostrado en la [Figura 14] sigue las siguientes pautas:
+La proceso de ejecución mostrado en la [Figura 17] sigue las siguientes pautas:
 
 1. El archivo entra en la carpeta de recepción y activa el proceso de encolado de la petición.
 2. El sistema de encolado elimina los archivos si es necesario e inserta la petición en orden.
