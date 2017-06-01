@@ -48,6 +48,8 @@ Las cabeceras de las funciones de este namespace siguen siempre el mismo patrón
 * type: El tipo de modelo con el que interactuamos.
 * emitter: Este objeto observador se encarga de avisar al módulo principal de que ha terminado la operación
 
+Algunas de las funciones principales de este namespace son:
+
 ###### Insert
 Esta función nos permite insertar un objeto _toInsert_ en el _type_ modelo que deseemos.
 ```javascript
@@ -82,6 +84,7 @@ Namespace en el que residen los métodos con acceso de lectura a nuestro servici
 * type: El tipo de modelo con el que interactuamos.
 * emitter: Este objeto observador transpasara la información consultada al modulo principal una vez acabada la operación.
 
+Algunas de las funciones principales de este namespace son:
 ###### GetAll
 Nos devuelve todos los objetos almacenados en un modelo.
 ```javascript
