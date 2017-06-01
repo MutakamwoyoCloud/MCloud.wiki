@@ -1,3 +1,4 @@
+
 # Introducción
 .![Mutokamwoyo](http://mutokamwoyo.org/wp-content/uploads/2014/09/mutokaMowoyo-Logo_v1-e1411895212905.png)
 
@@ -5,7 +6,7 @@
 
 La red Intranet se provisionara gracias a un sistema de Cloud Computing, con Mcloud pretendemos diseñar, implementar y desplegar ese sistema.
 
-### ¿Quiénes somos?
+## ¿Quiénes somos?
 Los estudiantes que trabajan de forma voluntaria en el proyecto «Mutoka Mwoyo Cloud son los siguientes:
 
 * Sergio Alfonso Semedi Barranco (4º de Grado en Ingeniería Informática).
