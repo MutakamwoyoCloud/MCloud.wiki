@@ -1,5 +1,5 @@
 
-#### FTP
+##### FTP
 
 Dependencia: modulo FTP.
 
@@ -16,9 +16,9 @@ var action = {
 };
 
 ```
-##### Métodos principales
+###### Métodos principales
 
-###### make_operations
+**make_operations**
 ```javascript
 function make_operations(list){
   console.log("estoy dentro del directorio");
@@ -27,7 +27,7 @@ function make_operations(list){
 ```
 Función que se llamará una vez la petición de **entrada** ftp tenga éxito, en este caso lo único que haría es listar el contenido del sistema de ficheros de entrada de nuestro servidor ftp.
 
-###### Evento ready
+**Evento ready**
 ```javascript
 c.on('ready', function() {
   c.list(function(err, list) {
@@ -41,7 +41,7 @@ c.on('ready', function() {
 c es el objeto sacado de la dependencia ftp donde guardamos la estancia del cliente que accede al servidor.
 Una vez que la conexión ftp se ha realizado con éxito (cliente->servidor) la librería ftp dispara un evento llamado "ready", esta es la definición de ese evento que ejecutara un callback pasado por parámetro a list(callback), ese es el motivo de que la siguiente función que llamemos sea make_operations (solo se ejecutará una vez se realize la conexión), c.list() recibe como parámetro el objeto list que contiene la lista de archivos/carpetas dentro del sistema de ficheros que se ha accedido
 
-###### send_info
+**send_info**
 ```javascript
 function send_info(){
   var options = {
@@ -54,7 +54,7 @@ function send_info(){
 Esta es la función principal que enviara un objeto con los datos de conexión que requiere el servidor para conectarse tales como la password, el usuario...
 
 
-###### Implementacion del protocolo de comunicaciones
+**Implementación del protocolo de comunicaciones**
 ```javascript
 c.on('ready', function() {
 
