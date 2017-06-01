@@ -14,23 +14,15 @@ Es el modulo principal del core, se encargara de manejar otros módulos al igual
 **Constructor**
 ```javascript
 var PH = module.exports = function(package_size){
-
-  this.data = new _model.Data();
-  this.emitter = new events.EventEmitter();
-
-  //console.log(_model);
-  this._qoldidx =1;
-  this._qnewidx =1;
-  this._qstorage={};
-
-  this._package_size = package_size;
-  this._petitionsObj = {};
-  this._petitionsNum = {};
-
-  this.options = {
-    gzip: true,
-    store: true // Sets the compression method to STORE.
-  };
+  Inicializadores:
+                  Modelo
+                  options
+                  _qoldidx
+                  _qnewidx 
+                  _qstorage
+                  _package_size
+                  _petitionsObj
+                  _petitionsNum 
 };
 ```
 Usado para instanciar un objeto manejador de peticiones.
