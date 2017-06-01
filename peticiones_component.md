@@ -88,7 +88,7 @@ Este es el método que hace visible el componente, puede apreciarse como se llam
 
 
 
-#### NameForm
+#### Subcomponente NameForm
 Este componente está incluido en el anterior, más concretamente es la parte que corresponde al formulario de búsqueda de nuevas peticiones. Pasamos a analizar los métodos principales que hemos comentado en el apartado anterior.
 
 #### Métodos
@@ -159,7 +159,7 @@ Pinta el componente teniendo en cuenta, en primer lugar que no se trate del mód
 
 <p class="footer_image">Figura 10: Componente peticiones</p>
 
-#### Table
+#### Subcomponente Table
 
 Este es el otro componente que se incluye en _Peticiones_. Su finalidad es mostrar la tabla con los resultados de búsquedas que ya se han realizado previamente, mostrando en cada una de las filas los distintos contenidos relacionados con la misma.
 Cuando pulsemos en alguna de ellas el sistema nos reaccionará al componente _Result_ que es encargado de mostrar el contenido.
