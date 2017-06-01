@@ -1,17 +1,15 @@
 
-## Modulo almacenamiento (Data.js)
+##### Modulo almacenamiento
 
 Dependencia: Driver mongo js
 
-localizacion: ./MCloud/src/core
+Este modulo sirve como modelo de nuestro sistema, se encarga de manejar datos y enviárselos al servicio mongodb que es en el que delegamos el almacenamiento de información.
 
-Este modulo sirve como modelo de nuestro sistema, se encarga de manejar datos y enviarselos al servicio mongodb que es en el que delegamos el almacenamiento de informacion.
+Contiene una serie de métodos que nos permiten comunicarnos con estancias mongo que pueden estar en otros servidores y discos.
 
-Contiene una serie de metodos que nos permiten comunicarnos con estancias mongo que pueden estar en otros servidores y discos.
+###### Funcionamiento
 
-### Funcionamiento
-
-El funcionamiento del modulo de almacenamiento es bastante simple se dedica a ejecutar codigo sobre una suite de operaciones y llamadas que define este propio modulo para el core de MCloud:
+El funcionamiento del modulo de almacenamiento es bastante simple se dedica a ejecutar código sobre una suite de operaciones y llamadas que define este propio modulo para el core de MCloud:
 
 ```javascript
 _Data.prototype.do = function(callback, query, data, emitter, type){
@@ -32,11 +30,11 @@ _Data.prototype.do = function(callback, query, data, emitter, type){
 }
 
 ```
-Este metodo es el encargado de ejecutar operaciones y llamadas en el core de MCloud, a continuacion veremos las implementaciones.
+Este método es el encargado de ejecutar operaciones y llamadas en el core de MCloud, a continuación veremos las implementaciones.
 
-### Interfaces de almacenamiento
+###### Interfaces de almacenamiento
 
-#### operation
+* **operation**
 ```javascript
 var operation = {
     insert: function(db,query, toInsert, type, emitter){
@@ -76,9 +74,9 @@ var operation = {
 }
 
 ```
-Namespace que almacena los metodos con acceso de escritura en el servicio de almacenamiento, en el encontramos operaciones como insertar, modificar o borrar.
+Namespace que almacena los métodos con acceso de escritura en el servicio de almacenamiento, en el encontramos operaciones como insertar, modificar o borrar.
 
-#### content
+* **content**
 ```javascript
 var content = {
 
@@ -105,4 +103,4 @@ var content = {
 
 ```
 
-Namespace en el que residen los metodos con acceso de lectura a nuestro servicio de almacenamiento. Este conjunto de metodos estan dedicados para servir informacion a la aplicacion que lo requiera.
+Namespace en el que residen los métodos con acceso de lectura a nuestro servicio de almacenamiento. Este conjunto de métodos están dedicados para servir información a la aplicación que lo requiera.
