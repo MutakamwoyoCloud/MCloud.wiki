@@ -104,7 +104,7 @@ self.data.do(...);
 ```
 Función estática de la clase que se encarga de generar un paquete con el identificador (id) de la petición pasado por parámetros y la referencia a memoria (petitions) donde se encuentren nuestras peticiones almacenadas.
 
-**Recepción de paquete"
+**Recepción de paquete**
 ```javascript
 function receive_package(self){
   var pull_folder = pullFolder;
