@@ -1,5 +1,5 @@
 
-##### Modulo almacenamiento
+#### Modulo almacenamiento
 
 Dependencia: Driver mongo js
 
@@ -7,9 +7,11 @@ Este modulo sirve como modelo de nuestro sistema, se encarga de manejar datos y 
 
 Contiene una serie de métodos que nos permiten comunicarnos con estancias mongo que pueden estar en otros servidores y discos.
 
-###### Funcionamiento
+##### Funcionamiento
 
 El funcionamiento del modulo de almacenamiento es bastante simple se dedica a ejecutar código sobre una suite de operaciones y llamadas que define este propio modulo para el core de MCloud:
+
+###### Do operation
 
 ```javascript
 _Data.prototype.do = function(callback, query, data, emitter, type){
@@ -32,61 +34,47 @@ _Data.prototype.do = function(callback, query, data, emitter, type){
 ```
 Este método es el encargado de ejecutar operaciones y llamadas en el core de MCloud, a continuación veremos las implementaciones.
 
-###### Interfaces de almacenamiento
+#####  Interfaces de almacenamiento
 
-* **operation**
+**operation:**
 
-1. **Insert**
+Namespace en el que residen los métodos con acceso de lectura a nuestro servicio de almacenamiento. Este conjunto de métodos está dedicado para servir información a la aplicación que lo requiera.
+
+Las cabeceras de las funciones de este namespace siguen siempre el mismo patrón:
+* db: La base de datos a la que apunta MCloud.
+* query: El objeto hash que contiene las tuplas del criterio de búsqueda
+* [data]: Dependiendo de lo que haga la función especifica, contiene el objeto de datos con el que se va a realizar la operación
+* type: El tipo de modelo con el que interactuamos.
+* emitter: Este objeto observador se encarga de avisar al módulo principal de que ha terminado la operación
+
+###### Insert
+Esta función nos permite insertar un objeto _toInsert_ en el _type_ modelo que deseemos.
 ```javascript
-    insert: function(db,query, toInsert, type, emitter){
-        db.collection(type).insert(toInsert, function(err, res){
-            emitter.emit('newPackage', res.ops[0]._id);
-
-        });
-    },
+    insert: function(db,query, toInsert, type, emitter){ ... }
 ```
 
-2. **InsertData**
+######  InsertData
+Función homologa a insert con la diferencia de que nos permite insertar un conjunto de objetos.
+
 ``` javascript
-    insertData: function(db,query, toInsert, type, emitter){
-        db.collection(type).insert(toInsert, function(err, res){
-            emitter.emit('pulled');
-        });
-    },
+    insertData: function(db,query, toInsert, type, emitter){},
 ```
 
-3. **Update**
+###### Update
+Este método toma por parametro un objeto quera y otro toModify, modificar en el modelo de un tipo los objetos que coincidan con el parametro query y remplazará lo que dicte toModify.
 ```javascript
-    update: function(db, query, toModify, type, emmiter){
-        console.log(query);
-        db.collection(type).findAndModify(
-            query, // query
-            [['_id','asc']],  // sort order
-            {$set: toModify}, 
-            {}, // options
-            function(err, object) {
-
-                if (err){
-                    console.warn(err.message); 
-                }else{
-                    console.dir(object);
-                }
-        });
-    },
+    update: function(db, query, toModify, type, emmiter){ ... }
 ```
-
-4. **Remove**
+###### Remove
+Función que dada una query, buscará el objeto que coincida y lo borrará de el modelo.
 ```javascript
-    remove: function(db, query, toModify,type, emmiter){
-        console.log("remove:'"+query+"'")
-        db.collection(type).deleteOne({ "_id" : new mongodb.ObjectID(query) });
-    }
+    remove: function(db, query, toModify,type, emmiter){ ... }
 ```
 Namespace que almacena los métodos con acceso de escritura en el servicio de almacenamiento, en el encontramos operaciones como insertar, modificar o borrar.
 
-* **content**
+**content:**
 
-1. **GetAll**
+###### GetAll
 ```javascript
     getAll : function(db, query, data, type, emitter){
         db.collection(type).find().forEach(function(item, err) {
@@ -95,7 +83,7 @@ Namespace que almacena los métodos con acceso de escritura en el servicio de al
     },
 ```
 
-2. **GetSome**
+###### GetSome
 ```javascript
     getSome : function(db, query, data, type, emitter){
         var data_reg = new RegExp(".*"+data+".*", "i");
@@ -104,7 +92,7 @@ Namespace que almacena los métodos con acceso de escritura en el servicio de al
         });
     },
 ```
-3. **Get**
+###### Get
 ```javascript
     get : function(db, query, data, type, emitter){
         console.log("data: "+data);
@@ -114,6 +102,6 @@ Namespace que almacena los métodos con acceso de escritura en el servicio de al
     }
 ```
 
-Namespace en el que residen los métodos con acceso de lectura a nuestro servicio de almacenamiento. Este conjunto de métodos están dedicados para servir información a la aplicación que lo requiera.
+
 
 <div style="page-break-after: always;"></div>
