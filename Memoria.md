@@ -16,6 +16,7 @@ LA ESTRUCTURA DE HEADERS DE LA MEMORIA SE PUEDE VER EN EL SIGUIENTE LINK:
   * [Material y consideraciones](material)
   * [Intranet](Intranet)
 * [Sistema](sistema)
+  * [comunicacion](comunicacion_zonas)
   * [zona cliente](zona_cliente)
      * [Arquitectura](arquitectura_cliente)
      * [Gui](React-JS_2)
@@ -37,8 +38,6 @@ LA ESTRUCTURA DE HEADERS DE LA MEMORIA SE PUEDE VER EN EL SIGUIENTE LINK:
        * [Modulo Vademecum medicamentos](vademecum_medicamentos)
        * [Modulo Vademecum enfermedades](vademecum_enfermedades)
        * [Modulo Youtube](youtube)
-
-  * [comunicacion](comunicacion_zonas)
   * [Casos de uso](casos_de_uso)
 * [Manual de usuario](manual)
 ###### [Resultados](resultados)
