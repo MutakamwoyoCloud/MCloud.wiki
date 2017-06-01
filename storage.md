@@ -38,6 +38,7 @@ _Data.prototype.do = function(callback, query, data, emitter, type){
 #####  Interfaces de almacenamiento
 
 **operation:**
+
 Namespace que almacena los métodos con acceso de escritura en el servicio de almacenamiento, en el encontramos operaciones como insertar, modificar o borrar.
 
 
