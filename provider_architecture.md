@@ -1,10 +1,10 @@
 
 #### Arquitectura
 
-Como podemos ver en la [Figura 13] todo el sistema proveedor esta compuesto por una serie de componentes los cuales realizan una función específica y se comunican entre ellos de la forma mostrada. Mas adelante detallaremos cada uno de los componentes que encontraremos en el sistema proveedor.
+Como podemos ver en la [Figura 16] todo el sistema proveedor esta compuesto por una serie de componentes los cuales realizan una función específica y se comunican entre ellos de la forma mostrada. Mas adelante detallaremos cada uno de los componentes que encontraremos en el sistema proveedor.
 
 ![image13](DocsMCloud/images/inet_side%20(1).png)
-<p class="footer_image">Figura 13: Arquitectura sistema proveedor</p>
+<p class="footer_image">Figura 16: Arquitectura sistema proveedor</p>
 
 ##### Componentes
 ###### iside
@@ -26,6 +26,6 @@ El modulo Youtube realiza una búsqueda a través de unas palabras clave, poster
 Todos estos componentes están almacenados en el sistema proveedor con la siguiente estructura:
 
 ![image14]
-<p class="footer_image">Figura 14: Directorio sistema proveedor</p>
+<p class="footer_image">Figura 17: Directorio sistema proveedor</p>
 
-Esta estructura mostrada en la [Figura 14] tiene en su raíz los archivos y módulos principales que realizan la mayor parte de las tareas del sistema, por otro lado, se encuentran las carpetas de utilidades del sistema (`utils/`), la carpeta de almacenamiento temporáneo de los videos que descargará el modulo de youtube (`youtube/`) y como ultima carpeta se encuentra la carpeta del vademécum que ,como se comentará mas adelante, es un módulo con un comportamiento diferente (`vademecum/`).
+Esta estructura mostrada en la [Figura 17] tiene en su raíz los archivos y módulos principales que realizan la mayor parte de las tareas del sistema, por otro lado, se encuentran las carpetas de utilidades del sistema (`utils/`), la carpeta de almacenamiento temporáneo de los videos que descargará el modulo de youtube (`youtube/`) y como ultima carpeta se encuentra la carpeta del vademécum que ,como se comentará mas adelante, es un módulo con un comportamiento diferente (`vademecum/`).
