@@ -7,8 +7,11 @@ El módulo consta de una función principal llamada enfermedades, que se encarga
 
 ###### Funciones auxiliares
 
-getLetter(): Función que obtiene la letra correspondiente del archivo config.txt, y actualiza ese valor para la siguiente ejecución.
-htmlToFile(entradas): Función que recibe las diferentes paginas de las que obtener la información de las enfermedades, pasa esa información a JSON y la escribe en su archivo correspondiente.
+  getLetter(): Función que obtiene la letra correspondiente del archivo config.txt, y actualiza ese valor para 
+  la siguiente ejecución.
+
+  htmlToFile(entradas): Función que recibe las diferentes paginas de las que obtener la información de las 
+  enfermedades, pasa esa información a JSON y la escribe en su archivo correspondiente.
 
 ```python
 import goslate
