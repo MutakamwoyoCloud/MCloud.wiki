@@ -192,6 +192,14 @@ img {
   margin: 0 auto;
   max-width: 70%; }
 
+img.caso_de_uso_modelo {
+  max-width: 100%; }
+
+img.caso_de_uso {
+  display: initial;
+  margin: auto;
+  max-width: 100%; }
+
 span.frame {
   display: block;
   overflow: hidden; }
@@ -294,6 +302,9 @@ pre code {
   page-break-after: always;
 }
 
+p.num_pag{
+  float: right;
+}
 pre {
   background-color: #f8f8f8;
   border: 1px solid #cccccc;
