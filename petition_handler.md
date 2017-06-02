@@ -40,6 +40,7 @@ var PH = module.exports = function(package_size){
 Función privada de la clase que se encarga de generar un paquete con el identificador (id) de la petición pasado por parámetros y la referencia a memoria (petitions) donde se encuentren nuestras peticiones almacenadas.
 
 En su funcionamiento:
+
 * Crea un evento para inyectar codigo una vez de que el paquete se haya creado:
    * comprueba posibles errores
    * crea un stream de escritura en el que escribirá dentro de los binarios
@@ -82,6 +83,7 @@ self.data.do();
 Función privada de la clase que se encarga de descomprimir todo lo que se encuentre en la ./pull/ y almacenar todos los json resultantes con los datos en la base de datos. Elimina todos los archivos descargados y descomprimidos cuando estos se han guardado en la base de datos.
 
 En su funcionamiento:
+
 * Compramos el sistema de ficheros (carpeta pull)
 * Iteramos sobre los paquetes que encontremos dentro:
   * Descomprimíos cada paquete
