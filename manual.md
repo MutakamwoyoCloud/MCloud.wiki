@@ -44,7 +44,10 @@ Instalar o tener pre-instalados los siguientes paquetes:
 Lo utilizaremos tanto para realizar la conexion y la transmision de datos entre las maquinas del Congo y Madrid a traves del satelite.
 
 #### [ReactJS](https://facebook.github.io/react/) **Version 15.3.**
-Lo utilizaremos como libreria para crear el frontend en las maquina del congo y en la maquina de Madrid.
+Lo utilizaremos como libreria para crear el frontend en las maquina del congo y en la maquina de Madrid, ademas para la construccion de la GUI hemos usado create-react-app para no tener que preocuparnos por la setup inicial
+```
+$ npm install -g create-react-app
+```
 
 
  **_Consideraciones:_**
