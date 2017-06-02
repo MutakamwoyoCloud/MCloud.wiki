@@ -5,7 +5,7 @@ Dependencias:
 * ExpressJS
 * fs de node
 
-Clase principal del backend de la aplicación, en ella se encuentra el punto de entrada del motor node, y manejaremos todo lo relacionado a la infraestructura web, ayudándonos para ello de la librería Express.
+Clase principal del back-end de la aplicación, en ella se encuentra el punto de entrada del motor node, y manejaremos todo lo relacionado con la infraestructura web, ayudándonos para ello de la librería _Express_.
 
 Es responsable de la creación de los demás módulos, pero sobre todo el módulo principal (petitionhandler.js) antes de ponerse a la escucha de peticiones, para ello realiza una carga del código de los demás basándose en un archivo de configuración que se utiliza para parametrizar la parte cliente en función de sus necesidades:
 
@@ -32,11 +32,11 @@ if (process.env.NODE_ENV === 'production') {
 }
 ```
 
-Express nos permite con sus métodos manejar un servidor que responda a peticiones web, en MCloud hemos creado una interfaz minimalista que reciba las peticiones de la parte GUI e interactúe con el corem a continuación exponemos un ejemplo de uso que describe a grandes rasgos la manera que tenemos de responder las peticiones por parte del cliente.
+_Express_ nos permite con sus métodos, manejar un servidor que responda a peticiones web, en MCloud hemos creado una interfaz minimalista que reciba las peticiones de la parte _GUI_ e interactúe con el _core_. A continuación exponemos un ejemplo de uso que describe a grandes rasgos la manera que tenemos de responder las peticiones por parte del cliente.
 
 ###### Ejemplo de uso
 
-En server.js podemos escribir todo lo relacionado con la API web de una forma sencilla, una forma de hacer que nuestra aplicación respondiera a la petición get de nuestra aplicacion en la ruta /api seria:
+En server.js podemos escribir todo lo relacionado con la web API de una forma sencilla, una forma de hacer que nuestra aplicación respondiera a la petición get de nuestra aplicacion en la ruta /api sería:
 
 
 ```javascript
@@ -49,7 +49,7 @@ app.get('/api', (req, res) => {
 });
 
 ```
-**req** es un objeto que contiene información sobre las peticiones HTTP generadas en ese evento, **res** Es el objeto que vas a construir en respuesta a esa petición.
+**req** es un objeto que contiene información sobre las peticiones HTTP generadas en ese evento, **res**. Es el objeto que se va a construir en respuesta a esa petición.
 
 
 A continuación, vamos a enumerar los distintos puntos que tiene el servidor para contestar a las peticiones: 
