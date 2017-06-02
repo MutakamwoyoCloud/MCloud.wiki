@@ -1,5 +1,5 @@
 
- ## Desarrollador
+ ## Manual de usuario
 
  ### Tecnologías base del servicio.
 
