@@ -1,7 +1,40 @@
 
  ## Manual de usuario
 
- ### Tecnologías base del servicio.
+ ### Requerimientos
+
+ #### Zona proveedor
+
+ * Minimo
+    * Maquina con Linux como sistema operativo
+       * Servicio FTP 
+       * Python 2.7.8
+       * Pip
+    * Conexion a internet estable
+    * Direccion ip publica estatica
+
+ * Recomendado
+    * Ubuntu 16.04 Virtualizado
+    * Conexion Fibra optica
+      * Velocidad simetrica de mas de 10 mb/s
+
+#### Zona Cliente
+  * Minimo
+    * Maquina con Windows o Linux
+       * Acceso a la red de alto coste
+       * Acceso a la red bajo coste
+       * Espacio de disco (el que desee segun necesidades)
+       * Node y npm instalados
+
+  * Recomendado
+    * Ubuntu 14.04
+       * 2 o mas tarjetas de red
+       * Disco duro por cada modulo
+       * Ancho de banda de la LAN alto (almacenamiento de archivos)
+       
+
+
+ #### Instalando en la zona cliente
 
  #### [NodeJs](https://nodejs.org/es/) **Version 7.0**
 Lo utilizaremos tanto para realizar la conexion y la transmision de datos entre las maquinas del Congo y Madrid a traves del satelite.
