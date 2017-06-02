@@ -30,7 +30,7 @@ A la hora de construir cada uno de los servidores utilizaremos 4 Odroid-XU4 por 
 
 
 Distinguimos dos etapas para la implementación _Hardware_:
-1. **Implantación en el cibercafé**: Modelo básico de componentes mostrados en la [Figura 1] con un solo puesto montado en el cibercafé con todos los servicios disponibles, sin utilizar repetidores ni estar conectado a otro lugar.
+1. **Implantación en el cibercafé**: Modelo básico de componentes mostrados en la [Figura 1] con un sólo puesto montado en el cibercafé con todos los servicios disponibles, sin utilizar repetidores ni estar conectado a otro lugar.
 
 ![image1]
 <p class="footer_image">Figura 2: Presupuesto cibercafé</p>
