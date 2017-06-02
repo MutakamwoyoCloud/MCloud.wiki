@@ -5,19 +5,19 @@ Dependencias:
 * modulo Archiver.
 * fs de node
 
-Clase de la parte backend de la aplicación que se encargará de manejar las peticiones que se van a enviar al otro extremo y comprimirlas en paquetes.
+Clase de la parte back-end de la aplicación que se encargará de manejar las peticiones que se van a enviar al otro extremo y comprimirlas en paquetes.
 
-Es el modulo principal del core, se encargara de manejar otros módulos al igual de atender a las peticiones que le pase nuestro servidor.
+Es el módulo principal del core, se encargará de manejar otros módulos al igual de atender a las peticiones que le pase nuestro servidor.
 
 **Constructor**
 
 Usado para instanciar un objeto manejador de peticiones.
-El parámetro package_size sirve para determinar el tamaño que va a tener en peticiones cada paquete comprimido.
+El parámetro _package_size_ sirve para determinar el tamaño que va a tener en peticiones cada paquete comprimido.
 packa_size = 3 significa que cada paquete va a tener 3 peticiones.
 
-qoldix y qnewidx son indices que nos sirven para saber el estado o el número de elementos de nuestra cola, qstorage será la memoria que guarde las preparadas en la cola preparadas para ser encoladas mientras que _petitions se encargará de tener guardadas en memoria las peticiones hasta que se alcance el número de paquetes deseado.
+_qoldix_ y _qnewidx_ son índices que nos sirven para saber el estado o el número de elementos de nuestra cola, _qstorage_ será la memoria que guarde las que ya están listas en la cola preparadas mientras que _petitions_ se encargará de tener guardadas en memoria las peticiones hasta que se alcance el número de paquetes deseado.
 
-La relación del modulo principal con el modulo de almacenamiento es 1:1 por lo tanto sera también el encargado de crearlo y su control.
+La relación del módulo principal con el módulo de almacenamiento es 1:1 por lo tanto sera también el encargado de crearlo y su control.
 
 ```javascript
 var PH = module.exports = function(package_size){
@@ -33,7 +33,7 @@ var PH = module.exports = function(package_size){
 };
 ```
 
-##### Mecanica Principal del modulo
+##### Mecanica Principal del módulo
 
 ###### Crear Paquete
 
@@ -42,11 +42,11 @@ Función privada de la clase que se encarga de generar un paquete con el identif
 En su funcionamiento:
 
 * Crea un evento para inyectar codigo una vez de que el paquete se haya creado:
-   * comprueba posibles errores
-   * crea un stream de escritura en el que escribirá dentro de los binarios
-   * Cerramos el stream
-   * Juntamos todas las peticiones para la compresión
-* Insertamos en la colección fetch del modelo de datos nuestro package id 
+   * Comprueba posibles errores.
+   * Crea un stream de escritura en el que escribirá dentro de los binarios.
+   * Cerramos el stream.
+   * Juntamos todas las peticiones para la compresión.
+* Insertamos en la colección fetch del modelo de datos nuestro package id. 
 
 ```javascript
 //this function create a package and enqueue
@@ -80,16 +80,18 @@ self.data.do();
 
 ###### Recepción de paquete
 
-Función privada de la clase que se encarga de descomprimir todo lo que se encuentre en la ./pull/ y almacenar todos los json resultantes con los datos en la base de datos. Elimina todos los archivos descargados y descomprimidos cuando estos se han guardado en la base de datos.
+Función privada de la clase que se encarga de descomprimir todo lo que se encuentre en la ./pull/ y almacenar todos los _JSON_ resultantes con los datos en la base de datos. Elimina todos los archivos descargados y descomprimidos cuando estos se han guardado en la base de datos.
 
 En su funcionamiento:
 
-* Compramos el sistema de ficheros (carpeta pull)
+* Compramos el sistema de ficheros (carpeta pull).
 * Iteramos sobre los paquetes que encontremos dentro:
-  * Descomprimíos cada paquete
+  * Descomprimíos cada paquete.
   * Leemos el contenido de cada paquete:
-     * Según cada tipo de peticiones procesamos la información y la metemos al modelo
-  * Creamos un observador que se encarga de meter los ids tratados en una lista (remove) para poder realizar la operación flush una vez acabado el proceso.
+     * Según cada tipo de peticiones procesamos la información y la metemos al modelo.
+  * Creamos un observador que se encarga de meter los ids tratados en una lista (remove) para poder realizar la operación 
+    flush una vez acabado el proceso.
+
 ```javascript
 function receive_package(self){
   //we check in pull folder if we have receive_packages to process
@@ -117,7 +119,7 @@ function receive_package(self){
 
 ###### Añadir petición
 
-Esta función se encarga de almacenar una petición en memoria (data) y de crear un paquete en caso de que se haya alcanzado package_size, el paquete se encolara para respetar su orden y su tipo ya que al ser MCloud un sistema modular de conocimientos podremos tener distintos tipos de peticiones.
+Esta función se encarga de almacenar una petición en memoria (data) y de crear un paquete en caso de que se haya alcanzado _package_size_, el paquete se encolará para respetar su orden y su tipo ya que al ser MCloud un sistema modular de conocimientos podremos tener distintos tipos de peticiones.
 
 ```javascript
 PH.prototype.add_petition= function(data){ ... };
@@ -128,7 +130,7 @@ PH.prototype.add_petition= function(data){ ... };
 
 Conjunto privado de objetos y funciones de nuestro moduló principal, se encarga de planificar el horario de comunicación con el otro extremo del sistema y programar trabajos.
 Puede almacenar objetos time que sirven entre otras cosas para indicar tiempos de activación del sistema o de desactivación.
-La función de scheduleJob es un bloque en el que podemos escribir codigo que se ejecutara cuando llegue la hora y minutos indicados por el objeto time.
+La función de _scheduleJob_ es un bloque en el que podemos escribir código que se ejecutará cuando llegue la hora y minutos indicados por el objeto time.
 
 En MCloud gracias a esta interfaz podemos programar que se ejecuten operaciones de tipo push flush o pull a determinadas horas del día, ya que lo único que habría que hacer es llamar a las funciones que activan el módulo FTP.
 ```javascript
@@ -139,7 +141,7 @@ object time
 schedule.scheduleJob(time, function(){ ... });
 ```
 ###### search
-Función al que pasados un dato a buscar comprueba en el modelo de datos su existencia y la retorna en caso de éxito.
+Función a la cual pasamos un dato a buscar, comprueba en el modelo de datos su existencia y la retorna en caso de éxito.
 Nos da la opción de pasar un callback para ejecutar codigo junto con la búsqueda.
 Podemos interactuar con un conjunto de resultados.
 javascript
@@ -147,14 +149,14 @@ javascript
 PH.prototype.search= function(callback, data, type){ ... }
 ```
 ###### reset
-Funcion que se dedica a resetear la cola de peticiones dado un tipo.
+Función que se dedica a resetear la cola de peticiones dado un tipo.
 javascript
 ```
 PH.prototype.reset = function(type){ ... }
 ```
 
 ###### searchOne
-Función al que pasados un dato a buscar comprueba en el modelo de datos su existencia y la retorna en caso de éxito.
+Función que recibe un dato a buscar, comprueba en el modelo de datos su existencia y la retorna en caso de éxito.
 Nos da la opción de pasar un callback para ejecutar codigo junto con la búsqueda.
 A diferencia de search en esta función podemos interactuar solo sobre 1 elemento y no un conjunto.
 javascript
@@ -164,7 +166,7 @@ PH.prototype.searchOne= function(callback, data, type){ ... }
 ##### Funciones relacionadas a la cola de peticiones
 ###### Size 
 
-Nos devuelve el numero de elementos.
+Nos devuelve el número de elementos.
 
 ```javascript
 PH.prototype.size = function(){ ... };
@@ -180,7 +182,7 @@ PH.prototype.enqueue = function(data) { ... };
 
 ###### dequeue 
 
-Quita un elemento de la cola y lo devuelve
+Quita un elemento de la cola y lo devuelve.
 
 ```javascript
 PH.prototype.dequeue = function(){ };
