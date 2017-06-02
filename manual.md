@@ -3,7 +3,7 @@
 
  ### Requerimientos
 
- #### Zona proveedor
+Zona proveedor:
 
  * Minimo
     * Maquina con Linux como sistema operativo
@@ -18,7 +18,7 @@
     * Conexion Fibra optica
       * Velocidad simetrica de mas de 10 mb/s
 
-#### Zona Cliente
+Zona Cliente:
   * Minimo
     * Maquina con Windows o Linux
        * Acceso a la red de alto coste
@@ -38,10 +38,14 @@
  
 Instalar o tener pre-instalados los siguientes paquetes:
 
-* Lo primero, un sistema de gestión de paquetes, en este caso hemos instalado [_npm_](https://www.npmjs.com/), este gestionador de paquetes nos permitirá instalar librerias externas de js.
 
-#### [NodeJs](https://nodejs.org/es/) **Version 7.0**
+#### Npm y [NodeJs](https://nodejs.org/es/) **Version 7.0**
 Lo utilizaremos tanto para realizar la conexion y la transmision de datos entre las maquinas del Congo y Madrid a traves del satelite.
+
+```
+$ sudo apt-get install npm
+$ sudo apt-get install node
+```
 
 #### [ReactJS](https://facebook.github.io/react/) **Version 15.3.**
 Lo utilizaremos como libreria para crear el frontend en las maquina del congo y en la maquina de Madrid, ademas para la construccion de la GUI hemos usado create-react-app para no tener que preocuparnos por la setup inicial
