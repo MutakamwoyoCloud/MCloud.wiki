@@ -28,3 +28,6 @@ def enfermedades():
     entradas = ref.find_all('a')
     htmlToFile(entradas)
 ``` 
+
+###### Librerías externas
+* Goslate
