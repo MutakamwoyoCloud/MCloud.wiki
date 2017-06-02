@@ -2,7 +2,7 @@
 
 ### Comunicación
 
-#### Abstraccion de FTP
+#### Abstracción de FTP
 ![](http://asir.maristak.com/wp-content/uploads/2016/12/unnamed.png)
 
 Ninguna de las dos zonas serviría para nada si no diseñamos un protocolo de comunicación para poder mantener el flujo de funcionamiento de MCloud.
