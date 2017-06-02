@@ -35,11 +35,17 @@
 
 
  #### Instalando en la zona cliente
+ 
+Instalar o tener pre-instalados los siguientes paquetes:
 
- #### [NodeJs](https://nodejs.org/es/) **Version 7.0**
+* Lo primero, un sistema de gestión de paquetes, en este caso hemos instalado [_npm_](https://www.npmjs.com/), este gestionador de paquetes nos permitirá instalar librerias externas de js.
+
+#### [NodeJs](https://nodejs.org/es/) **Version 7.0**
 Lo utilizaremos tanto para realizar la conexion y la transmision de datos entre las maquinas del Congo y Madrid a traves del satelite.
+
 #### [ReactJS](https://facebook.github.io/react/) **Version 15.3.**
 Lo utilizaremos como libreria para crear el frontend en las maquina del congo y en la maquina de Madrid.
+
 
  **_Consideraciones:_**
 _Todas las librerias que utilizemos, deberan ser instaladas y compiladas en el sistema, de tal forma que no necesiten conexion a internet para funcionar._
