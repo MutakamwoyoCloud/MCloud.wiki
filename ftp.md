@@ -1,9 +1,9 @@
 
-#### FTP
+#### 3.3.2.3.3.Módulo ftp
 
 Dependencia: modulo FTP.
 
-Funcionalidad de la parte backend del servidor (node) que se encargará de la parte cliente-servidor relativa al protocolo de comunicaciones necesario para enviar los paquetes con peticiones.
+Funcionalidad de la parte back-end del servidor (node) que se encargará de la parte cliente-servidor relativa al protocolo de comunicaciones necesario para enviar los paquetes con peticiones.
 
 Es el responsable de la implementación de las distintas funcionalidades de nuestro protocolo de comunicacones sobre ftp:
 ```javascript
@@ -20,14 +20,14 @@ var action = {
 
 
 
-##### Implementación del protocolo de comunicaciones
+##### Implementación del protocolo de comunicaciones.
 
-Las principales acciones de nuestro protocolo de comunicaciones son: push, fetch, pull, flush
+Las principales acciones de nuestro protocolo de comunicaciones son: push, fetch, pull, flush.
 Todas ellas se encargan de hacer llegar datos al otro extremo, básicamente se conectan por ftp al directorio remoto y acceden al sistema de ficheros del proveedor para hacer comprobaciones.
 
-En esta sección se comentara los detalles de implementación que tiene el protocolo de comunicación de Mcloud, para comprobar los detalles de diseño que tiene este protocolo visite la sección anterior comunicación dentro del apartado Sistema.
+En esta sección se comentara los detalles de implementación que tiene el protocolo de comunicación de Mcloud, los detalles de diseño que tiene este protocolo se detallaron en la seccion 3.3.1 Comunicación.
 
-A continuación pasaremos a describir cada bloque de codigo por separado:
+A continuación pasaremos a describir cada bloque de código por separado:
 
 ###### Push
 Este bloque se dedica a iterar sobre todos los paquetes almacenados en la carpeta de push, en cada iteración y a través de un socket FTP envía la información a la zona proveedora.
@@ -108,7 +108,7 @@ c.on('ready', function() { ... });
 
 ```
 ###### send_info
-Esta es la función principal que enviara un objeto con los datos de conexión que requiere el servidor para conectarse tales como la password, el usuario...
+Esta es la función principal que enviará un objeto con los datos de conexión que requiere el servidor para conectarse tales como la password, el usuario...
 ```javascript
 function send_info(){ ... }
 ```
