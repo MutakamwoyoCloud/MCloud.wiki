@@ -1,23 +1,23 @@
 
-#### GUI
+#### 3.3.2.2 GUI
 
-##### Funcionamiento basico
+##### Funcionamiento básico
 
-El frontend de una aplicación suele ser muy característico, en nuestro caso hemos tenido que usar alguna librería extener que se encargue del análisis de código para poder hacer todo correctamente.
+El front-end de una aplicación suele ser muy característico, en nuestro caso hemos tenido que usar alguna librería externa que se encargue del análisis de código para poder hacer todo correctamente.
 
 Para poder gestionar el enrutado de paquetes, hemos decidido instalar [_Browserify_](http://browserify.org/), este paquete nos permite realizar _require_ de cualquier modulo que tengamos instalado de forma rápida.
 ```javascript
     var [nombre] = require('nombreModulo');
     var [nombreComponente] = require('[nombreModulo]').[componente];
 ```
-* Por último, como compilador, es necesario instalar [_Babel_](http://babeljs.io/), como hemos mencionado anteriormente necesitamos traducir el código JSX a JavaScript para que pueda ser interpretado por el navegador.
+* Por último, como compilador, es necesario instalar [_Babel_](http://babeljs.io/), como se mencionó en la _sección 3.1_ más concretamente en el apartado de _ReactJS_ necesitamos traducir el código JSX a JavaScript para que pueda ser interpretado por el navegador.
 
 
 ##### Estructura de la aplicación.
 
 La aplicación corre sobre el puerto 3000, React se encarga de dejarnos una arquitectura que nos permite definir módulos visuales para poder representar la interfaz de la aplicación.
 
-Su desarrollo es imprescindible ya que es la manera que tiene el usuario de mandar instrucciones al core de MCloud como podemos ver en el diagrama que se nos muestra en la [figura 10], tiene un diseño muy básico que satisfaga a pantallas de baja resolución.
+Su desarrollo es imprescindible ya que es la manera que tiene el usuario de mandar instrucciones al core de MCloud, como podemos ver en el diagrama que se nos muestra en la [figura 10], hemos escogido un diseño muy básico que satisfaga a pantallas de baja resolución.
 
 ![image9]
 <p class="footer_image">Figura 10: Estructura Zona cliente</p>
