@@ -5,34 +5,27 @@
 
 Zona proveedor:
 
- * Minimo
+ * Mínimo
     * Maquina con Linux como sistema operativo
        * Servicio FTP 
        * Python 2.7.8
        * Pip
-    * Conexion a internet estable
-    * Direccion ip publica estatica
+    * Conexión a internet estable
+    * Direccion ip publica estática
 
  * Recomendado
     * Ubuntu 16.04 Virtualizado
-    * Conexion Fibra optica
-      * Velocidad simetrica de mas de 10 mb/s
+    * Conexión Fibra óptica
+      * Velocidad simétrica de más de 10 mb/s
 
 Zona Cliente:
 
-  * Minimo
+  * Mínimo
     * Maquina con Windows o Linux
        * Acceso a la red de alto coste
        * Acceso a la red bajo coste
-       * Espacio de disco (el que desee segun necesidades)
+       * Espacio de disco (el que desee según necesidades)
        * Node y npm instalados
-
-  * Recomendado
-    * Ubuntu 14.04
-       * 2 o mas tarjetas de red
-       * Disco duro por cada modulo
-       * Ancho de banda de la LAN alto (almacenamiento de archivos)
-       
 
 <div style="page-break-after: always;"></div>
 
@@ -44,10 +37,10 @@ Instalar o tener pre-instalados los siguientes paquetes:
 
 
 
-##### [Npm](https://www.npmjs.com/) y [NodeJs](https://nodejs.org/es/) **Version 7.0+**
-Lo utilizaremos tanto para realizar la conexion y la transmision de datos entre las maquinas del Congo y Madrid a traves del satelite.
+##### [Npm](https://www.npmjs.com/) y [NodeJs](https://nodejs.org/es/) **Versión 7.0+**
+Lo utilizaremos tanto para realizar la conexión y la transmisión de datos entre las maquinas del Congo y Madrid a través del satélite.
 
-##### [Mongodb](https://www.mongodb.com/) **Version 3.0+**
+##### [Mongodb](https://www.mongodb.com/) **Versión 3.0+**
 
 ```
 $ sudo apt-get install npm
@@ -58,8 +51,7 @@ $ sudo apt-get install mongodb
 ```
 
  **_Consideraciones:_**
-_Todas las librerias que utilizemos, deberan ser instaladas y compiladas en el sistema, de tal forma que no necesiten conexion a internet para funcionar.
-
+_Todas las librerías que utilicemos, deberán ser instaladas y compiladas en el sistema, de tal forma que no necesiten conexión a internet para funcionar.
 
 Una vez tenemos las dependencias resueltas procedemos a descargar o clonar el repositorio:
 
@@ -70,9 +62,9 @@ Una vez tenemos las dependencias resueltas procedemos a descargar o clonar el re
 <div style="page-break-after: always;"></div>
 #### Instalando la zona cliente
 
-Dentro del repositorio viene un instalador que nos sirve para ambas zonas, esta en la raiz del repositorio y su nombre es install.sh.
+Dentro del repositorio viene un instalador que nos sirve para ambas zonas, esta en la raíz del repositorio y su nombre es install.sh.
 
-A continuacion explicaremos su uso:
+A continuación, explicaremos su uso:
 
 ```
 Uso: ${0##*/} [-hvd] [-t TYPE]
@@ -101,7 +93,7 @@ $ sudo ./install.sh -t client
 <p class="footer_image">Figura 16 </p>
 <div style="page-break-after: always;"></div>
 
-Una vez tenemos toda las dependencias y la instalacion es hora de ponerlo en marcha, inciamos la aplicacion:
+Una vez tenemos todas las dependencias y la instalación es hora de ponerlo en marcha, inciamos la aplicación:
 ```
 $ sudo mongod &
 $ npm start
@@ -109,10 +101,9 @@ $ npm start
 <img class="caso_de_uso_modelo" src="DocsMCloud/images/manual/start1.png"/>
 <p class="footer_image">Figura x </p>
 
-La aplicacion cliente se encuentra corriendo, a partir de este momento los usuarios se podran conectar ala aplicacion a traves de navegador indicando url:puerto.
+La aplicación cliente se encuentra corriendo, a partir de este momento los usuarios se podrán conectar a la aplicación a través de navegador indicando URL: puerto.
 
 <div style="page-break-after: always;"></div>
-
 ### Zona Proveedor 
 
 ##### Dependencias
@@ -140,7 +131,7 @@ A continuacion mostramos una configuracion muy basica para el funcionamiento ade
 
 #### Instalando la zona proveedor
 
-Al igual que con la zona cliente, podemos instalar todo lo necesario para el proveedor con el mismo repositorio y el mismo script, esta vez utilizaremos otra opcion diferente y elegiremos el tipo proveedor:
+Al igual que con la zona cliente, podemos instalar todo lo necesario para el proveedor con el mismo repositorio y el mismo script, esta vez utilizaremos otra opción diferente y elegiremos el tipo proveedor:
 
 ```
 sudo ./install.sh -t provider
@@ -159,9 +150,10 @@ $ python iside.py
 <p class="footer_image">Figura x </p>
 <div style="page-break-after: always;"></div>
 
-### Configuracion
+### Configuración
 
-Mcloud es configurable, todo el proceso que hemos explicado esta hecho siguiend la configuracion por defecto creada para el modo desarrollo. Si quieres realizar otro tipo de instalacion es conveniente que edites Mcloud/config.js:
+Mcloud es configurable, todo el proceso que hemos explicado está hecho siguiendo la configuración por defecto creada para el modo desarrollo. Si quieres realizar otro tipo de instalación es conveniente que edites Mcloud/config.js:
+
 
 ```
 {
