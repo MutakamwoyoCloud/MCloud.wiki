@@ -1,9 +1,9 @@
 
-#### Peticiones
+#### 3.3.2.2.1 Módulo Peticiones
 
 Este es el componente principal en el cual se representa el formulario para solicitar las nuevas peticiones de búsqueda y una tabla con los resultados (si los hubiera).
-Como se comentó en la sección ReactJs del capítulo de Software una de las ventajas más destacadas es que los componentes que lo forman son reutilizables y muy fáciles de mantener al estar divididos en porciones pequeñas, por este hecho en concreto nos sirve para manejar tanto las peticiones del módulo de _Wikipedia_ como las de _YouTube_.
-Este componente está formado por otros dos _NameForm_ y _Table_ que veremos más en detalle en la siguiente sección.
+Como se comentó en la _sección 3.1_ una de las ventajas más destacadas es que los componentes que lo forman son reutilizables y muy fáciles de mantener al estar divididos en porciones pequeñas, por este hecho en concreto nos sirve para manejar tanto las peticiones del módulo de _Wikipedia_ como las de _YouTube_.
+Este componente está formado por otros dos _NameForm_ y _Table_ que veremos más en detalle a lo largo de esta sección.
 
 #### Métodos.
 
