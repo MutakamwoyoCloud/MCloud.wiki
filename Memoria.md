@@ -45,6 +45,6 @@ LA ESTRUCTURA DE HEADERS DE LA MEMORIA SE PUEDE VER EN EL SIGUIENTE LINK:
 * [Glosario de términos](glosario)
 * [Bibliografia](bibliografia)
 * [Anexo I: Manual de instalacion](manual)
-* [Anexo I: Manual de usuario](uso)
+* [Anexo II: Manual de usuario](uso)
 
 ***
