@@ -13,3 +13,4 @@
 [image13]: DocsMCloud/images/inet_side%20(1).png
 [image14]: DocsMCloud/images/directorio_proveedor.png
 [image15]: http://i.imgur.com/BUn9ZM1.png
+[image16]: DocsMCloud/images/manual/install1.png
