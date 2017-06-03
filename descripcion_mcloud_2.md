@@ -1,5 +1,6 @@
+<div style="page-break-after: always;"></div>
 
-# Descripción
+# Capítulo 4: Descripción
 
 Con Mutokamwoyo Cloud pretendemos llevar a cabo un proyecto basado en el nuevo y famoso paradigma de Cloud Computing que sea capaz de hacer llegar recursos necesarios en sitios donde seria imposible conseguirlos de otra manera.
 
@@ -10,7 +11,7 @@ Es importante añadir, que además de separar las distintas zonas del sistema, M
 * **Software:** El sistema operativo y el código de la aplicación que realizará la interacción con las distintas zonas y la definición del protocolo de comunicación.
 * **Hardware:** Máquinas, servidores que harán de host del sistema operativo junto con el código ya mencionado, además de los dispositivos necesarios para que sea posible la comunicación entre las zonas.
 
-Para empezar a describir nuestro proyecto hemos decidido separar la descripción en dos secciones pricipales:
+Para empezar a describir nuestro proyecto hemos decidido separar la descripción en tres secciones pricipales:
 
 * **Software**: Donde se describen todas las tecnologías utilizadas para la realizacion de este proyecto.
 * **Hardware**: Donde se describen cuales son los dispositivos hardware que se han decidido utilizar para la implantación del proyecto.
