@@ -1,9 +1,9 @@
 
 <div style="page-break-after: always;"></div>
-# Casos de uso
 
-El modelo de casos de uso especifica la funcionalidad que el sistema debe ofrecer desde la
-perspectiva de los usuarios y cuales son las acciones que los usuarios pueden realizar con el sistema. En este sistema actualmente solo tenemos un tipo de usuario el cual utilizará la aplicación, este tipo de usuario es un usuario no registrado.
+# Capítulo 4: Casos de uso 
+
+El modelo de casos de uso especifica la funcionalidad que el sistema debe ofrecer desde la perspectiva de los usuarios y cuales son las acciones que los usuarios pueden realizar con el sistema. En este sistema actualmente sólo tenemos un tipo de usuario el cual utilizará la aplicación, este tipo de usuario es un usuario no registrado.
 
 ## Usuario
 Este perfil de usuario es que realizará las acciones principales con la aplicación, estas acciones se muestran en el siguiente modelo.
@@ -14,7 +14,7 @@ Este perfil de usuario es que realizará las acciones principales con la aplicac
  <p class=footer_image>Imagen 16</p>
 
 ### Ejemplo de uso
-Cuando el usuario entra en la aplicación se encuentra con una ventana principal donde se le muestran cuales son los módulos de los cuales puede obtener información, en este momento el usuario puede seleccionar cualquiera de estos módulos simplemente haciendo click sobre los iconos representativos de cada modulo, estos iconos representativos son:
+Cuando el usuario entra en la aplicación se encuentra con una ventana principal donde se le muestran cuales son los módulos de los cuales puede obtener información, en este momento el usuario puede seleccionar cualquiera de estos módulos simplemente haciendo click sobre los iconos representativos de cada módulo, estos iconos representativos son:
 
 * Wikipedia <img class="caso_de_uso" src="http://i.imgur.com/0nqjneh.png" alt="Wikipedia"/>
 * YouTube <img class="caso_de_uso" src="http://i.imgur.com/KQdeyZy.png" alt="YouTube"/>
