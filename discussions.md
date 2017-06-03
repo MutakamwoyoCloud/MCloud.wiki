@@ -19,16 +19,16 @@ Our system creation is just the first step to carry out this purpose, the next p
 
 *  **2. Spreading the service to the hospital and school area.** Once the basic system will be working properly we have in mind the possibility of spread the service in a wireless way by using range extender _WiFi_ antennas.
 
-# 5.3 Discussions
+# 5.3 Repercussions
 
 ## Free Software competition 2017
 
 What is..?
-It is a contest for sofware development, hardware and free technical documentation in which first, second and third cycle university students can participate; As well as students of high school, cycles of average degree and superior; And university (including degree, masters and doctorate) of the Spanish state.
+It is a contest for software development, hardware and free technical documentation in which first, second and third cycle University students can participate; As well as students of high school, cycles of average degree and superior; And university (including degree, masters and doctorate) of the Spanish state.
 
 <p class="footer_image">text of [CUSL](https://www.concursosoftwarelibre.org/1617/)</p>
 
-In this contest we won the prize for the best Cloud project.
+In this contest, we won the prize for the best Cloud project.
 
 <div style="page-break-after: always;"></div>
  
