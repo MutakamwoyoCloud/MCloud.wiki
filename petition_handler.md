@@ -1,5 +1,5 @@
 
-##### Modulo Principal
+##### 3.3.2.3.2 Módulo principal
 
 Dependencias: 
 * modulo Archiver.
@@ -41,7 +41,7 @@ Función privada de la clase que se encarga de generar un paquete con el identif
 
 En su funcionamiento:
 
-* Crea un evento para inyectar codigo una vez de que el paquete se haya creado:
+* Crea un evento para inyectar código una vez de que el paquete se haya creado:
    * Comprueba posibles errores.
    * Crea un stream de escritura en el que escribirá dentro de los binarios.
    * Cerramos el stream.
