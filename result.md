@@ -1,7 +1,7 @@
 
-#### Result
+#### 3.3.2.2.2 Módulo Resultados 
 
-Este es el componente más sencillo de todos, podríamos decir que es el componente mínimo que podemos crear en _ReactJS_, ya que su única funcionalidad es mostrar información los únicos métodos que tiene son el _constructor_ y el render para mostrar la información en formato _HTML_.
+Este es el componente más sencillo de todos, podríamos decir que es el componente mínimo que podemos crear en _ReactJS_, ya que su única funcionalidad es mostrar información, los únicos métodos que tiene son el _constructor_ y el _render_ para mostrar la información en formato _HTML_.
 
 #### Métodos
 
@@ -44,7 +44,7 @@ En la [figura 12] se refleja la vista del componente, siguiendo con el ejemplo d
   }
 ```
 
-![image12]
-<p class="footer_image">Figura 12: Muestra datos wikipedia</p>
+![image11]
+<p class="footer_image">Figura 11: Muestra datos wikipedia</p>
 
  <div style="page-break-after: always;"></div>

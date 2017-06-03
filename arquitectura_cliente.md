@@ -1,5 +1,5 @@
 
-#### Arquitectura cliente
+#### 3.3.2.1 Arquitectura cliente
 
 Como ya hemos comentado, el cliente esta montado sobre _Frameworks_ _JavaScript_ (explicaremos más detalladamente las distintas partes de la zona cliente en las próximas secciones), el siguiente diagrama [figura 9] nos muestra de forma general como funciona el flujo de llamadas y los distintos componentes que lo forman:
 

@@ -1,5 +1,5 @@
 
-#### Core
+#### 3.3.2.3 Core 
 
 ##### Estructura
 
@@ -19,7 +19,7 @@ El módulo consiste en un servicio de escucha http con los métodos para contest
 ###### Módulo principal:
 
 El módulo principal encargado de la funcionalidad de la parte cliente de MCloud es el manejador de peticiones.
-Se encargará, como su propio nombre indica ,del manejo de peticiones, gestionar, ordenar , encapsularlas dentro de paquetes... El manejador de peticiones se dedicará a recoger la información brindada por nuestro servidor y convertirla en paquetes que almacenará en el sistema de ficheros de nuestro _SO_.
+Se encargará, como su propio nombre indica ,del manejo de peticiones, gestionar, ordenar, encapsularlas dentro de paquetes... El manejador de peticiones se dedicará a recoger la información brindada por nuestro servidor y convertirla en paquetes que almacenará en el sistema de ficheros de nuestro _SO_.
 
 En él también podremos definir el horario de envío de peticiones de MCloud y se encargará de todas las operaciones con archivos binarios como puede ser la compressión o descompresión de archivos.
 

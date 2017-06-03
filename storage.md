@@ -1,15 +1,15 @@
 
-#### Modulo almacenamiento
+#### 3.3.2.3.4 Módulo almacenamiento
 
 Dependencia: Driver mongo js
 
-Este modulo sirve como modelo de nuestro sistema, se encarga de manejar datos y enviárselos al servicio mongodb que es en el que delegamos el almacenamiento de información.
+Este módulo sirve como modelo de nuestro sistema, se encarga de manejar datos y enviárselos al servicio _mongodb_ que es en el que delegamos el almacenamiento de información.
 
 Contiene una serie de métodos que nos permiten comunicarnos con estancias mongo que pueden estar en otros servidores y discos.
 
 ##### Funcionamiento
 
-El funcionamiento del modulo de almacenamiento es bastante simple se dedica a ejecutar código sobre una suite de operaciones y llamadas que define este propio modulo para el core de MCloud:
+El funcionamiento del módulo de almacenamiento es bastante simple, se dedica a ejecutar código sobre una suite de operaciones y llamadas que define este propio módulo para el core de MCloud:
 
 ###### Do operation
 Este método es el encargado de ejecutar operaciones y llamadas en el core de MCloud, a continuación veremos las implementaciones.
@@ -44,10 +44,10 @@ Namespace que almacena los métodos con acceso de escritura en el servicio de al
 
 Las cabeceras de las funciones de este namespace siguen siempre el mismo patrón:
 * db: La base de datos a la que apunta MCloud.
-* query: El objeto hash que contiene las tuplas del criterio de búsqueda
-* [data]: Dependiendo de lo que haga la función especifica, contiene el objeto de datos con el que se va a realizar la operación
+* query: El objeto hash que contiene las tuplas del criterio de búsqueda.
+* [data]: Dependiendo de lo que haga la función especifica, contiene el objeto de datos con el que se va a realizar la operación.
 * type: El tipo de modelo con el que interactuamos.
-* emitter: Este objeto observador se encarga de avisar al módulo principal de que ha terminado la operación
+* emitter: Este objeto observador se encarga de avisar al módulo principal de que ha terminado la operación.
 
 Algunas de las funciones principales de este namespace son:
 
@@ -58,7 +58,7 @@ Esta función nos permite insertar un objeto _toInsert_ en el _type_ modelo que 
 ```
 
 ######  InsertData
-Función homologa a insert con la diferencia de que nos permite insertar un conjunto de objetos.
+Función homóloga a insert con la diferencia de que nos permite insertar un conjunto de objetos.
 
 ``` javascript
     insertData: function(db,query, toInsert, type, emitter){},

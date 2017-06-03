@@ -1,11 +1,11 @@
 
-#### Manejador
+#### 3.3.3.4 Manejador
 
 Este componente es el manejador principal del sistema, realiza las tareas de encolado y desencolado de las peticiones de descarga sobre un array de elementos, posteriormente permite procesar estas peticiones de una en una, en este proceso, realiza una serie de comprobaciones y tratamientos sobre el path del archivo, para posteriormente pasar a descomprimir el archivo, solicitar los datos necesarios al modulo especificado en el nombre del archivo y volver a comprimir los resultados en la carpeta ../out/.
 
 ##### Funciones
 ###### Process
-función mas importante del componente, esta función realiza la descompresión, tratamiento y compresión de todas las peticiones, eliminando los archivos de la carpeta `../received/` una vez han sido utilizados. Llama a un modulo distinto dependiendo del tipo de petición de información que venga marcado en el path del archivo.
+Función más importante del componente, esta función realiza la descompresión, tratamiento y compresión de todas las peticiones, eliminando los archivos de la carpeta `../received/` una vez han sido utilizados. Llama a un módulo distinto dependiendo del tipo de petición de información que venga marcado en el path del archivo.
 ``` python
 def process(self, p = None):
         petition = self.dequeue() if p is None else p
@@ -69,7 +69,7 @@ Desencola la ultima petición almacenada en el array de peticiones.
 ```
 
 ###### Split Path
-recibe un path de petición y realiza las acciones necesarias para devolver únicamente la información importante del path de la petición.
+Recibe un path de petición y realiza las acciones necesarias para devolver únicamente la información importante del path de la petición.
 
 **parámetros entrada**:
 
@@ -93,7 +93,7 @@ Elimina todos los archivos nombrados en el archivo `remove` de la carpeta `../ou
 ```
 
 ###### Is Empty
-devuelve True si la lista de peticiones no tiene ningún elemento.
+Devuelve True si la lista de peticiones no tiene ningún elemento.
 
 **parámetros salida**:
 
@@ -103,7 +103,7 @@ devuelve True si la lista de peticiones no tiene ningún elemento.
 ```
 
 ###### Insert Order List Petition
-realiza una inserción en la lista de forma ordenada, esta ordenación depende del tipo de modulo al que vaya destinado, estos módulos tienen una prioridad, la Wikipedia es el modulo que mas prioridad tiene, seguido del vademécum y por ultimo el modulo youtube.
+Realiza una inserción en la lista de forma ordenada, esta ordenación depende del tipo de módulo al que vaya destinado, estos módulos tienen una prioridad, la Wikipedia es el módulo que más prioridad tiene, seguido del _Vademécum_ y por último el módulo _Youtube_.
 
 **parámetros entrada**:
 
