@@ -34,28 +34,61 @@ Zona Cliente:
        
 
 
- #### Instalando en la zona cliente
+ ### Zona cliente
+
+ #### Dependencias
  
 Instalar o tener pre-instalados los siguientes paquetes:
 
 
-#### Npm y [NodeJs](https://nodejs.org/es/) **Version 7.0**
+##### [Npm](https://www.npmjs.com/) y [NodeJs](https://nodejs.org/es/) **Version 7.0+**
 Lo utilizaremos tanto para realizar la conexion y la transmision de datos entre las maquinas del Congo y Madrid a traves del satelite.
+
+##### [Mongodb](https://www.mongodb.com/) **Version 3.0+**
 
 ```
 $ sudo apt-get install npm
 $ sudo apt-get install node
+$ sudo apt-get install mongodb
 ```
 
-#### [ReactJS](https://facebook.github.io/react/) **Version 15.3.**
-Lo utilizaremos como libreria para crear el frontend en las maquina del congo y en la maquina de Madrid, ademas para la construccion de la GUI hemos usado create-react-app para no tener que preocuparnos por la setup inicial
-```
-$ npm install -g create-react-app
-```
 
 
  **_Consideraciones:_**
-_Todas las librerias que utilizemos, deberan ser instaladas y compiladas en el sistema, de tal forma que no necesiten conexion a internet para funcionar._
+_Todas las librerias que utilizemos, deberan ser instaladas y compiladas en el sistema, de tal forma que no necesiten conexion a internet para funcionar.
+
+
+Una vez tenemos las dependencias resueltas procedemos a descargar o clonar el repositorio:
+
+* Para la descarga directa haz click [aqui](https://github.com/MutakamwoyoCloud/MCloud/archive/development.zip)
+* Puedes clonar el repositorio tu mismo: $ git clone https://github.com/MutakamwoyoCloud/MCloud.git
+
+
+#### Instalando la zona cliente
+
+Dentro del repositorio viene un instalador que nos sirve para ambas zonas, esta en la raiz del repositorio y su nombre es install.sh.
+
+A continuacion explicaremos su uso:
+
+```
+Uso: ${0##*/} [-hvd] [-t TYPE]
+Instala Mcloud de diferentes maneras
+
+
+    -h          muestra la ayuda
+    -t TYPE     elige que parte de MCloud vas a instalar
+    -v          modo verbose
+    -d          modo desarrollador
+
+    TIPO -t OPCIONES:
+    
+    client:     instala zona cliente
+    provider:   instala zona proveedor
+    
+
+```
+
+![image7]
 
  ### Entorno de desarrollo de github.
 Como ya se ha comentado anteriormente el código del proyecto se encuenta alojado en el repositorio [https://github.com/MutakamwoyoCloud/MCloud](https://github.com/MutakamwoyoCloud/MCloud) de github, para poder empezar a contribuir en el desarrollo de la herramienta deben seguirse los pasos que se describen el la siguiente sección.
