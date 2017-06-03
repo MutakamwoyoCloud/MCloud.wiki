@@ -10,6 +10,7 @@ Una vez elegido el hosting, y el sistema controlador de versiones nos toca pensa
 
 ### Javascript
 ![](https://www.javatpoint.com/images/javascript/javascript_logo.png)
+<p class="footer_image">Imagen 7</p>
 
 Por lo popular que es y la facilidad que tiene para el desarrollo open source, nos permite tener una fuente de documentación muy amplia ademas de una variedad de frameworks muy buena.
 
@@ -18,6 +19,7 @@ Con él hemos decidido usar famosos frameworks como pueden ser **Node** o **Reac
 #### ReactJS.
                          
 .![React](http://enriquev.github.io/images/react.png)         
+<p class="footer_image">Imagen 8</p>
 
 
 El frontend está desarrollado con _ReactJS_ una librería  _JavaScript_ para el diseño de interfaces de usuario con un diseño modular basado en componentes. En lugar de escribir densos archivos de código podemos escribir varios trozos más pequeños y reutilizables, esto nos proporciona una forma sencilla y rápida de desarrollar aplicaciones de una sola página (SPA).
@@ -35,6 +37,7 @@ Las [_SPA_](https://es.wikipedia.org/wiki/Single-page_application) no sólo perm
 
 #### Nodejs
 ![](http://thisdavej.com/wp-content/uploads/2016/02/nodejs-logo.png)
+<p class="footer_image">Imagen 9</p>
 
 Una vez explicada la interfaz de nuestra aplicación falta el núcleo de esta. Al núcleo que procesa todo y es el corazón de la zona cliente lo llamamos Core.
 
@@ -47,6 +50,7 @@ Node.js® es un entorno de ejecución para JavaScript construido con el motor de
 
 ### Python
 ![](http://computerfloss.com/wp-content/uploads/2012/05/python-logo.png)
+<p class="footer_image">Imagen 10</p>
 
 Elegimos Python por ser un lenguaje simple, muy fácil de leer, algo muy relevante en un proyecto de software libre. Además al ser un lenguaje tan popular al igual que  _JavaScript_ nos da la posibilidad de tener una fuente de documentación muy amplia.
 
@@ -60,6 +64,7 @@ Otra de las características mas importantes del software libre que hemos podido
 
 #### NPM
 ![](http://arunoda.me/images/blog/npm-love-github-thumb.png)
+<p class="footer_image">Imagen 11</p>
 
 Node package manager, es el gestor de paquetes por defecto de nodeJS, y seguramente el gestor mas utilizado por la facilidad que tienes para implementar cualquier proyecto sobre el tuyo.
 

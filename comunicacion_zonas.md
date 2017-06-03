@@ -4,6 +4,7 @@
 
 #### Abstracción de FTP
 ![](http://asir.maristak.com/wp-content/uploads/2016/12/unnamed.png)
+<p class="footer_image">Imagen 12</p>
 
 Ninguna de las dos zonas serviría para nada si no diseñamos un protocolo de comunicación para poder mantener el flujo de funcionamiento de MCloud.
 
@@ -17,6 +18,7 @@ _FTP (siglas en inglés de File Transfer Protocol, 'Protocolo de Transferencia d
 
 #### Encapsulando la información
 ![](https://www.percona.com/sites/default/files/json-logo.png)
+<p class="footer_image">Imagen 13</p>
 
 
 

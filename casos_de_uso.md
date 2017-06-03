@@ -11,6 +11,7 @@ Este perfil de usuario es que realizará las acciones principales con la aplicac
 ### Modelo
 
  <img class="caso_de_uso_modelo" src="http://i.imgur.com/CvVnuX3.png"/>
+ <p class=footer_image>Imagen 16</p>
 
 ### Ejemplo de uso
 Cuando el usuario entra en la aplicación se encuentra con una ventana principal donde se le muestran cuales son los módulos de los cuales puede obtener información, en este momento el usuario puede seleccionar cualquiera de estos módulos simplemente haciendo click sobre los iconos representativos de cada modulo, estos iconos representativos son:
