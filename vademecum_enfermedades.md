@@ -1,9 +1,9 @@
 
-##### Vademecum enfermedades
+##### 3.3.3.5.3 Módulo Vademecum enfermedades
 
-El siguiente módulo es el encargado de realizar la extracción de datos de las enfermedades registradas en Vademecum. Debido al escaso ancho de bando solo se descargará una categoría de enfermedades de Vademecum cada vez que se invoque a la función, de esta manera se irán descargando las diferentes categorías periódicamente. Para hacer esto hemos recurrido a la clasificación alfabética que utiliza Vademecum.
+El siguiente módulo es el encargado de realizar la extracción de datos de las enfermedades registradas en Vademecum. Debido al escaso ancho de banda sólo se descargará una categoría de enfermedades de Vademecum cada vez que se invoque a la función, de esta manera se irán descargando las diferentes categorías periódicamente. Para hacer esto hemos recurrido a la clasificación alfabética que utiliza Vademecum.
 
-El módulo consta de una función principal llamada enfermedades, que se encarga de toda la carga principal de trabajo y de llamar a las funciones auxiliares necesarias. Esta función obtiene la letra que le corresponda en dicha ejecución, para ello recurre al archivo config.txt. A continuación, obtiene la informacíón de las enfermedades de la página de Vademecum. Y termina con la escritura de esta información en su archivo correspondiente en formato JSON.
+El módulo consta de una función principal llamada enfermedades, que se encarga de toda la carga principal de trabajo y de llamar a las funciones auxiliares necesarias. Esta función obtiene la letra que le corresponda en dicha ejecución, para ello recurre al archivo config.txt. A continuación, obtiene la informacíón de las enfermedades de la página de Vademecum. Y termina con la escritura de esta información en su archivo correspondiente en formato _JSON_.
 
 ###### Funciones auxiliares
 
@@ -11,7 +11,7 @@ El módulo consta de una función principal llamada enfermedades, que se encarga
   la siguiente ejecución.
 
   * htmlToFile(entradas): Función que recibe las diferentes paginas de las que obtener la información de las 
-  enfermedades, pasa esa información a JSON y la escribe en su archivo correspondiente.
+  enfermedades, pasa esa información a _JSON_ y la escribe en su archivo correspondiente.
 
 ```python
 import goslate
