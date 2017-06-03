@@ -1,5 +1,5 @@
 
-## Capítulo 6: Hardware
+## 3.2: Hardware
 
 Debido a las circunstancias que nos encontramos en el poblado de Ngandanjika, más concretamente en la zona del cibercafé, zona designada para las labores relacionadas con internet, recurrimos a utilizar los siguientes medios:
 
