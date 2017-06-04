@@ -29,9 +29,9 @@ Como ya sabemos, el sistema está compuesto por varios módulos, un ejemplo podr
 <img class="caso_de_uso_modelo" src="DocsMCloud/images/diagrama_completo.png"/>
 <p class="footer_image">Figura 6: Esquema del directorio</p>
 
-Debido al problema horario y que la descarga solo se efectuara a determinadas horas, MCloud tiene que contar con un sistema de cola que guarde preferencia sobre ciertos tipos de peticiones y como no sobre la hora a la que se pidio o lo que es lo mismo, el orden de prioridad sin contar el tipo lo da la hora en el que la realices. Esto no es suficiente si queremos tener en cuenta que habra peticiones para el ocio, para la educacion y para la medicina.
+Debido al problema horario y que la descarga solo se efectuara a determinadas horas, MCloud tiene que contar con un sistema de cola que guarde preferencia sobre ciertos tipos de peticiones y como no sobre la hora a la que se pidió o lo que es lo mismo, el orden de prioridad sin contar el tipo lo da la hora en el que la realices. Esto no es suficiente si queremos tener en cuenta que habrá peticiones para el ocio, para la educación y para la medicina.
 
-Para solucionar este problema MCloud tiene un sistema de prioridades. Todas las peticiones se encolaran de igual forma solo que las de medicina (Vademecum) se descargaran automaticamente antes de cualquier otro procesado y las de Wikipedia tendran prioridad sobre las de Youtube.
+Para solucionar este problema MCloud tiene un sistema de prioridades. Todas las peticiones se encolaran de igual forma solo que las de medicina (Vademécum) se descargaran automáticamente antes de cualquier otro procesado y las de Wikipedia tendrán prioridad sobre las de YouTube.
 
 
 ### Directorio
