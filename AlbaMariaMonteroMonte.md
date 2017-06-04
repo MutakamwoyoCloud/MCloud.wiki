@@ -25,7 +25,7 @@ Para poder llevar a cabo esta fase del desarrollo, Alba decidió instalar varios
 Una vez terminado el diseño se encargó de realizar pruebas para comprobar que todo funcionaba correctamente antes de pasar a la fase de documentación.
 
 
- ## Documentación
+## Documentación
 
 Durante la fase de investigación e implementación Alba recopiló mucha información que después se utilizaría para el desarrollo de la memoria y de la documentación perteneciente a la Wiki del Proyecto. 
 
