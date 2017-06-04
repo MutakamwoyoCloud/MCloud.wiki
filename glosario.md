@@ -30,7 +30,7 @@ JavaScript Object Notacion es un formato ligero para el intercambio de datos est
 #### DOM: 
 Document Object Model (modelo de objetos del documento),proporciona un conjunto estándar de objetos para representar documentos HTML, XHTML y XML,es un modelo estándar sobre cómo pueden combinarse dichos objetos, y una interfaz estándar para acceder a ellos y manipularlos.
 
-### GUI: 
+#### GUI: 
 Graphic User Interface (interfaz gráfica de usuario), es una infterfaz que proporciona un conjunto de imágenes y objetos gráficos para representar la información y acciones disponibles, proporciona un entorno visual sencillo para permitir la comunicación con el sistema operativo.
 
 #### Front-end: 
@@ -41,4 +41,10 @@ Es la parte que procesa la entrada desde el front-end, se encuentra en el lado d
 
 #### Zona Cliente:
 Referida a la parte del sistema informatico MCloud a la que se van a dedicar los recursos. En el contexto de el TFG y donde se va a implantar el proyecto esta zona se refiere al sistema informatico que reside en Congo.
+
+#### Core:
+Proceso interno del software de la zona cliente que se encarga de manejar las peticiones, escrito con Nodejs.
+
+#### Protocolo Comunicación Mcloud:
+Referido al conjunto de reglas aplicado que usa el sistema Mcloud para comunicar las dos zonas. 
 
