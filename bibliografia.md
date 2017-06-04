@@ -5,26 +5,26 @@
 ## Estado del arte:
  1. _Free Basics by Facebook - Wikipedia_: [https://es.wikipedi.org/wiki/Free_Basics_by_Facebook](https://es.wikipedia.org/wiki/Free_Basics_by_Facebook) 
  2. _Free Basics de Facebook – Spanish_: [https://info.internet.org/es/stry/free-basics-from-internet-org/](https://info.internet.org/es/story/free-basics-from-internet-org/)
- 3. _Outernet: [https://www.mdif.org/outernet-providing-information-to-the-world-from-outer-space]
- 4. _Project Loon (by Google) - Wikipedia_: [https://es.wikipedia.org/wiki/Google_Loon]
+ 3. _Outernet: [https://www.mdif.org/outernet-providing-information-to-the-world-from-outer-space](https://www.mdif.org/outernet-providing-information-to-the-world-from-outer-space)
+ 4. _Project Loon (by Google) - Wikipedia_: [https://es.wikipedia.org/wiki/Google_Loon]([https://es.wikipedia.org/wiki/Google_Loon)
 
 ## Desarrollo
 ### Client
 ##### Frontend
- 3. _ReactJS_: [https://facebook.gitub.io/react/docs/hello-world.html](https://facebook.github.io/react/docs/hello-world.html)
- 4. _Node.js F._: [https://nodejs.org/es/docs/](https://nodejs.org/es/docs/)
- 5. _ExpressJS_: [http://epressjs.com/es/guide/routing.html](http://expressjs.com/es/guide/routing.html)
- 6. _FixedDataTable_: [https://facebook.github.io/fixd-data-table/getting-started.html](https://facebook.github.io/fixed-data-table/getting-started.html)
- 7. _React-Bootstrap_: [https://react-bootstrap.github.io/](https://react-bootstrap.github.io/)
- 8. _React-Foundation_: [https://react.foundation/](https://react.foundation/)
- 9. _React-Router_: [https://reacttraining.com/ract-router/web/guides/quick-start](https://reacttraining.com/react-router/web/guides/quick-start)
+ 5. _ReactJS_: [https://facebook.gitub.io/react/docs/hello-world.html](https://facebook.github.io/react/docs/hello-world.html)
+ 6. _Node.js F._: [https://nodejs.org/es/docs/](https://nodejs.org/es/docs/)
+ 7. _ExpressJS_: [http://epressjs.com/es/guide/routing.html](http://expressjs.com/es/guide/routing.html)
+ 8. _FixedDataTable_: [https://facebook.github.io/fixd-data-table/getting-started.html](https://facebook.github.io/fixed-data-table/getting-started.html)
+ 9. _React-Bootstrap_: [https://react-bootstrap.github.io/](https://react-bootstrap.github.io/)
+ 10. _React-Foundation_: [https://react.foundation/](https://react.foundation/)
+ 11. _React-Router_: [https://reacttraining.com/ract-router/web/guides/quick-start](https://reacttraining.com/react-router/web/guides/quick-start)
 
 ##### Backend
 ### Provider
- 10. _Scrapy 1.4.0_: [https://docs.scrapy.org/en/latest/](https://docs.scrapy.org/en/latest/)
- 11. _wikipedia 1.4.0_: [https//pypi.python.org/pypi/wikipedia/](https://pypi.python.org/pypi/wikipedia/)
- 12. _pytube 6.2.2_: [https://github.com/nficano/pytube](https://github.com/nficano/pytube)
- 13. _watchdog 0.8.3_: [htts://pypi.python.org/pypi/watchdog](https://pypi.python.org/pypi/watchdog)
+ 12. _Scrapy 1.4.0_: [https://docs.scrapy.org/en/latest/](https://docs.scrapy.org/en/latest/)
+ 13. _wikipedia 1.4.0_: [https//pypi.python.org/pypi/wikipedia/](https://pypi.python.org/pypi/wikipedia/)
+ 14. _pytube 6.2.2_: [https://github.com/nficano/pytube](https://github.com/nficano/pytube)
+ 15. _watchdog 0.8.3_: [htts://pypi.python.org/pypi/watchdog](https://pypi.python.org/pypi/watchdog)
 
 <div style="page-break-after: always;"></div>
 
