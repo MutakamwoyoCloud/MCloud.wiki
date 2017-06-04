@@ -5,6 +5,8 @@
 ## Estado del arte:
  1. _Free Basics by Facebook - Wikipedia_: [https://es.wikipedi.org/wiki/Free_Basics_by_Facebook](https://es.wikipedia.org/wiki/Free_Basics_by_Facebook) 
  2. _Free Basics de Facebook – Spanish_: [https://info.internet.org/es/stry/free-basics-from-internet-org/](https://info.internet.org/es/story/free-basics-from-internet-org/)
+ 3. _Outernet: [https://www.mdif.org/outernet-providing-information-to-the-world-from-outer-space]
+ 4. _Project Loon (by Google) - Wikipedia_: [https://es.wikipedia.org/wiki/Google_Loon]
 
 ## Desarrollo
 ### Client
