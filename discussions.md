@@ -30,5 +30,7 @@ It is a contest for software development, hardware and free technical documentat
 
 In this contest, we won the prize for the best Cloud project.
 
+<img class="pag_ppal" src="DocsMCloud/images/cusl.jpg"/> 
+
 <div style="page-break-after: always;"></div>
  
