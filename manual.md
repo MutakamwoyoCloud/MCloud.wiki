@@ -1,5 +1,5 @@
 
-## Manual de usuario
+## Anexo I: Manual de Instalación
 
 ### Requerimientos
 
