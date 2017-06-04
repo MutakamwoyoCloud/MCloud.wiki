@@ -28,4 +28,6 @@ Es un concurso de desarrollo de software, hardware y documentación técnica lib
 
 En este concurso se nos fue entregado el premio al mejor proyecto Cloud.
 
+<img class="pag_ppal" src="DocsMCloud/images/cusl.jpg"/>  
+
 <div style="page-break-after: always;"></div>
