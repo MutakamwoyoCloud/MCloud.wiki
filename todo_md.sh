@@ -26,4 +26,6 @@ cat                                     portada_memoria.md                      
                                         glosario.md                                                                                 \
                                         bibliografia.md                                                                             \
                                         manual.md uso.md                                                                            \
-                                        > total.md   
+                                        > total.md  
+
+pandoc -t html5 --css pandoc_github.css images_and_figures.md total.md -o memoria.pdf

@@ -2073,7 +2073,8 @@ In this contest, we won the prize for the best Cloud project.
 <img class="pag_ppal" src="DocsMCloud/images/cusl.jpg"/> 
 
 <div style="page-break-after: always;"></div>
- ### Sergio Semedi Barranco
+ ## División de trabajo
+### Sergio Semedi Barranco
 
 #### Investigacion
 
@@ -2216,7 +2217,7 @@ Debido a la necesidad de mostrarse todos los resultados en francés, Adrián Mar
 
 Tras la fase de investigación y teniendo claro las funcionalidades a implementar, Adrián Martínez Jiménez se encargó de implementar los módulos en Python. Empezó construyendo el módulo de la Wikipedia tratando de resolver los problemas de desambiguación de las búsquedas. Adrián Martínez Jiménez consiguió construir el módulo y añadirlo a la aplicación. Continuó con la implementación del módulo Vademecum enfermedades, así como el diseño de las respuestas del módulo Wikipedia.
 
-Adrián Martínez Jiménez ayudó a Juan José Montiel Cano a desarrollar el módulo de Python, así como el diseño del compresor y descompresor de la parte proveedor. 
+Adrián Martínez Jiménez ayudó a Juan José Montiel Cano a desarrollar el módulo de Youtube, así como el diseño del compresor y descompresor de la parte proveedor. 
 
 A continuación, Adrián Martínez Jiménez introdujo las implementaciones necesarias en los diferentes módulos para que devuelvan sus resultados en francés. 
 
@@ -2228,7 +2229,9 @@ Para la parte de la documentación, Adrián Martínez Jiménez trabajó junto a 
 
 Tras esto, Adrián Martínez Jiménez documentó los diferentes módulos de Python. Se dedicó principalmente al módulo de Vademecum enfermedades. 
 
-Adrián Martínez Jiménez se encargó de la documentación de la parte hardware y de la intranet, contruyendo los diferenets esquemas y la visión de la investigación anterior.
+Adrián Martínez Jiménez se encargó de la documentación de la parte hardware y de la intranet, contruyendo los diferenets esquemas y la visión de la investigación anterior. 
+
+En último lugar, Adrián Martínez Jiménez corrigió fallos de la documentación.
 
 
 
