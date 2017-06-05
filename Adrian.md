@@ -28,7 +28,9 @@ Para la parte de la documentación, Adrián Martínez Jiménez trabajó junto a 
 
 Tras esto, Adrián Martínez Jiménez documentó los diferentes módulos de Python. Se dedicó principalmente al módulo de Vademecum enfermedades. 
 
-Adrián Martínez Jiménez se encargó de la documentación de la parte hardware y de la intranet, contruyendo los diferenets esquemas y la visión de la investigación anterior.
+Adrián Martínez Jiménez se encargó de la documentación de la parte hardware y de la intranet, contruyendo los diferenets esquemas y la visión de la investigación anterior. 
+
+En último lugar, Adrián Martínez Jiménez corrigió fallos de la documentación.
 
 
 
