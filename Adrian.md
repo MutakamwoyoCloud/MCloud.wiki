@@ -16,7 +16,7 @@ Debido a la necesidad de mostrarse todos los resultados en francés, Adrián Mar
 
 Tras la fase de investigación y teniendo claro las funcionalidades a implementar, Adrián Martínez Jiménez se encargó de implementar los módulos en Python. Empezó construyendo el módulo de la Wikipedia tratando de resolver los problemas de desambiguación de las búsquedas. Adrián Martínez Jiménez consiguió construir el módulo y añadirlo a la aplicación. Continuó con la implementación del módulo Vademecum enfermedades, así como el diseño de las respuestas del módulo Wikipedia.
 
-Adrián Martínez Jiménez ayudó a Juan José Montiel Cano a desarrollar el módulo de Python, así como el diseño del compresor y descompresor de la parte proveedor. 
+Adrián Martínez Jiménez ayudó a Juan José Montiel Cano a desarrollar el módulo de Youtube, así como el diseño del compresor y descompresor de la parte proveedor. 
 
 A continuación, Adrián Martínez Jiménez introdujo las implementaciones necesarias en los diferentes módulos para que devuelvan sus resultados en francés. 
 
