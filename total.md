@@ -50,42 +50,58 @@ Madrid, 16 de Junio de 2017
 * Agradecimientos                                                   <p class="num_pag">1</p>
 * Resumen                                                           <p class="num_pag">1</p>
 * Abstract                                                          <p class="num_pag">1</p>
-* Motivación e introduccion                                         <p class="num_pag">1</p>
-* Estado del arte                                                   <p class="num_pag">1</p>
-* Descripcion                                                       <p class="num_pag">1</p>
-    * Software                                                      <p class="num_pag">1</p>
-    * Hardware                                                      <p class="num_pag">1</p>
-        * Material y consideraciones                                <p class="num_pag">1</p>
-        * Intranet                                                  <p class="num_pag">1</p>
-    * Sistema                                                       <p class="num_pag">1</p>
-        * comunicación                                              <p class="num_pag">1</p>
-        * zona cliente                                              <p class="num_pag">1</p>
-            * Arquitectura                                          <p class="num_pag">1</p>
-            * Gui                                                   <p class="num_pag">1</p>
-                * Modulo Peticiones                                 <p class="num_pag">1</p>
-                * Modulo Resultados                                 <p class="num_pag">1</p>
-                * Modulo Correo                                     <p class="num_pag">1</p>
-            * Core                                                  <p class="num_pag">1</p>
-                * Servidor web                                      <p class="num_pag">1</p>
-                * Modulo principal                                  <p class="num_pag">1</p>
-                * Modulo ftp                                        <p class="num_pag">1</p>
-                * Modulo almacenamiento                             <p class="num_pag">1</p>
-        * zona proveedor                                            <p class="num_pag">1</p>
-            * Arquitectura básica                                   <p class="num_pag">1</p>
-            * Modelo de ejecución                                   <p class="num_pag">1</p>
-            * Iside                                                 <p class="num_pag">1</p>
-            * Manejador                                             <p class="num_pag">1</p>
-            * Modulos                                               <p class="num_pag">1</p>
-                * Modulo Wikipedia                                  <p class="num_pag">1</p>
-                * Modulo Vademecum medicamentos                     <p class="num_pag">1</p>
-                * Modulo Vademecum enfermedades                     <p class="num_pag">1</p>
-                * Modulo Youtube                                    <p class="num_pag">1</p>
-* Casos de uso                                                      <p class="num_pag">1</p>
-* Resultados                                                        <p class="num_pag">1</p>
-* Conclusiones y Repercusiones                                      <p class="num_pag">1</p>
-* Conclusion && Discussions                                         <p class="num_pag">1</p>
+* Capítulo 1: Introducción                                          <p class="num_pag">1</p>
+    * 1.1 ¿Quienes somos?                                           <p class="num_pag">1</p>
+    * 1.2 Motivaciones                                              <p class="num_pag">1</p>
+    * 1.3 Objetivos                                                 <p class="num_pag">1</p>
+    * 1.4 Medios Utilizados                                         <p class="num_pag">1</p>
+    * 1.5 Funcionamiento                                            <p class="num_pag">1</p>
+* Capítulo 2: Estado del arte                                       <p class="num_pag">1</p>
+    * 2.1 Concepto de Cloud Computing                               <p class="num_pag">1</p>
+    * 2.2 internet.org o Free Basics                                <p class="num_pag">1</p>
+    * 2.3 Outernet                                                  <p class="num_pag">1</p>
+    * 2.4 Project Loon                                              <p class="num_pag">1</p>
+* Capítulo 3: Descripción                                           <p class="num_pag">1</p>
+    * 3.1 Software                                                  <p class="num_pag">1</p>
+    * 3.2 Hardware                                                  <p class="num_pag">1</p>
+        * 3.2.1 Material y consideraciones                          <p class="num_pag">1</p>
+        * 3.2.2 Intranet                                            <p class="num_pag">1</p>
+    * 3.3 Sistema                                                   <p class="num_pag">1</p>
+        * 3.3.1 Comunicación                                        <p class="num_pag">1</p>
+        * 3.3.2 Zona cliente                                        <p class="num_pag">1</p>
+            * 3.3.2.1 Arquitectura                                  <p class="num_pag">1</p>
+            * 3.3.2.2 Gui                                           <p class="num_pag">1</p>
+                * 3.3.2.2.1 Módulo Peticiones                       <p class="num_pag">1</p>
+                * 3.3.2.2.2 Módulo Resultados                       <p class="num_pag">1</p>
+                * 3.3.2.2.3 Módulo Correo                           <p class="num_pag">1</p>
+            * 3.3.2.3 Core                                          <p class="num_pag">1</p>
+                * 3.3.2.3.1 Servidor web                            <p class="num_pag">1</p>
+                * 3.3.2.3.2 Módulo principal                        <p class="num_pag">1</p>
+                * 3.3.2.3.3 Módulo ftp                              <p class="num_pag">1</p>
+                * 3.3.2.3.4 Módulo almacenamiento                   <p class="num_pag">1</p>
+        * 3.3.3 Zona proveedor                                      <p class="num_pag">1</p>
+            * 3.3.3.1 Arquitectura básica                           <p class="num_pag">1</p>
+            * 3.3.3.2 Modelo de ejecución                           <p class="num_pag">1</p>
+            * 3.3.3.3 Iside                                         <p class="num_pag">1</p>
+            * 3.3.3.4 Manejador                                     <p class="num_pag">1</p>
+            * 3.3.3.5 Módulos                                       <p class="num_pag">1</p>
+                * 3.3.3.5.1 Módulo Wikipedia                        <p class="num_pag">1</p>
+                * 3.3.3.5.2 Módulo Vademecum medicamentos           <p class="num_pag">1</p>
+                * 3.3.3.5.3 Módulo Vademecum enfermedades           <p class="num_pag">1</p>
+                * 3.3.3.5.4 Módulo Youtube                          <p class="num_pag">1</p>
+* Capítulo 4: Casos de uso                                          <p class="num_pag">1</p>
+* Capítulo 5: Conclusiones y Repercusiones                          <p class="num_pag">1</p>
+    * 5.1 Conclusiones                                              <p class="num_pag">1</p>
+    * 5.2 Trabajo Futuro                                            <p class="num_pag">1</p>
+    * 5.3 Repercusiones                                             <p class="num_pag">1</p>
+* Chapter 5: Conclusion && Repercussions                            <p class="num_pag">1</p>
+    * 5.1 Conclusion                                                <p class="num_pag">1</p>
+    * 5.2 Future work                                               <p class="num_pag">1</p>
+    * 5.3 Repercussions                                             <p class="num_pag">1</p>
+* Capítulo 6: División de Trabajo                                   <p class="num_pag">1</p>
+* Glosario de términos                                              <p class="num_pag">1</p>
 * Bibliografía                                                      <p class="num_pag">1</p>
-* Anexos                                                            <p class="num_pag">1</p>
+* Anexo I: Manual de usuario                                        <p class="num_pag">1</p>
 <div style="page-break-after: always;"></div>
 
 # Agradecimientos
@@ -122,13 +138,13 @@ _Mutokamwoyo Cloud_ pretende solventar esta falta de recursos educativos gracias
 <div style="page-break-after: always;"></div>
 # Abstract
 
-The Internet, one of the most popular and powerful communication tool and information provider of the world. Internet's content wealth is much bigger than any library in the world, besides it is continuously updating and best of all, it's on the reach of our hands, immediately, all you need is just a computer with network connection. Its content is so diverse that we could say, "if we're looking for some kind of information and we are unable to find it, it will probably not exist".
+The Internet, one of the most popular and powerful communication tool and information provider of the world. Internet's content wealth is much bigger than any library in the world, besides it is continuously updating and best of all, it's on the reach of our hands, immediately, all you need is just a computer with a network connection. Its content is so diverse that we could say, "if we're looking for some kind of information and we are unable to find it, it will probably not exist".
 
-Internet usage in education has seen tremendous growth, not only because of the freedom learning, but the faster interacton with another users and sharing resources. If we add Cloud computing to the mix it opens up a whole new world of possibilities. Learning platforms such as virtual classrooms for distance universities have provided an easier and worldwide way access to education.
+Internet usage in education has seen tremendous growth, not only because of the freedom learning, but the faster interaction with another users and sharing resources. If we add Cloud computing to the mix it opens up a whole new world of possibilities. Learning platforms such as virtual classrooms for distance universities have provided an easier and worldwide way access to education.
 
-Nowadays have an Internet connetion is considered as needed as electricity or current water in our homes. However, as always happens, things we take for granted or required, (from our point of view) are not for people who live in underdeveloped and limited resources countries, in witch even the truly and most basic essential needs like food or water can't be granted.
+Nowadays have an Internet connection is considered as needed as electricity or current water in our homes. However, as always happens, things we take for granted or required, (from our point of view) are not for people who live in underdeveloped and limited resources countries, in which even the truly and most basic essential needs like food or water can't be granted.
 
-_Mutokamwoyo Cloud_ tries to solve these lack of education resorces thanks to these two tools: The Internet and Cloud Computing.
+_Mutokamwoyo Cloud_ tries to solve these lack of education resources thanks to these two tools: The Internet and Cloud Computing.
 
 ## *Keywords*:
 
@@ -143,7 +159,7 @@ _Mutokamwoyo Cloud_ tries to solve these lack of education resorces thanks to th
 * ASP
 
 <div style="page-break-after: always;"></div>
-# Introducción
+# Capítulo 1: Introducción
 .![Mutokamwoyo](http://mutokamwoyo.org/wp-content/uploads/2014/09/mutokaMowoyo-Logo_v1-e1411895212905.png)
 <p class="footer_image">Imagen 2</p>
 
@@ -151,7 +167,7 @@ _Mutokamwoyo Cloud_ tries to solve these lack of education resorces thanks to th
 
 La red Intranet se provisionara gracias a un sistema de Cloud Computing, con Mcloud pretendemos diseñar, implementar y desplegar ese sistema.
 
-## ¿Quiénes somos?
+## 1.1 ¿Quiénes somos?
 Los estudiantes que trabajan de forma voluntaria en el proyecto «Mutoka Mwoyo Cloud son los siguientes:
 
 * Sergio Alfonso Semedi Barranco (4º de Grado en Ingeniería Informática).
@@ -166,7 +182,7 @@ Contamos con la asistencia y asesoramiento de los siguientes profesores universi
 
 _Departamento de Arquitectura de Computadores y Automática en la Universidad Complutense de Madrid_.
 
-## Motivaciones
+## 1.2 Motivaciones
 
 Actualmente en el poblado _Ngandanjika_ consiguen un acceso a Internet muy limitado y caro, accesible solo desde un edificio aislado, en el que debido al alto precio de la conexión, el acceso a Internet solo puede estar activo a altas horas de la madrugada. Esto hace que la conexión además de ser mala no sea muy útil debido a que solo funciona en las horas de sueño.
 
@@ -178,7 +194,7 @@ Actualmente en el poblado _Ngandanjika_ consiguen un acceso a Internet muy limit
 
 _MUTOKA MWOYO_   significa “hola blanco” y son las primeras palabras que aprende cada nuevo viajero al pisar por primera vez la tierra donde se habla _tshiluba_. Todos los niños lo gritan en cuanto nos ven pasar cerca de ellos, es su primera forma de dirigirse ante esos extranjeros que han venido a visitarles. Y eso es lo primero que nosotros queremos también hacer, saludar a todo el mundo occidental!
 
-## Objetivos
+## 1.3 Objetivos
 
 Con este proyecto se pretende implementar un servicio a disposición de todos que ayude a gran escala en ámbitos culturales, educativos médicos y de entretenimiento. La principal herramienta para este propósito será Internet, pretendemos entonces que gracias a nuestro proyecto todos los niños, profesores, médicos y cualquier ciudadano pueda tener acceso a cualquier hora del día.
 
@@ -186,7 +202,7 @@ El escenario principal es el cibercafé, en que instalaremos nuestro sistema par
 
 Ademas Mutokamwoyo Cloud sera un proyecto de codigo libre, con el objetivo de crear un sistema moderno Cloud que pueda ser reutilizable para casos de uso similiares al que se situa nuestro proyecto, hablaremos de esto en la seccion Estado del arte.
 
-## Medios utilizados
+## 1.4 Medios utilizados
 
 Debido a las circunstancias que nos encontramos en el poblado de _Ngandanjika_ y más concretamente en la zona del cibercafé recurriremos a los siguientes medios:
 
@@ -194,7 +210,7 @@ Debido a las circunstancias que nos encontramos en el poblado de _Ngandanjika_ y
 * **Servidor en el Congo**: que gestione las peticiones de los usuarios de la red de una manera útil debido a las limitaciones que nos encontramos. Para ello recurrimos al diseño de uno propio buscando optimizar el consumo y la gestión de los recursos a nuestro alcance.
 * **Servidor en España**: que se encargará de recibir y resolver las peticiones del servidor en el Congo con el fin de optimizar el uso de la red y de los recursos.
 
-## Funcionamiento
+## 1.5 Funcionamiento
 
 Explicado el problema y la situación, el proyecto es el siguiente, dado el gran problema de capacidad que tiene la red proporcionada por el satélite, el sistema se dedicará a guardar, durante el día, todas las peticiones que realicen los usuarios del sistema, de esta forma, todas las peticiones que no sean urgentes, podrán guardarse y no saturarán el sistema, dejando así todo el ancho de red a las peticiones urgentes que puedan surgir durante el día. Al llegar una hora determinada de la noche, cuando se calcule que el uso de la red está disponible, será cuando el sistema desencadenará todo su potencial, procesando todas las peticiones realizadas durante el día, para ello el sistema comprime lo máximo posible las peticiones y, a través del satélite, envía una petición con el paquete comprimido a Madrid, donde se encontrará el servidor encargado de procesar y gestionar estas peticiones para transformarlas en el contenido solicitado, posteriormente toda esa información se separará por contenido, asignando además un formato acorde con el mismo y se enviará con la máxima comprensión posible de vuelta al sistema instalado en el Congo. Cuando los paquetes comprimidos lleguen al Congo, el sistema los separará por contenido y se procederá a la descompresión del mismo, de esta forma, todas las peticiones solicitadas por los usuarios durante el día, se convertirán en información la cual se presentará en un sistema que actúa como repositorio en el cual se podrá gestionar, consultar, y acceder al contenido que estará debidamente separado por categorías dependiendo del mismo.
 
@@ -208,9 +224,9 @@ Explicado el problema y la situación, el proyecto es el siguiente, dado el gran
 
 
 
-# Estado del arte
+# Capítulo 2: Estado del arte
 
-## Concepto de _Cloud Computing_
+## 2.1 Concepto de _Cloud Computing_
 
 A pesar de ser una concepto que cada vez se está haciendo más popular la idea del _Cloud Computing_ sigue siendo, para algunos, una "tecnología" difícil de comprender. Para dejar claro este concepto empecemos con la definición, _Cloud Computing_ *no es una tecnología*.Es nuevo paradigma informático que permite ofrecer distintos servicios a través de la red. 
 
@@ -222,14 +238,15 @@ Dentro del concepto _Cloud_, podemos distinguir tres tipos según el tipo de ser
 * **_PaaS_** (Platform as a Service ). Por ejemplo _ec2_.
 
 
-## internet.org o Free Basics
+## 2.2 internet.org o Free Basics
 Este proyecto fue lanzado por Facebook el 20 de agosto 2013, su principal finalidad es llevar ciertos servicios de internet a países en vías de desarrollo, estos países no tiene la posibilidad de acceder a servicios básicos de internet. Entrando mas en detalle de lo que pretende hacer este proyecto, es llevar una aplicación móvil que permita acceder a ciertos servicios a estos países, la forma de transportarla no es mas que por redes móviles, para ello el proyecto se unió con ciertos proveedores de internet móvil para poder hacer llegar estos servicios a los países anteriormente nombrados. Para poder realizar este servicio se decidió lanzar un satélite que proporcionase esa conexión, SpaceX fue la empresa encargada de realizar esta tarea, por desgracia, este satélite nunca llego a estar en órbita ya que tuvo un accidente.
 
 ![](http://img01.ibnlive.in/ibnlive/uploads/2015/12/free-basics-vs-say-no-to-free-basics.jpg)
+<p class="footer_image">Imagen 4</p>
 
 Ahora bien, este sistema no ha sido muy bien aceptado en estos países, ya que aunque proporciona acceso a ciertas aplicaciones de forma gratuita, no es gratuito de forma completa, ya que Facebook puede acceder a todos los datos que pasen por su sistema y vender esta información. Este es el motivo principal de su rechazo en varios países del mundo, por ello algunos países como Egipto o India ya han bloqueado el uso de este sistema en sus países.
 
-## Outernet
+## 2.3 Outernet
 
 La empresa neoyorquina MDIF (Media Development Investment Fund) lanzó el proyecto Outernet Inc. cuya idea era permitir el acceso gratuito a Internet vía satélite. Colocaron varios microsatélites CubeSats que orbitan la Tierra para dar acceso público al ciberespacio,(de ahí el nombre de outernet). Su idea era permitir que internet llegara a paises con recursos limitados o en los que la censuda impide el acceso libre a Internet, como Cora del Norte o China, mediante una constelación de satélites de bajo coste.
 
@@ -238,57 +255,63 @@ La empresa neoyorquina MDIF (Media Development Investment Fund) lanzó el proyec
 Sudebut fue en 2015 y aunque ofrecer la web vía satélite a lugares a los que no llegan las líneas de comunicación habituales no es una idea nueva, por el momento es una solución cara y que en muchos casos tampoco asegura una gran velocidad. Mantener outernet en funcionamiento tendría unos costes que habría que seguir sufragando año a año.
 
 [https://www.mdif.org/outernet-providing-information-to-the-world-from-outer-space](https://www.mdif.org/outernet-providing-information-to-the-world-from-outer-space)
+<p class="footer_image">Imagen 5</p>
 
-## Project Loon (by Google)
+## 2.4 Project Loon (by Google)
 
 Project Loon es un proyecto que se conoce hace tiempo que fue ideado por Google a través del cual, usando globos, pretenden darle Internet gratuita a todo el mundo, centrandose sobre todo en zonas remotas o rurales donde no hay cobertura y, también, para que las personas puedan volver a tener Internet después de una catástrofe.
 
 Los globos, pueden dar conectividad a un área terrestre de aproximadamente 40km de diámetro, flotan en la estratósfera, por encima del nivel que utiliza el tráfico aéreo comercial y por encima de donde se producen los fenómenos meteorológicos. Entre 18 y 27km de altura. Desde Google se asociaron con empresas de telecomunicaciones para compartir el espectro celular y así permitir que las personas se conecten a la red del globo directamente desde sus teléfonos y cualquier dispositivo que tenga conectividad móvil 4G/LTE.
 
 ![](https://github.com/MutakamwoyoCloud/DocsMCloud/blob/master/images/projectLoon.jpg?raw=true)
+<p class="footer_image">Imagen 6</p>
  
 La energía usada por los dispositivos de los globos es impulsada a través de sus dos paneles solares que están en sus costados, posicionados en un ángulo empinado para que puedan capturar de forma efectiva la luz solar, en horas de sol pueden alcanzar los 100W de eergía permitiendo que sigan siendo funcionales durante la noche.
 
 Google comenzó el 17 de junio de 2013 un programa piloto en Nueva Zelanda, donde lanzaron a la estratosfera 12 globos.
 
 <div style="page-break-after: always;"></div>
+<div style="page-break-after: always;"></div>
 
-# Descripción
+# Capítulo 3: Descripción
 
 Con Mutokamwoyo Cloud pretendemos llevar a cabo un proyecto basado en el nuevo y famoso paradigma de Cloud Computing que sea capaz de hacer llegar recursos necesarios en sitios donde seria imposible conseguirlos de otra manera.
 
 Para poder llevar a cabo este proyecto hemos tenido que separar el proyecto en varias zonas, separadas geográficamente con un rol que interpretar en nuestro sistema Cloud y diseñar un protocolo de comunicaciones para ese sistema que nos sea válido.
 
-Es importante añadir que además de separar las distintas zonas del sistema Mutokamwoyo Cloud también planifica el diseño hardware y la arquitectura básica de la red donde se implementara por lo que el trabajo del proyecto a su vez tiene dos partes:
+Es importante añadir, que además de separar las distintas zonas del sistema, Mutokamwoyo Cloud también planifica el diseño hardware y la arquitectura básica de la red donde se implementará, por lo que el trabajo del proyecto a su vez tiene dos partes:
 
 * **Software:** El sistema operativo y el código de la aplicación que realizará la interacción con las distintas zonas y la definición del protocolo de comunicación.
-* **Hardware:** Maquinas, servidores que harán de host del sistema operativo junto con el código ya mencionado, además de los dispositivos necesarios para que sea posible la comunicación entre las zonas.
+* **Hardware:** Máquinas, servidores que harán de host del sistema operativo junto con el código ya mencionado, además de los dispositivos necesarios para que sea posible la comunicación entre las zonas.
 
-Para empezar a describir nuestro proyecto hemos decidido separar la descripcion en dos secciones pricipales:
+Para empezar a describir nuestro proyecto hemos decidido separar la descripción en tres secciones pricipales:
 
 * **Software**: Donde se describen todas las tecnologías utilizadas para la realizacion de este proyecto.
 * **Hardware**: Donde se describen cuales son los dispositivos hardware que se han decidido utilizar para la implantación del proyecto.
 * **Sistema**: Donde se describe en detalle los aspectos tecnicos del proyecto.
 
-## Software
+<div style="page-break-after: always;"></div>
+## 3.1 Software
 
 Al consistir en un proyecto cloud podría decirse que la parte software y la parte hardware son las dos de igual importancia. Sin embargo, como en este proyecto de fin de grado estamos **implementando nosotros mismos** el software que vamos a utilizar y escribiéndolo de cero, supone una carga de trabajo mucho mayor.
 
-Para ello, un controlador de versiones es indispensable, nosotros hemos utilizado **GIT** y hemos alojado todo el código en [https://github.com/MutakamwoyoCloud](https://github.com/MutakamwoyoCloud) y hemos aprovechado las diferentes herramientas que proporciona GitHub y el poderoso controlador de versiones GIT para organizar todo el desarrollo.
+Para ello, un controlador de versiones es indispensable, nosotros hemos utilizado **GIT** hemos alojado todo el código en [https://github.com/MutakamwoyoCloud](https://github.com/MutakamwoyoCloud) y hemos aprovechado las diferentes herramientas que proporciona GitHub y el poderoso controlador de versiones GIT para organizar todo el desarrollo.
 
 Una vez elegido el hosting, y el sistema controlador de versiones nos toca pensar en Frameworks y lenguajes, en MCloud nos hemos decidido por usar Python y JavaScript como lenguajes principales:
 
 
 ### Javascript
 ![](https://www.javatpoint.com/images/javascript/javascript_logo.png)
+<p class="footer_image">Imagen 7</p>
 
 Por lo popular que es y la facilidad que tiene para el desarrollo open source, nos permite tener una fuente de documentación muy amplia ademas de una variedad de frameworks muy buena.
 
-Con el hemos decidido usar famosos frameworks como pueden ser **Node** o **React**, hablaremos sobre ellos en las secciones correspondientes de la _zona cliente_.
+Con él hemos decidido usar famosos frameworks como pueden ser **Node** o **React**, hablaremos sobre ellos desde un punto de vista más técnico en las secciones correspondientes de la _zona cliente_.
 
 #### ReactJS.
                          
 .![React](http://enriquev.github.io/images/react.png)         
+<p class="footer_image">Imagen 8</p>
 
 
 El frontend está desarrollado con _ReactJS_ una librería  _JavaScript_ para el diseño de interfaces de usuario con un diseño modular basado en componentes. En lugar de escribir densos archivos de código podemos escribir varios trozos más pequeños y reutilizables, esto nos proporciona una forma sencilla y rápida de desarrollar aplicaciones de una sola página (SPA).
@@ -297,7 +320,7 @@ El frontend está desarrollado con _ReactJS_ una librería  _JavaScript_ para el
 
 **JSX** es una extensión de _JavaScript_ que fue escrita para ser utilizada con React. Su sintaxis muy parecida a HTML. Cuando decimos que _JSX_ es una extensión de _JavaScript_ quiere decir que no es un _JavaScript_ válido, los navegadores no pueden leerlo. Si un fichero _JavaScript_ contiene _JSX_ entonces este debe compilarse. Esto significa que antes de llegar al navegador un compilador traduce el JSX a JavaScript.
 
-**SPA**(aplicaciones de una sola página). Como su propio nombre indica es una aplicación en la que todo el contenido y las vistas son cargadas en la misma página. Esto rompe con la arquitectura y la forma de construir aplicaciones web a la que estábamos acostumbrados en las que por cada cambio que hacía que el navegador mostrara un página diferente.
+**SPA**(aplicaciones de una sola página). Como su propio nombre indica es una aplicación en la que todo el contenido y las vistas son cargadas en la misma página. Esto rompe con la arquitectura y la forma de construir aplicaciones web a la que estábamos acostumbrados en las que por cada cambio que se hacía el navegador mostraba un página diferente.
 Las [_SPA_](https://es.wikipedia.org/wiki/Single-page_application) no sólo permiten mejorar la experiencia de usuario si no que permiten un mantenimiento más sencillo y una reducción significativa en cuanto al almacenamiento de datos.
 
 **VIRTUAL DOM** La manipulación del [_DOM_](https://es.wikipedia.org/wiki/Document_Object_Model) (Document Object Model) es la arteria principal de las web interactivas. Desgraciadamente es también mucho más lento que la mayoría de las operaciones _JavaScript_ ya que la mayoría de _frameworks_ lo actualizan más de lo necesario. Aquí es donde React hace su magia. Podríamos considerar el _DOM VIRTUAL_ de React como una copia ligera del _DOM_. Cuando un elemento se renderiza el VIRTUAL DOM se actualiza completamente y React lo compara con el DOM real actualizando únicamente los elementos del _DOM_ que han cambiado.
@@ -306,10 +329,11 @@ Las [_SPA_](https://es.wikipedia.org/wiki/Single-page_application) no sólo perm
 
 #### Nodejs
 ![](http://thisdavej.com/wp-content/uploads/2016/02/nodejs-logo.png)
+<p class="footer_image">Imagen 9</p>
 
-Una vez explicada la interfaz de nuestra aplicación falta el núcleo de esta. A el núcleo que proceso todo y es el corazón de la zona cliente lo llamamos Core.
+Una vez explicada la interfaz de nuestra aplicación falta el núcleo de esta. Al núcleo que procesa todo y es el corazón de la zona cliente lo llamamos Core.
 
-El core de MCloud como ya sabemos también esta construido en javascript y debido al alto populismo y la cantidad de artículos que existen sobre el, el framework utilizado es NODEJS que nos deja unas nuevas librerías pontentes y fiables para trabajar con javascript de el lado del servidor.
+El core de MCloud como ya sabemos también esta construido en _JavaScript_ y debido al alto populismo y la cantidad de artículos que existen sobre el, el framework utilizado es _NodeJS_ que nos deja unas nuevas librerías pontentes y fiables para trabajar con _JavaScript_ del lado del servidor.
 
 
 ##### Que es?
@@ -318,19 +342,21 @@ Node.js® es un entorno de ejecución para JavaScript construido con el motor de
 
 ### Python
 ![](http://computerfloss.com/wp-content/uploads/2012/05/python-logo.png)
+<p class="footer_image">Imagen 10</p>
 
-Elegimos Python por ser un lenguaje simple, muy fácil de leer, algo muy relevante en un proyecto de software libre. Ademas al ser un lenguaje tan popular como JS nos da la posibilidad de tener una fuente de documentación muy amplia.
+Elegimos Python por ser un lenguaje simple, muy fácil de leer, algo muy relevante en un proyecto de software libre. Además al ser un lenguaje tan popular al igual que  _JavaScript_ nos da la posibilidad de tener una fuente de documentación muy amplia.
 
-Con el hemos usado librerías como Watchdog, o APIs para poder sacar información mas fácilmente de Wikipedia, hablaremos de ellas en sus correspondientes secciones.
+Con él hemos usado librerías como Watchdog, o APIs para poder sacar información mas fácilmente de Wikipedia, hablaremos de ellas en sus correspondientes capítulos.
 
 ### Software Libre y gestión de librerías externas
 
 En Mutokamwoyo Cloud creemos en el modelo de software libre, y sobre todo para un tipo de proyecto donde la caridad y ayudar a los demás es lo mas importante. Este paradigma comunitario encaja totalmente con nuestro proyecto y nos ayuda a la hora de trabajar, ya que podemos aprovechar todas las características de github y dejamos el código libre para que cualquier persona pueda colaborar en el proyecto de la forma que quiera.
 
-Otra de las características mas importantes del software libre que hemos podido aprovechar es la compartición de código, gracias a gente que tiene la misma vision que nosotros a la hora de construir software, hemos podido usar alguna librería externa junto con dos gestores de paquetes principales:
+Otra de las características mas importantes del software libre que hemos podido aprovechar es la compartición de código, gracias a gente que tiene la misma visión que nosotros a la hora de construir software, hemos podido usar alguna librería externa junto con dos gestores de paquetes principales:
 
 #### NPM
 ![](http://arunoda.me/images/blog/npm-love-github-thumb.png)
+<p class="footer_image">Imagen 11</p>
 
 Node package manager, es el gestor de paquetes por defecto de nodeJS, y seguramente el gestor mas utilizado por la facilidad que tienes para implementar cualquier proyecto sobre el tuyo.
 
@@ -369,7 +395,7 @@ scrapy==1.4.0
 ```
 
 <div style="page-break-after: always;"></div>
-## Hardware
+## 3.2 Hardware
 
 Debido a las circunstancias que nos encontramos en el poblado de Ngandanjika, más concretamente en la zona del cibercafé, zona designada para las labores relacionadas con internet, recurrimos a utilizar los siguientes medios:
 
@@ -380,7 +406,7 @@ Debido a las circunstancias que nos encontramos en el poblado de Ngandanjika, m�
 * Antenas WiFi de baja frecuencia para conectar redes a grandes distancias, ya que debemos plantear una etapa del proyecto en la que conectaremos el cibercafé al hospital.
 Un servidor alojado en España que se encargaría de realizar las peticiones del servidor en el Congo con el fin de optimizar el uso de la red y de los recursos.
 
-### Material y consideraciones
+### 3.2.1 Material y consideraciones
 Debido a las dificultades a las que se tiene que enfrentar el proyecto, como la escasez de electricidad y el bajo presupuesto, optamos por la construcción de la intranet mediante miniordenadores de bajo coste y repetidores tipo Airfiber Wireless.
 
 Para elegir el modelo de miniordenador, buscamos la opción más ajustada en relación potencia-precio del mercado. Elegimos la Odroid-XU4 ya que satisface las necesidades de potencia del proyecto teniendo un precio ajustado.
@@ -411,7 +437,7 @@ A la hora de construir cada uno de los servidores utilizaremos 4 Odroid-XU4 por 
 
 
 Distinguimos dos etapas para la implementación _Hardware_:
-1. **Implantación en el cibercafé**: Modelo básico de componentes mostrados en la [Figura 1] con un solo puesto montado en el cibercafé con todos los servicios disponibles, sin utilizar repetidores ni estar conectado a otro lugar.
+1. **Implantación en el cibercafé**: Modelo básico de componentes mostrados en la [Figura 1] con un sólo puesto montado en el cibercafé con todos los servicios disponibles, sin utilizar repetidores ni estar conectado a otro lugar.
 
 ![image1]
 <p class="footer_image">Figura 2: Presupuesto cibercafé</p>
@@ -428,7 +454,7 @@ A continuación presentamos una lista con los componentes _Hardware_ necesarios 
 
 
 
-### Intranet del proyecto
+### 3.2.2 Intranet
 ![image3]
 <p class="footer_image">Figura 4: Mapa poblado(República democrática del Congo)</p>
 
@@ -450,7 +476,7 @@ En la fase de ampliación se pretende dar mayor cobertura a la zona, para ello s
 
 
 
-## Sistema
+## 3.3 Sistema
 
 En esta sección de la memoria se procederá a explicar en detalle todo lo relacionado con el sistema que se ha desarrollado, para empezar, este sistema esta separado en dos secciones principales como podemos ver en la [figura 5]:
 
@@ -459,34 +485,50 @@ En esta sección de la memoria se procederá a explicar en detalle todo lo relac
 
 * Zona cliente
 
-En nuestro sistema, esta sera la zona que no disponga de banda ancha y su población no tenga acceso a internet, en nuestro caso esa zona es el Congo, en ella dispondremos como mínimo de una maquina con acceso a datos a través del satélite de una forma muy lenta con alto coste y a unas horas determinadas del día.
+En nuestro sistema, esta será la zona que no disponga de banda ancha y su población no tenga acceso a internet, en nuestro caso esa zona es el Congo, en ella dispondremos como mínimo de una máquina con acceso a datos a través del satélite de una forma muy lenta con alto coste y a unas horas determinadas del día.
 
-El sistema operativo utilizado sera una distribución GNU/Linux como Ubuntu, la maquina correrá dos procesos para nuestra zona cliente, uno de interfaz gráfica que permite a otros clientes conectarse remotamente a la GUI de la aplicación y el proceso core que ejecutara las distintas acciones necesarias del sistema que corren por debajo (demonio).
+El sistema operativo utilizado sera una distribución GNU/Linux como Ubuntu, la máquina correrá dos procesos para nuestra zona cliente, uno de interfaz gráfica que permite a otros clientes conectarse remotamente a la GUI de la aplicación y el proceso core que ejecutará las distintas acciones necesarias del sistema que corren por debajo (demonio).
 
-Para desarrollar el software de la zona cliente como ya hemos dicho Javascript sera nuestro lenguaje principal, la zona cliente ademas deberá de tener algún tipo de conexión exterior por mala que sea, en nuestro caso usamos un satélite que ya se encuentra disponible y dispositivos hardware inalámbricos que nos permitan extender una intranet de la capacidad deseada.
+Para desarrollar el software de la zona cliente como ya hemos comentado en el cápitulo anterior _JavaScript_ será nuestro lenguaje principal, la zona cliente ademas deberá de tener algún tipo de conexión exterior por mala que sea, en nuestro caso usamos un satélite que ya se encuentra disponible y dispositivos hardware inalámbricos que nos permitan extender una intranet de la capacidad deseada.
 
 * Zona Proovedor
 
-Esta parte del sistema se instalara en una zona que tenga disponible banda ancha a internet como puede ser ADSL, VDSL o fibra optica, en nuestro caso la zona proovedor se encontrara en una empresa de Madrid con disponibilidad de internet, el despliegue en fase de produccion es recomendable de que se haga en una maquina virtual o container para conseguir una capa de abstraccion portable de esta parte de la aplicacion.
+Esta parte del sistema se instalará en una zona que tenga disponible banda ancha a internet como puede ser ADSL, VDSL o fibra óptica, en nuestro caso la zona proovedor se encontrará en una empresa de Madrid con disponibilidad de internet, el despliegue en fase de producción es recomendable que se haga en una maquina virtual o container para conseguir una capa de abstracción portable de esta parte de la aplicación.
 
-El sistema operativo utilizado sera una distribucion de GNU/Linux como puede ser Debian o Ubuntu, sobre ella correremos un proceso de Python que se encargara de manejar el acceso real a los recursos solicitados por la zona cliente, aunque la zona cliente tenga una mala conexion y solo pueda acceder a internet a determinadas horas del dia, la zona proovedor sin embargo estara activa las 24h y no tendra ninguna restriccion a la hora de acceder al contenido.
+El sistema operativo utilizado será una distribución de GNU/Linux como puede ser Debian o Ubuntu, sobre ella correremos un proceso de Python que se encargará de manejar el acceso real a los recursos solicitados por la zona cliente, aunque la zona cliente tenga una mala conexion y solo pueda acceder a internet a determinadas horas del día, la zona proovedor sin embargo estará activa las 24h y no tendrá ninguna restricción a la hora de acceder al contenido.
+
+### Funcionamiento
+
+MCloud no solo funciona como un proveedor de internet en sitios donde hay difícil acceso, también gestiona el modo en el que se va a realizar la sincronización.
+
+Como ya sabemos, el sistema está compuesto por varios módulos, un ejemplo podría ser Wikipedia y YouTube. Las peticiones de Wikipedia entonces al ser de finalidad didáctica deberían tener preferencia sobre las otras, al igual que el módulo Vademécum (medicina) que independientemente de las demás peticiones se actualizara automáticamente para que los usuarios puedan conseguir información sobre los medicamentos.
+
+<img class="caso_de_uso_modelo" src="DocsMCloud/images/diagrama_completo.png"/>
+<p class="footer_image">Figura 6: Esquema del directorio</p>
+
+Debido al problema horario y que la descarga solo se efectuara a determinadas horas, MCloud tiene que contar con un sistema de cola que guarde preferencia sobre ciertos tipos de peticiones y como no sobre la hora a la que se pidió o lo que es lo mismo, el orden de prioridad sin contar el tipo lo da la hora en el que la realices. Esto no es suficiente si queremos tener en cuenta que habrá peticiones para el ocio, para la educación y para la medicina.
+
+Para solucionar este problema MCloud tiene un sistema de prioridades. Todas las peticiones se encolaran de igual forma solo que las de medicina (Vademécum) se descargaran automáticamente antes de cualquier otro procesado y las de Wikipedia tendrán prioridad sobre las de YouTube.
+
 
 ### Directorio
-Organizar el directorio de trabajo de este sistema no es tarea fácil como podemos ver en la [figura 5], usamos varios lenguajes y en cada uno tiene que quedar bien separada cada parte correspondiente. Para poder agilizar esta tarea hemos usado la aplicación **Create-React-App** que nos brinda una arquitectura base para la parte de la **GUI**, esta organizado con web pack y nos permite tener separadas algunas zonas importantes como la carpeta public.
+Organizar el directorio de trabajo de este sistema no es tarea fácil como podemos ver en la [figura 5], usamos varios lenguajes y en cada uno tiene que quedar bien separada cada parte correspondiente. Para poder agilizar esta tarea hemos usado la aplicación _Create-React-App_ que nos brinda una arquitectura base para la parte de la _GUI_, está organizado con _Webpack_ y nos permite tener separadas algunas zonas importantes como la carpeta public.
 
-Una vez teniendo la base, hemos adaptado nosotros nuestra arquitectura creando las carpetas para los demás sistemas que queremos conectar como pueden ser el back End o la parte proveedor, todo organizado de una forma en la que se intenta que nunca tengas problema en reconocer la zona en la que estas y su código.
+Una vez teniendo la base, nosotros hemos adaptado nuestra arquitectura creando las carpetas para los demás sistemas que queremos conectar como pueden ser el _back-end_ o la parte proveedor, todo organizado de una forma en la que se intenta que nunca tengas problema en reconocer la zona en la que estas y su código.
 
 ![image5]
-<p class="footer_image">Figura 6: Esquema del directorio</p><div style="page-break-after: always;"></div>
+<p class="footer_image">Figura 6: Esquema del directorio</p>
+<div style="page-break-after: always;"></div>
 
-### Comunicacion
+### 3.3.1 Comunicación
 
-#### Abstraccion de FTP
+#### Abstracción de FTP
 ![](http://asir.maristak.com/wp-content/uploads/2016/12/unnamed.png)
+<p class="footer_image">Imagen 12</p>
 
-Ninguno de las dos zonas serviría para nada si no diseñamos un protocolo de comunicación para poder mantener el flujo de funcionamiento de MCloud.
+Ninguna de las dos zonas serviría para nada si no diseñamos un protocolo de comunicación para poder mantener el flujo de funcionamiento de MCloud.
 
-En MCloud hemos optado por elegir FTP como la tecnología que se encuentra debajo nuestra que se encargue de transferir el mínimo numero de bytes de extremo a extremo.
+En MCloud hemos optado por elegir FTP como la tecnología que se encuentra debajo nuestra para que se encargue de transferir el mínimo número de bytes de extremo a extremo.
 
 
 Cita de Wikipedia:
@@ -496,12 +538,13 @@ _FTP (siglas en inglés de File Transfer Protocol, 'Protocolo de Transferencia d
 
 #### Encapsulando la información
 ![](https://www.percona.com/sites/default/files/json-logo.png)
+<p class="footer_image">Imagen 13</p>
 
 
 
-Desde que hemos hablado de hacer toda la parte cliente en el lenguaje javascript y con mongodb es evidente que un objeto de encapsulación como puede ser JSON era la respuesta evidente en cuanto a cualquier tipo de planteamiento que haga referencia a la forma de el envio de información.
+Desde que hemos hablado de hacer toda la parte cliente en el lenguaje _JavaScript_ y con _Mongodb_ es evidente que un objeto de encapsulación como puede ser _JSON_ era la respuesta evidente en cuanto a cualquier tipo de planteamiento que haga referencia a la forma de el envío de información.
 
-En MCloud transmitiremos todo a base de JSON con la mínima información necesaria que sea posible. Finalmente para poder enviar la información de la manera mas optima posible se decidió empaquetar todo en el formato tar.gz, esta decision de diseño es debida a la escasa subida y bajada del que disponen las zonas clientes de MCloud.
+En MCloud transmitiremos todo a base de _JSON_ con la mínima información necesaria que sea posible. Finalmente para poder enviar la información de la manera mas óptima posible se decidió empaquetar todo en el formato tar.gz, esta decisión de diseño es debida a la escasa subida y bajada del que disponen las zonas clientes de MCloud.
 
 #### Reglas
 
@@ -509,14 +552,14 @@ El conjunto de reglas que define nuestro protocolo es el siguiente:
 
 ##### Push
 
-Operación de escritura sobre el proveedor, itera en orden sobre toda las peticiones que se encuentran disponibles y las envía al Proveedor para que este las pueda almacenar y posteriormente procesar.
+Operación de escritura sobre el proveedor, itera en orden sobre todas las peticiones que se encuentran disponibles y las envía al Proveedor para que este las pueda almacenar y posteriormente procesar.
 
 
 ##### Fetch
 Operación que pregunta al proveedor por paquetes listos para descargar, nos asegura mantener el orden de peticiones según su relevancia a la hora de descargar paquetes.
 
 ##### Pull
-Operación de bajada de datos, nos permite descargar del proveedor los distintos paquetes con toda la información necesaria, es necesario realizar antes la operación fetch para saber que paquetes y en que orden hay que descargar.
+Operación de bajada de datos, nos permite descargar del proveedor los distintos paquetes con toda la información necesaria, es necesario realizar antes la operación fetch para saber qué paquetes y en qué orden hay que descargar.
 
 ##### Flush
 Final de la transacción MCloud de extremo a extremo, una vez que se ha hecho correctamente el intercambio de paquetes esta acción realiza un borrado de todos las peticiones o paquetes que sobran del protocolo de comunicación.
@@ -524,18 +567,18 @@ Final de la transacción MCloud de extremo a extremo, una vez que se ha hecho co
 <div style="page-break-after: always;"></div>
 ### Zona cliente
 
-Por si no ha quedado claro al dividir nuestro sistema cloud la **zona cliente** es la parte de nuestro sistema que tiene que ser instalada en una zona sin acceso a internet, ya sea por problemas geográficos, económicos o de no tener la tecnología suficiente. La zona cliente funcionara a su vez a modo de **Intranet** proporcionando así ademas del servicio primario de la aplicación otro servicio cloud **privado** que actuara sobre esa intranet de modo que cualquiera pueda tener acceso a esos recursos.
+Por si no ha quedado claro, a la hora de dividir nuestro sistema cloud, la **zona cliente** es la parte de nuestro sistema que tiene que ser instalada en una zona sin acceso a internet, ya sea por problemas geográficos, económicos o de no disponer de la tecnología suficiente. La zona cliente funcionará a su vez a modo de **Intranet** proporcionando así, además del servicio primario de la aplicación, otro servicio cloud **privado** que actuará sobre esa intranet de modo que cualquiera pueda tener acceso a esos recursos.
 
-Organizar el Stack de la aplicación cliente utilizando frameworks como React o Node no es tarea facil, una de las formas que hemos utilizado para organizar el proyecto es usar la conocida librería create-react-app, con ella podemos organizar la estructura de react de una forma muy simple, además de que nos vienen los scripts preparados tanto como para desarrollar la aplicación, para testearla, pasarla a modo producción e incluso un servidor montado sobre el que organizar todo el front-end con Webpack.
+Organizar el Stack de la aplicación cliente utilizando frameworks como _React_ o _Node_ no es tarea facil, una de las formas que hemos utilizado para organizar el proyecto es usar la conocida librería _create-react-app_, con ella podemos organizar la estructura de _React_ de una forma muy simple, además de que nos proporciona los scripts preparados, tanto como para desarrollar la aplicación, para testearla, pasarla a modo producción e incluso un servidor montado sobre el que organizar todo el _front-end_ con _Webpack_.
 
 ![](http://i.imgur.com/15qu4FC.png)
 
 
 Esto nos facilita mucho las cosas, sin embargo existe un **problema**.
-* Nuestra aplicación además de la parte visual de **React**, requiere un gran modelo por detrás (backend) creado con **Node**, pero nuestra aplicación ya tiene webpack por defecto y no habría forma de comunicar las dos partes.
+* Nuestra aplicación además de la parte visual de **React**, requiere un gran modelo por detrás (_back-end_) creado con **_Node_**, pero nuestra aplicación ya tiene _Webpack_ por defecto y no habría forma de comunicar las dos partes.
 
 
-Para resolver esto, como podemos ver en la [figura 6] finalmente se ha optado por una arquitectura en la que el usuario al interactuar con el frontend de la aplicación manda proxy requests al sistema backend funcionando en otro proceso del servidor.
+Para resolver esto, como podemos ver en la [figura 6] finalmente se ha optado por una arquitectura en la que el usuario al interactuar con el _front-end_ de la aplicación manda proxy requests al sistema _back-end_ funcionando en otro proceso del servidor.
 
 ![image6]
 <p class="footer_image">Figura 7: Peticiones Cliente <-> Proveedor</p>
@@ -544,12 +587,12 @@ Una vez solucionada esta parte requeriremos de otro ordenador con banda ancha qu
 
 Algunos de los aspectos principales del cliente de MCloud son:
 
-  * Necesidad de una maquina situada en la zona cliente(congo)
-  * Ejecuta dos servicios concurrentemente usando JavaScript como lenguaje principal
-  * Para organizar los distintos tipos de peticiones, consultas y almacenamiento de datos se este sistema usa **Mongodb**
-  * Es aconsejable que tenga al menos dos tarjetas de red si es un entorno grande
-  * Se crea un protocolo de comunicación MCloud alrededor de ftp
-  * En nuestros esquemas mostrados en la [figura 7] se usa el satélite como el medio de conexión de alto coste y bajo rendimiento
+  * Necesidad de una máquina situada en la zona cliente(Congo).
+  * Ejecuta dos servicios concurrentemente usando _JavaScript_ como lenguaje principal.
+  * Para organizar los distintos tipos de peticiones, consultas y almacenamiento de datos se este sistema usa **_Mongodb_**.
+  * Es aconsejable que tenga al menos dos tarjetas de red si es un entorno grande.
+  * Se crea un protocolo de comunicación MCloud alrededor de _ftp_.
+  * En nuestros esquemas mostrados en la [figura 7] se usa el satélite como el medio de conexión de alto coste y bajo rendimiento.
 
 ![image7]
 <p class="footer_image">Figura 8: Estructura cliente</p>
@@ -557,9 +600,9 @@ Algunos de los aspectos principales del cliente de MCloud son:
 
 
 
-#### Arquitectura cliente
+#### 3.3.2.1 Arquitectura cliente
 
-Como ya hemos comentado el cliente esta montado sobre Frameworks Javascript (explicaremos mas detalladamente las distintas partes de la zona cliente mas adelante), el siguiente diagrama [figura 9] nos muestra de forma general como funciona el flujo de llamadas y los distintos componentes que lo forman:
+Como ya hemos comentado, el cliente esta montado sobre _Frameworks_ _JavaScript_ (explicaremos más detalladamente las distintas partes de la zona cliente en las próximas secciones), el siguiente diagrama [figura 9] nos muestra de forma general como funciona el flujo de llamadas y los distintos componentes que lo forman:
 
 ![image8]
 <p class="footer_image">Figura 9: Diagrama clases zona cliente</p>
@@ -570,21 +613,33 @@ En este esquema podemos apreciar:
 
 Proceso (3000) creado con el bundler webpack que actúa como interfaz de la aplicación, los usuarios clientes del sistema cloud podrán lanzar peticiones HTTP (GET) sobre este proceso. En esta parte del código encontramos un router para el proceso 3000 y módulos de interfaz gráfica que desarrollaremos según la necesidad.
 
-Las peticiones recibidas por el puerto GUI 3000 son reenviadas de inmediato para el core o aceptadas en caso de que sea una petición de cambiar de vista a el router (routes.js)
+Las peticiones recibidas por el puerto _GUI_ 3000 son reenviadas de inmediato para el core o aceptadas en caso de que sea una petición de cambiar de vista a el router (routes.js)
 
 ##### Core
 
-Proceso (3001) corriendo el motor nodejs que actúa como backend de la aplicación, recibirá peticiones reenviadas de la GUI o peticiones normales HTTP. El core además de recibir peticiones tendrá una arquitectura modular con componentes que realizaran la lógica necesaria de la aplicación cloud, pueden ser modulos de cualquier forma (acceso de discos o File system, comunicación, manejo del so...).
+Proceso (3001) corriendo el motor _Nodejs_ que actúa como _back-end_ de la aplicación, recibirá peticiones reenviadas de la GUI o peticiones normales HTTP. El core además de recibir peticiones, tendrá una arquitectura modular con componentes que realizaran la lógica necesaria de la aplicación cloud, pueden ser módulos de cualquier forma (acceso de discos o File system, comunicación, manejo del so...).
 
-Una vez sabido el comportamiento del sistema cliente vamos a explicar sus componentes de forma mas especifica.
+Una vez conocido el comportamiento del sistema cliente vamos a explicar sus componentes de forma más específica.
 
-#### GUI
+#### 3.3.2.2 GUI
+
+##### Funcionamiento básico
+
+El front-end de una aplicación suele ser muy característico, en nuestro caso hemos tenido que usar alguna librería externa que se encargue del análisis de código para poder hacer todo correctamente.
+
+Para poder gestionar el enrutado de paquetes, hemos decidido instalar [_Browserify_](http://browserify.org/), este paquete nos permite realizar _require_ de cualquier modulo que tengamos instalado de forma rápida.
+```javascript
+    var [nombre] = require('nombreModulo');
+    var [nombreComponente] = require('[nombreModulo]').[componente];
+```
+* Por último, como compilador, es necesario instalar [_Babel_](http://babeljs.io/), como se mencionó en la _sección 3.1_ más concretamente en el apartado de _ReactJS_ necesitamos traducir el código JSX a JavaScript para que pueda ser interpretado por el navegador.
+
 
 ##### Estructura de la aplicación.
 
 La aplicación corre sobre el puerto 3000, React se encarga de dejarnos una arquitectura que nos permite definir módulos visuales para poder representar la interfaz de la aplicación.
 
-Su desarrollo es imprescindible ya que es la manera que tiene el usuario de mandar instrucciones al core de MCloud como podemos ver en el diagrama que se nos muestra en la [figura 10], tiene un diseño muy básico que satisfaga a pantallas de baja resolución.
+Su desarrollo es imprescindible ya que es la manera que tiene el usuario de mandar instrucciones al core de MCloud, como podemos ver en el diagrama que se nos muestra en la [figura 10], hemos escogido un diseño muy básico que satisfaga a pantallas de baja resolución.
 
 ![image9]
 <p class="footer_image">Figura 10: Estructura Zona cliente</p>
@@ -609,11 +664,11 @@ Su desarrollo es imprescindible ya que es la manera que tiene el usuario de mand
 * React_Notification-System
 * Fixed-data-table
 * jQuery
-#### Peticiones
+#### 3.3.2.2.1 Módulo Peticiones
 
 Este es el componente principal en el cual se representa el formulario para solicitar las nuevas peticiones de búsqueda y una tabla con los resultados (si los hubiera).
-Como se comentó en la sección ReactJs del capítulo de Software una de las ventajas más destacadas es que los componentes que lo forman son reutilizables y muy fáciles de mantener al estar divididos en porciones pequeñas, por este hecho en concreto nos sirve para manejar tanto las peticiones del módulo de _Wikipedia_ como las de _YouTube_.
-Este componente está formado por otros dos _NameForm_ y _Table_ que veremos más en detalle en la siguiente sección.
+Como se comentó en la _sección 3.1_ una de las ventajas más destacadas es que los componentes que lo forman son reutilizables y muy fáciles de mantener al estar divididos en porciones pequeñas, por este hecho en concreto nos sirve para manejar tanto las peticiones del módulo de _Wikipedia_ como las de _YouTube_.
+Este componente está formado por otros dos _NameForm_ y _Table_ que veremos más en detalle a lo largo de esta sección.
 
 #### Métodos.
 
@@ -818,9 +873,9 @@ Esta método muestra la tabla de resultados en caso de que los haya, si no, en l
 ``` 
     
 <p class="footer_image">Figura 11: Tabla resultados busqueda</p>
-#### Result
+#### 3.3.2.2.2 Módulo Resultados 
 
-Este es el componente más sencillo de todos, podríamos decir que es el componente mínimo que podemos crear en _ReactJS_, ya que su única funcionalidad es mostrar información los únicos métodos que tiene son el _constructor_ y el render para mostrar la información en formato _HTML_.
+Este es el componente más sencillo de todos, podríamos decir que es el componente mínimo que podemos crear en _ReactJS_, ya que su única funcionalidad es mostrar información, los únicos métodos que tiene son el _constructor_ y el _render_ para mostrar la información en formato _HTML_.
 
 #### Métodos
 
@@ -863,62 +918,62 @@ En la [figura 12] se refleja la vista del componente, siguiendo con el ejemplo d
   }
 ```
 
-![image12]
-<p class="footer_image">Figura 12: Muestra datos wikipedia</p>
+![image11]
+<p class="footer_image">Figura 11: Muestra datos wikipedia</p>
 
  <div style="page-break-after: always;"></div>
-#### Core
+#### 3.3.2.3 Core 
 
 ##### Estructura
 
-Gracias a nuestro ecosistema nodeJS podemos hacer un desarrollo ligero y directo con un flujo de ejecución controlado.
+Gracias a nuestro ecosistema _NodeJS_ podemos llevar a cabo un desarrollo ligero y directo con un flujo de ejecución controlado.
 
-Las principales características de nuestro core son:
+Las principales características de nuestro _core_ son:
 
 ###### Servidor Rest HTTP: server.js
 
-Lo primero que buscamos en el cliente de este sistema es un proceso o servicio que atienda peticiones de los usuarios, lo mas sencillo para lograr esto es el ya bien conocido servidor HTTP, estas palabras en nodejs nos llevaron a Express una gran librería que nos da justamente eso, los métodos necesarios para tener un servicio de escucha atendiendo peticiones de la manera mas ligera posible.
+Lo primero que buscamos en el cliente de este sistema es un proceso o servicio que atienda peticiones de los usuarios, lo más sencillo para lograr esto, es el ya bien conocido servidor _HTTP_, estas palabras en _NodeJS_ nos llevaron a _Express_ una gran librería que nos da justamente eso, los métodos necesarios para tener un servicio de escucha atendiendo peticiones de la manera más ligera posible.
 
-Este entonces es el primer modulo de nuestro core a partir de el funciona todo el sistema, este proceso escuchara por el puerto 3001 y se comunicara automáticamente con el puerto 3000 reservado para la GUI. 
+Este entonces, es el primer módulo de nuestro core, a partir de él funciona todo el sistema, este proceso escuchará por el puerto 3001 y se comunicará automáticamente con el puerto 3000 reservado para la GUI. 
 
-El modulo consiste en un servicio de escucha http con los métodos para contestar a todas las posibles peticiones, al ser el comienzo de la ejecución de el core se encargara también de crear el resto de módulos ademas de cargar posibles configuraciones.
-
-
-###### Modulo principal:
-
-El modulo principal encargado de la funcionalidad de la parte cliente de MCloud es el manejador de peticiones.
-Se encargara del manejo de peticiones, su orden, el encapsulamiento de estas dentro de paquetes... El manejador de peticiones se dedicara a recoger la información brindada por nuestro servidor y convertirla en paquetes que almacenara en el sistema de ficheros de nuestro so.
-
-En el también podremos definir el horario de envío de peticiones de MCloud y se encargara de todas las operaciones con archivos binarios como puede ser la compression o descompresión de archivos.
-
-Este modulo es el encargado de ejecutar los demás programas módulos para MCloud.
-
-###### Modulo comunicación:
-
-El modulo de comunicación es ftpwrapper, es un programa estático que envuelve el protocolo normal File Transmission Protocol y agrega el código de el propio protocolo que usamos en MCloud para la transferencia de peticiones.
-
-Como ya hemos dicho, el se dedicara de hacer llegar las peticiones al proveedor el que tendrá que tener un servidor ftp en escucha para atender las peticiones de este cliente.
-
-###### Modulo Almacenamiento:
-
-Este seria el ultimo modulo principal de el core de el cliente, el se encargara de la tarea de almacenar todos los datos obtenidos delegando su almacenamiento final en disco a un servicio Mongodb personalizado para MCloud.
-
-Contiene los métodos necesarios para guardar información con mongodb y también la de su acceso o modificación.
+El módulo consiste en un servicio de escucha http con los métodos para contestar a todas las posibles peticiones, al ser el comienzo de la ejecución del core, se encargará también de crear el resto de módulos además de cargar posibles configuraciones.
 
 
+###### Módulo principal:
+
+El módulo principal encargado de la funcionalidad de la parte cliente de MCloud es el manejador de peticiones.
+Se encargará, como su propio nombre indica ,del manejo de peticiones, gestionar, ordenar, encapsularlas dentro de paquetes... El manejador de peticiones se dedicará a recoger la información brindada por nuestro servidor y convertirla en paquetes que almacenará en el sistema de ficheros de nuestro _SO_.
+
+En él también podremos definir el horario de envío de peticiones de MCloud y se encargará de todas las operaciones con archivos binarios como puede ser la compressión o descompresión de archivos.
+
+Este módulo actúa como una especia de controlador, ya que es el encargado de ejecutar al resto de programas/módulos para MCloud.
+
+###### Módulo comunicación:
+
+El módulo de comunicación es _ftpwrapper_, es un programa estático que envuelve el protocolo normal File Transmission Protocol y agrega el código de el propio protocolo que usamos en MCloud para la transferencia de peticiones.
+
+Como ya hemos dicho, este se dedicará a hacer llegar las peticiones al proveedor, que tendrá que tener un servidor ftp en escucha para atender las peticiones de este cliente.
+
+###### Módulo Almacenamiento:
+
+Este sería el último módulo principal de el core del cliente, se encargará de la tarea de almacenar todos los datos obtenidos delegando su almacenamiento final en disco a un servicio _Mongodb_ personalizado para MCloud.
+
+Contiene los métodos necesarios para guardar información con _mongodb_ y también la de su acceso o modificación.
 
 
 
 
 
 
-##### Servidor HTTP
+
+
+##### 3.3.2.3.1 Servidor web (HTTP)
 
 Dependencias: 
 * ExpressJS
 * fs de node
 
-Clase principal del backend de la aplicación, en ella se encuentra el punto de entrada del motor node, y manejaremos todo lo relacionado a la infraestructura web, ayudándonos para ello de la librería Express.
+Clase principal del back-end de la aplicación, en ella se encuentra el punto de entrada del motor node, y manejaremos todo lo relacionado con la infraestructura web, ayudándonos para ello de la librería _Express_.
 
 Es responsable de la creación de los demás módulos, pero sobre todo el módulo principal (petitionhandler.js) antes de ponerse a la escucha de peticiones, para ello realiza una carga del código de los demás basándose en un archivo de configuración que se utiliza para parametrizar la parte cliente en función de sus necesidades:
 
@@ -945,11 +1000,11 @@ if (process.env.NODE_ENV === 'production') {
 }
 ```
 
-Express nos permite con sus métodos manejar un servidor que responda a peticiones web, en MCloud hemos creado una interfaz minimalista que reciba las peticiones de la parte GUI e interactúe con el corem a continuación exponemos un ejemplo de uso que describe a grandes rasgos la manera que tenemos de responder las peticiones por parte del cliente.
+_Express_ nos permite con sus métodos, manejar un servidor que responda a peticiones web, en MCloud hemos creado una interfaz minimalista que reciba las peticiones de la parte _GUI_ e interactúe con el _core_. A continuación exponemos un ejemplo de uso que describe a grandes rasgos la manera que tenemos de responder las peticiones por parte del cliente.
 
 ###### Ejemplo de uso
 
-En server.js podemos escribir todo lo relacionado con la API web de una forma sencilla, una forma de hacer que nuestra aplicación respondiera a la petición get de nuestra aplicacion en la ruta /api seria:
+En server.js podemos escribir todo lo relacionado con la web API de una forma sencilla, una forma de hacer que nuestra aplicación respondiera a la petición get de nuestra aplicacion en la ruta /api sería:
 
 
 ```javascript
@@ -962,7 +1017,7 @@ app.get('/api', (req, res) => {
 });
 
 ```
-**req** es un objeto que contiene información sobre las peticiones HTTP generadas en ese evento, **res** Es el objeto que vas a construir en respuesta a esa petición.
+**req** es un objeto que contiene información sobre las peticiones HTTP generadas en ese evento, **res**. Es el objeto que se va a construir en respuesta a esa petición.
 
 
 A continuación, vamos a enumerar los distintos puntos que tiene el servidor para contestar a las peticiones: 
@@ -1002,25 +1057,25 @@ Son de tipo Get para su acceso a través de URL, sirven para comunicarse con el 
 
 
 
-##### Modulo Principal
+##### 3.3.2.3.2 Módulo principal
 
 Dependencias: 
 * modulo Archiver.
 * fs de node
 
-Clase de la parte backend de la aplicación que se encargará de manejar las peticiones que se van a enviar al otro extremo y comprimirlas en paquetes.
+Clase de la parte back-end de la aplicación que se encargará de manejar las peticiones que se van a enviar al otro extremo y comprimirlas en paquetes.
 
-Es el modulo principal del core, se encargara de manejar otros módulos al igual de atender a las peticiones que le pase nuestro servidor.
+Es el módulo principal del core, se encargará de manejar otros módulos al igual de atender a las peticiones que le pase nuestro servidor.
 
 **Constructor**
 
 Usado para instanciar un objeto manejador de peticiones.
-El parámetro package_size sirve para determinar el tamaño que va a tener en peticiones cada paquete comprimido.
+El parámetro _package_size_ sirve para determinar el tamaño que va a tener en peticiones cada paquete comprimido.
 packa_size = 3 significa que cada paquete va a tener 3 peticiones.
 
-qoldix y qnewidx son indices que nos sirven para saber el estado o el número de elementos de nuestra cola, qstorage será la memoria que guarde las preparadas en la cola preparadas para ser encoladas mientras que _petitions se encargará de tener guardadas en memoria las peticiones hasta que se alcance el número de paquetes deseado.
+_qoldix_ y _qnewidx_ son índices que nos sirven para saber el estado o el número de elementos de nuestra cola, _qstorage_ será la memoria que guarde las que ya están listas en la cola preparadas mientras que _petitions_ se encargará de tener guardadas en memoria las peticiones hasta que se alcance el número de paquetes deseado.
 
-La relación del modulo principal con el modulo de almacenamiento es 1:1 por lo tanto sera también el encargado de crearlo y su control.
+La relación del módulo principal con el módulo de almacenamiento es 1:1 por lo tanto sera también el encargado de crearlo y su control.
 
 ```javascript
 var PH = module.exports = function(package_size){
@@ -1036,19 +1091,20 @@ var PH = module.exports = function(package_size){
 };
 ```
 
-##### Mecanica Principal del modulo
+##### Mecanica Principal del módulo
 
 ###### Crear Paquete
 
 Función privada de la clase que se encarga de generar un paquete con el identificador (id) de la petición pasado por parámetros y la referencia a memoria (petitions) donde se encuentren nuestras peticiones almacenadas.
 
 En su funcionamiento:
-* Crea un evento para inyectar codigo una vez de que el paquete se haya creado:
-   * comprueba posibles errores
-   * crea un stream de escritura en el que escribirá dentro de los binarios
-   * Cerramos el stream
-   * Juntamos todas las peticiones para la compresión
-* Insertamos en la colección fetch del modelo de datos nuestro package id 
+
+* Crea un evento para inyectar código una vez de que el paquete se haya creado:
+   * Comprueba posibles errores.
+   * Crea un stream de escritura en el que escribirá dentro de los binarios.
+   * Cerramos el stream.
+   * Juntamos todas las peticiones para la compresión.
+* Insertamos en la colección fetch del modelo de datos nuestro package id. 
 
 ```javascript
 //this function create a package and enqueue
@@ -1082,15 +1138,18 @@ self.data.do();
 
 ###### Recepción de paquete
 
-Función privada de la clase que se encarga de descomprimir todo lo que se encuentre en la ./pull/ y almacenar todos los json resultantes con los datos en la base de datos. Elimina todos los archivos descargados y descomprimidos cuando estos se han guardado en la base de datos.
+Función privada de la clase que se encarga de descomprimir todo lo que se encuentre en la ./pull/ y almacenar todos los _JSON_ resultantes con los datos en la base de datos. Elimina todos los archivos descargados y descomprimidos cuando estos se han guardado en la base de datos.
 
 En su funcionamiento:
-* Compramos el sistema de ficheros (carpeta pull)
+
+* Compramos el sistema de ficheros (carpeta pull).
 * Iteramos sobre los paquetes que encontremos dentro:
-  * Descomprimíos cada paquete
+  * Descomprimíos cada paquete.
   * Leemos el contenido de cada paquete:
-     * Según cada tipo de peticiones procesamos la información y la metemos al modelo
-  * Creamos un observador que se encarga de meter los ids tratados en una lista (remove) para poder realizar la operación flush una vez acabado el proceso.
+     * Según cada tipo de peticiones procesamos la información y la metemos al modelo.
+  * Creamos un observador que se encarga de meter los ids tratados en una lista (remove) para poder realizar la operación 
+    flush una vez acabado el proceso.
+
 ```javascript
 function receive_package(self){
   //we check in pull folder if we have receive_packages to process
@@ -1118,7 +1177,7 @@ function receive_package(self){
 
 ###### Añadir petición
 
-Esta función se encarga de almacenar una petición en memoria (data) y de crear un paquete en caso de que se haya alcanzado package_size, el paquete se encolara para respetar su orden y su tipo ya que al ser MCloud un sistema modular de conocimientos podremos tener distintos tipos de peticiones.
+Esta función se encarga de almacenar una petición en memoria (data) y de crear un paquete en caso de que se haya alcanzado _package_size_, el paquete se encolará para respetar su orden y su tipo ya que al ser MCloud un sistema modular de conocimientos podremos tener distintos tipos de peticiones.
 
 ```javascript
 PH.prototype.add_petition= function(data){ ... };
@@ -1129,7 +1188,7 @@ PH.prototype.add_petition= function(data){ ... };
 
 Conjunto privado de objetos y funciones de nuestro moduló principal, se encarga de planificar el horario de comunicación con el otro extremo del sistema y programar trabajos.
 Puede almacenar objetos time que sirven entre otras cosas para indicar tiempos de activación del sistema o de desactivación.
-La función de scheduleJob es un bloque en el que podemos escribir codigo que se ejecutara cuando llegue la hora y minutos indicados por el objeto time.
+La función de _scheduleJob_ es un bloque en el que podemos escribir código que se ejecutará cuando llegue la hora y minutos indicados por el objeto time.
 
 En MCloud gracias a esta interfaz podemos programar que se ejecuten operaciones de tipo push flush o pull a determinadas horas del día, ya que lo único que habría que hacer es llamar a las funciones que activan el módulo FTP.
 ```javascript
@@ -1140,7 +1199,7 @@ object time
 schedule.scheduleJob(time, function(){ ... });
 ```
 ###### search
-Función al que pasados un dato a buscar comprueba en el modelo de datos su existencia y la retorna en caso de éxito.
+Función a la cual pasamos un dato a buscar, comprueba en el modelo de datos su existencia y la retorna en caso de éxito.
 Nos da la opción de pasar un callback para ejecutar codigo junto con la búsqueda.
 Podemos interactuar con un conjunto de resultados.
 javascript
@@ -1148,14 +1207,14 @@ javascript
 PH.prototype.search= function(callback, data, type){ ... }
 ```
 ###### reset
-Funcion que se dedica a resetear la cola de peticiones dado un tipo.
+Función que se dedica a resetear la cola de peticiones dado un tipo.
 javascript
 ```
 PH.prototype.reset = function(type){ ... }
 ```
 
 ###### searchOne
-Función al que pasados un dato a buscar comprueba en el modelo de datos su existencia y la retorna en caso de éxito.
+Función que recibe un dato a buscar, comprueba en el modelo de datos su existencia y la retorna en caso de éxito.
 Nos da la opción de pasar un callback para ejecutar codigo junto con la búsqueda.
 A diferencia de search en esta función podemos interactuar solo sobre 1 elemento y no un conjunto.
 javascript
@@ -1165,7 +1224,7 @@ PH.prototype.searchOne= function(callback, data, type){ ... }
 ##### Funciones relacionadas a la cola de peticiones
 ###### Size 
 
-Nos devuelve el numero de elementos.
+Nos devuelve el número de elementos.
 
 ```javascript
 PH.prototype.size = function(){ ... };
@@ -1181,7 +1240,7 @@ PH.prototype.enqueue = function(data) { ... };
 
 ###### dequeue 
 
-Quita un elemento de la cola y lo devuelve
+Quita un elemento de la cola y lo devuelve.
 
 ```javascript
 PH.prototype.dequeue = function(){ };
@@ -1205,11 +1264,11 @@ Resultado:
 
 nPaquetes= len/n = 5 paquetes de dos peticiones, len%n = 0 por lo tanto se han empaquetado todas las peticiones.
 
-#### FTP
+#### 3.3.2.3.3 Módulo ftp
 
 Dependencia: modulo FTP.
 
-Funcionalidad de la parte backend del servidor (node) que se encargará de la parte cliente-servidor relativa al protocolo de comunicaciones necesario para enviar los paquetes con peticiones.
+Funcionalidad de la parte back-end del servidor (node) que se encargará de la parte cliente-servidor relativa al protocolo de comunicaciones necesario para enviar los paquetes con peticiones.
 
 Es el responsable de la implementación de las distintas funcionalidades de nuestro protocolo de comunicacones sobre ftp:
 ```javascript
@@ -1226,14 +1285,14 @@ var action = {
 
 
 
-##### Implementación del protocolo de comunicaciones
+##### Implementación del protocolo de comunicaciones.
 
-Las principales acciones de nuestro protocolo de comunicaciones son: push, fetch, pull, flush
+Las principales acciones de nuestro protocolo de comunicaciones son: push, fetch, pull, flush.
 Todas ellas se encargan de hacer llegar datos al otro extremo, básicamente se conectan por ftp al directorio remoto y acceden al sistema de ficheros del proveedor para hacer comprobaciones.
 
-En esta sección se comentara los detalles de implementación que tiene el protocolo de comunicación de Mcloud, para comprobar los detalles de diseño que tiene este protocolo visite la sección anterior comunicación dentro del apartado Sistema.
+En esta sección se comentara los detalles de implementación que tiene el protocolo de comunicación de Mcloud, los detalles de diseño que tiene este protocolo se detallaron en la seccion 3.3.1 Comunicación.
 
-A continuación pasaremos a describir cada bloque de codigo por separado:
+A continuación pasaremos a describir cada bloque de código por separado:
 
 ###### Push
 Este bloque se dedica a iterar sobre todos los paquetes almacenados en la carpeta de push, en cada iteración y a través de un socket FTP envía la información a la zona proveedora.
@@ -1314,21 +1373,21 @@ c.on('ready', function() { ... });
 
 ```
 ###### send_info
-Esta es la función principal que enviara un objeto con los datos de conexión que requiere el servidor para conectarse tales como la password, el usuario...
+Esta es la función principal que enviará un objeto con los datos de conexión que requiere el servidor para conectarse tales como la password, el usuario...
 ```javascript
 function send_info(){ ... }
 ```
-#### Modulo almacenamiento
+#### 3.3.2.3.4 Módulo almacenamiento
 
 Dependencia: Driver mongo js
 
-Este modulo sirve como modelo de nuestro sistema, se encarga de manejar datos y enviárselos al servicio mongodb que es en el que delegamos el almacenamiento de información.
+Este módulo sirve como modelo de nuestro sistema, se encarga de manejar datos y enviárselos al servicio _mongodb_ que es en el que delegamos el almacenamiento de información.
 
 Contiene una serie de métodos que nos permiten comunicarnos con estancias mongo que pueden estar en otros servidores y discos.
 
 ##### Funcionamiento
 
-El funcionamiento del modulo de almacenamiento es bastante simple se dedica a ejecutar código sobre una suite de operaciones y llamadas que define este propio modulo para el core de MCloud:
+El funcionamiento del módulo de almacenamiento es bastante simple, se dedica a ejecutar código sobre una suite de operaciones y llamadas que define este propio módulo para el core de MCloud:
 
 ###### Do operation
 Este método es el encargado de ejecutar operaciones y llamadas en el core de MCloud, a continuación veremos las implementaciones.
@@ -1363,10 +1422,10 @@ Namespace que almacena los métodos con acceso de escritura en el servicio de al
 
 Las cabeceras de las funciones de este namespace siguen siempre el mismo patrón:
 * db: La base de datos a la que apunta MCloud.
-* query: El objeto hash que contiene las tuplas del criterio de búsqueda
-* [data]: Dependiendo de lo que haga la función especifica, contiene el objeto de datos con el que se va a realizar la operación
+* query: El objeto hash que contiene las tuplas del criterio de búsqueda.
+* [data]: Dependiendo de lo que haga la función especifica, contiene el objeto de datos con el que se va a realizar la operación.
 * type: El tipo de modelo con el que interactuamos.
-* emitter: Este objeto observador se encarga de avisar al módulo principal de que ha terminado la operación
+* emitter: Este objeto observador se encarga de avisar al módulo principal de que ha terminado la operación.
 
 Algunas de las funciones principales de este namespace son:
 
@@ -1377,7 +1436,7 @@ Esta función nos permite insertar un objeto _toInsert_ en el _type_ modelo que 
 ```
 
 ######  InsertData
-Función homologa a insert con la diferencia de que nos permite insertar un conjunto de objetos.
+Función homóloga a insert con la diferencia de que nos permite insertar un conjunto de objetos.
 
 ``` javascript
     insertData: function(db,query, toInsert, type, emitter){},
@@ -1425,36 +1484,37 @@ Función que nos retorna un solo objeto que coincida con el criterio query.
 
 
 <div style="page-break-after: always;"></div>
-### Proveedor
+### 3.3.3 Zona Proveedor
 
 El proveedor es una de las partes principales del sistema, este se encargará de administrar las descargas de todos los módulos disponibles en el sistema y presentarlos al sistema cliente, para que puedan ser descargados posteriormente. El sistema de ejecución que realiza este sistema se puede ver en la [Figura 15], esta ejecución se detallará mas adelante.
 
 ![image12]
 <p class="footer_image">Figura 15: Esquema principal proveedor</p>
 
-Esta zona del sistema ha sido programada en **_python_**, creemos que este lenguaje de programación facilita mucho a la hora de crear una API, en concreto nos ofrecía una amplia variedad de APIs y librerías para ser usadas y su uso era bastante sencillo, por estos motivos nos hemos decantado por este lenguaje.
-#### Arquitectura
+Esta zona del sistema ha sido programada en _python_, creemos que este lenguaje de programación facilita mucho a la hora de crear una _API_, en concreto nos ofrecía una amplia variedad de APIs y librerías para ser usadas y su uso era bastante sencillo, por estos motivos nos hemos decantado por este lenguaje.
+#### 3.3.3.1 Arquitectura básica
 
-Como podemos ver en la [Figura 16] todo el sistema proveedor esta compuesto por una serie de componentes los cuales realizan una función específica y se comunican entre ellos de la forma mostrada. Mas adelante detallaremos cada uno de los componentes que encontraremos en el sistema proveedor.
+Como podemos ver en la [Figura 16] todo el sistema proveedor está compuesto por una serie de componentes, los cuales realizan una función específica y se comunican entre ellos de la forma mostrada. En próximas secciones detallaremos cada uno de los componentes que encontraremos en el sistema proveedor.
 
 ![image13](DocsMCloud/images/inet_side%20(1).png)
 <p class="footer_image">Figura 16: Arquitectura sistema proveedor</p>
 
 ##### Componentes
+
 ###### iside
 Este componente es el punto de entrada del sistema en la parte del cliente, este componente se encuentra escuchando en una carpeta `../received/` cuando se produce algún cambio dentro de esta carpeta, el sistema se activa y comunica al componente `scheduler.py` el cambio con el path del archivo introducido.
-
+ 
 ###### scheduler
-Este componente es el manejador principal del sistema, realiza las tareas de encolado y desencolado de las peticiones de descarga sobre un array de elementos, posteriormente permite procesar estas peticiones de una en una, en este proceso, realiza una serie de comprobaciones y tratamientos sobre el path del archivo, para posteriormente pasar a descomprimir el archivo, solicitar los datos necesarios al modulo especificado en el nombre del archivo y volver a comprimir los resultados en la carpeta `../out/`.
+Este componente es el manejador principal del sistema, realiza las tareas de encolado y desencolado de las peticiones de descarga sobre un array de elementos, posteriormente permite procesar estas peticiones de una en una, en este proceso, realiza una serie de comprobaciones y tratamientos sobre el path del archivo, para posteriormente pasar a descomprimir el archivo, solicitar los datos necesarios al módulo especificado en el nombre del archivo y volver a comprimir los resultados en la carpeta `../out/`.
 
 ###### utils
 Este componente es simplemente un componente de utilidad que nos permite descomprimir y comprimir archivos.
 
 ###### Wikipedia
-El modulo wiki nos permite realizar una búsqueda sobre el API `wikipedia` y devuelve los resultados de esa búsqueda.
+El módulo wiki nos permite realizar una búsqueda sobre el _API_ `wikipedia` y devuelve los resultados de esa búsqueda.
 
 ###### Youtube
-El modulo Youtube realiza una búsqueda a través de unas palabras clave, posteriormente realiza la descarga de los videos con esas palabras clave y devuelve los resultados
+El módulo Youtube realiza una búsqueda a través de unas palabras clave, posteriormente realiza la descarga de los vídeos con esas palabras clave y devuelve los resultados.
 
 ##### Directorio
 Todos estos componentes están almacenados en el sistema proveedor con la siguiente estructura:
@@ -1463,28 +1523,28 @@ Todos estos componentes están almacenados en el sistema proveedor con la siguie
 <p class="footer_image">Figura 17: Directorio sistema proveedor</p>
 
 Esta estructura mostrada en la [Figura 17] tiene en su raíz los archivos y módulos principales que realizan la mayor parte de las tareas del sistema, por otro lado, se encuentran las carpetas de utilidades del sistema (`utils/`), la carpeta de almacenamiento temporáneo de los videos que descargará el modulo de youtube (`youtube/`) y como ultima carpeta se encuentra la carpeta del vademécum que ,como se comentará mas adelante, es un módulo con un comportamiento diferente (`vademecum/`).
-#### Modelo de ejecución
+#### 3.3.3.2 Modelo de ejecución
 
 ![image15]
 <p class="footer_image">Figura 18: Diagrama ejecución</p>
 
 Este esquema ([Figura 17]) muestra cual es el flujo principal de ejecución de todos los componentes del sistema Provider, muestra las llamadas que realizan estos componentes durante el procesamiento de una petición, desde que un archivo entra en la carpeta `../received/` hasta que se comprimen los archivos finales con la información descargada en la carpeta `../out/`
 
-La proceso de ejecución mostrado en la [Figura 17] sigue las siguientes pautas:
+El proceso de ejecución mostrado en la [Figura 17] sigue las siguientes pautas:
 
 1. El archivo entra en la carpeta de recepción y activa el proceso de encolado de la petición.
 2. El sistema de encolado elimina los archivos si es necesario e inserta la petición en orden.
 3. De vuelta al sistema principal, se procesa la nueva petición que ha entrado en el sistema de la siguiente forma:
    * Se desencola la petición anterior.
    * Se procesa y descomprimen los datos de la petición.
-   * Se realiza la búsqueda de la petición
-   * Se comprime la información descargada
+   * Se realiza la búsqueda de la petición.
+   * Se comprime la información descargada.
 
 Todas estas funciones mencionadas anteriormente, serán descritas con mas detalle mas adelante en la descripción detallada de cada componente del sistema proveedor.
 
-#### Iside
+#### 3.3.3.3 Iside
 
-La clase iside es una de las mas importantes de la zona proveedor de MCloud, en ella esta el punto de entrada de el programa que se encargara de estar escuchando a posibles eventos del protocolo de comunicaciones de Mcloud.
+La clase iside es una de las mas importantes de la zona proveedor de MCloud, en ella esta el punto de entrada de el programa que se encargará de estar escuchando a posibles eventos del protocolo de comunicaciones de Mcloud.
 
 Para poder crear esta especie de servidor, hemos utilizado una librería llamado Watchdog.
 
@@ -1501,7 +1561,7 @@ Para crear un script sencillo de motorización de directorio simple necesitaremo
 * Implementar una subclase de watchdog.events.FileSystemEventHandler o utilizar una ya implementada como      [watchdog.events.LoggingEventHandler](https://pythonhosted.org/watchdog/api.html#watchdog.events.LoggingEventHandler).
 * Si queremos un manejador personalizado utilizaremos watchdog.events.PatterMatchingHandler que es una clase que hereda de FileSystemEventHandler y nos proporciona algunos métodos útiles:
 
- 1.  on_any_event
+ 1. on_any_event
  2. on_created
  3. on_modified
  4. on_moved
@@ -1527,7 +1587,7 @@ Watchdog nos deja esta interfaz de eventos para saber lo que ocurre en nuestro s
 
 ###### Evento de creación
 
-El funcionamiento no podía ser mas simple, on_created nos indica si hay algún archivo nuevo en nuestra carpeta que no estuviera antes, si es así lo único que haces es decirle a nuestra clase principal que encole ese archivo para su proceso posterior.
+El funcionamiento no podía ser mas simple, on_created nos indica si hay algún archivo nuevo en nuestra carpeta que no estuviera antes, si es así, lo único debemos hacer, es decirle a nuestra clase principal que encole ese archivo para su proceso posterior.
 
 ```python
   def on_created(self, event):
@@ -1535,7 +1595,7 @@ El funcionamiento no podía ser mas simple, on_created nos indica si hay algún 
 ```
 
 ###### Inicio del servidor
-El servidor se basa en un bucle while true que esta constantemente a las escucha con unos observadores de por medio que para estar alerta a cualquier cambio, si hay alguna clase de petición en la cola se desencolara para procesarla.
+El servidor se basa en un bucle while true que está constantemente a la escucha con unos observadores de por medio que estan alerta a cualquier cambio, si hay alguna clase de petición en la cola se desencolara para procesarla.
 
 ```python
 def start_server(path):
@@ -1553,7 +1613,7 @@ def start_server(path):
 
 ```
 ###### Chequeando directorio
-Esta función se ejecuta antes del inicio del servidor, solo se dedica a comprobar en el sistema de ficheros si hay algún archivo que no haya podido ser atendido.
+Esta función se ejecuta antes del inicio del servidor, sólo se dedica a comprobar en el sistema de ficheros si hay algún archivo que no haya podido ser atendido.
 
 ```python
 def check_directory(path):
@@ -1568,13 +1628,13 @@ def check_directory(path):
 ##### Documentación complementaria.
 [Documentación](https://pythonhosted.org/watchdog/) sobre la última versión liberada.
 
-#### Manejador
+#### 3.3.3.4 Manejador
 
 Este componente es el manejador principal del sistema, realiza las tareas de encolado y desencolado de las peticiones de descarga sobre un array de elementos, posteriormente permite procesar estas peticiones de una en una, en este proceso, realiza una serie de comprobaciones y tratamientos sobre el path del archivo, para posteriormente pasar a descomprimir el archivo, solicitar los datos necesarios al modulo especificado en el nombre del archivo y volver a comprimir los resultados en la carpeta ../out/.
 
 ##### Funciones
 ###### Process
-función mas importante del componente, esta función realiza la descompresión, tratamiento y compresión de todas las peticiones, eliminando los archivos de la carpeta `../received/` una vez han sido utilizados. Llama a un modulo distinto dependiendo del tipo de petición de información que venga marcado en el path del archivo.
+Función más importante del componente, esta función realiza la descompresión, tratamiento y compresión de todas las peticiones, eliminando los archivos de la carpeta `../received/` una vez han sido utilizados. Llama a un módulo distinto dependiendo del tipo de petición de información que venga marcado en el path del archivo.
 ``` python
 def process(self, p = None):
         petition = self.dequeue() if p is None else p
@@ -1638,7 +1698,7 @@ Desencola la ultima petición almacenada en el array de peticiones.
 ```
 
 ###### Split Path
-recibe un path de petición y realiza las acciones necesarias para devolver únicamente la información importante del path de la petición.
+Recibe un path de petición y realiza las acciones necesarias para devolver únicamente la información importante del path de la petición.
 
 **parámetros entrada**:
 
@@ -1662,7 +1722,7 @@ Elimina todos los archivos nombrados en el archivo `remove` de la carpeta `../ou
 ```
 
 ###### Is Empty
-devuelve True si la lista de peticiones no tiene ningún elemento.
+Devuelve True si la lista de peticiones no tiene ningún elemento.
 
 **parámetros salida**:
 
@@ -1672,7 +1732,7 @@ devuelve True si la lista de peticiones no tiene ningún elemento.
 ```
 
 ###### Insert Order List Petition
-realiza una inserción en la lista de forma ordenada, esta ordenación depende del tipo de modulo al que vaya destinado, estos módulos tienen una prioridad, la Wikipedia es el modulo que mas prioridad tiene, seguido del vademécum y por ultimo el modulo youtube.
+Realiza una inserción en la lista de forma ordenada, esta ordenación depende del tipo de módulo al que vaya destinado, estos módulos tienen una prioridad, la Wikipedia es el módulo que más prioridad tiene, seguido del _Vademécum_ y por último el módulo _Youtube_.
 
 **parámetros entrada**:
 
@@ -1717,45 +1777,48 @@ ejemplo:
 
 `0891w12e2sqd299291_wiki`
 
-#### Módulos
-Estos son los modulos que actualmente proveen de información al sistema.
+#### 3.3.3.5 Módulos
+
+Estos son los módulos que actualmente proveen de información al sistema.
 
 ##### Wikipedia
-Este es uno de los módulos de acceso a contenidos que tiene el sistema, en concreto, este modulo permite la descarga de información de la wikipedia, en nuestro caso, debido a las necesidades del proyecto, el modulo esta configurado para realizar las descargas de información en Francés.
+Este es uno de los módulos de acceso a contenidos que tiene el sistema, en concreto, este módulo permite la descarga de información de la wikipedia, en nuestro caso, debido a las necesidades del proyecto, el módulo esta configurado para realizar las descargas de información en Francés.
 
 ##### Youtube
-Este es el modulo encargado de facilitar el acceso a videos de la plataforma digital YouTube, este modulo nos permite descargar los videos a través de la búsqueda de unas palabras clave, como en el modulo de la wikipedia, podemos decidir el numero de video que queremos descargar, este numero indicará el numero de videos en la lista de la búsqueda a los que quieres acceder, descargará los videos en orden.
+Este es el módulo encargado de facilitar el acceso a vídeos de la plataforma digital YouTube, este módulo nos permite descargar los vídeos a través de la búsqueda de unas palabras clave, como en el módulo de la wikipedia, podemos decidir el número de vídeos que queremos descargar, este número indicará el número de vídeos en la lista de la búsqueda a los que quieres acceder, descargará los videos en orden.
 
 ##### Vademecum Medicamentos
-Este módulo realiza la descarga de los medicamentos que encontramos en la pagina de Vademecum.es, para no descargar gran cantidad de datos cada vez, se ha decidido descargar por letras del abecedario.
+Este módulo realiza la descarga de los medicamentos que encontramos en la página de Vademecum.es, para no descargar gran cantidad de datos cada vez, se ha decidido descargar por letras del abecedario.
 
 ##### Vademécum Enfermedades
-Este módulo realiza la descarga de las enfermedades que encontramos en la pagina de Vademecum.es, como con el otro modulo del vademécum, este también descargará por orden alfabético.
+Este módulo realiza la descarga de las enfermedades que encontramos en la pagina de Vademecum.es, como con el otro módulo del vademécum, este también descargará por orden alfabético.
 
 A continuación pasaremos a detallarlos.
 
-##### Wikipedia
+##### 3.3.3.5.1 Módulo Wikipedia
+
 Este es uno de los módulos de acceso a contenidos que tiene el sistema, en concreto, este modulo permite la descarga de información de la Wikipedia, en nuestro caso, debido a las necesidades del proyecto, el modulo esta configurado para realizar las descargas de información en Francés, esto se realiza a través de la llamada `wikipedia.set_lang("fr")`.
-Este modulo únicamente tiene una función a la cual debemos llamar a la función search con los siguientes parámetros:
+Este módulo únicamente tiene una función a la cual debemos llamar a la función search con los siguientes parámetros:
 * name : Nombre del archivo a leer.
 * dir : path del archivo.
 * dirOut : path de destino donde guardará los resultados.
 
 ###### search
-En esta función, el modulo leerá el archivo de entrada, realizará una búsqueda en la Wikipedia del termino y por ultimo almacenará los resultados obtenidos en un array de parámetros en los que cada parámetro contiene el nombre de la búsqueda, el contenido de la Wikipedia, la url de la búsqueda y los links asociados.
+En esta función, el módulo leerá el archivo de entrada, realizará una búsqueda en la Wikipedia del término y por último almacenará los resultados obtenidos en un array de parámetros en los que cada parámetro contiene el nombre de la búsqueda, el contenido de la Wikipedia, la url de la búsqueda y los links asociados.
 
 Modulo externo utilizado: [wikipedia API](https://wikipedia.readthedocs.io/en/latest/code.html)
-##### Vademecum Medicamentos
-Este modulo es distinto a los demás, ya que no es una api a la que llamar para que realize las operaciones, sino que necesita ser llamado como un script a través de la llamada **scrapy**.
-Para poder ejecutar este modulo se necesita realizar el siguiente comando: `scrapy runspider <fileSider.p>`, esta llamada activará el sistema y se pondrá a realizar la descarga de los contenidos.
-Como el vademecum es un archivo demasiado grande de medicamentos, se ha optado por descargar letra a letra cada vez que se le llame al script, el numero de la letra se decide a través de un fichero de configuración llamado `config.txt` este fichero contiene únicamente el numero de letra que se debe descargar, aumenta cada vez que se descarga una letra.
+##### 3.3.3.5.2 Módulo Vademecum medicamentos
+
+Este módulo es distinto a los demás, ya que no es una api a la que llamar para que realize las operaciones, sino que necesita ser llamado como un script a través de la llamada _scrapy_.
+Para poder ejecutar este módulo se necesita realizar el siguiente comando: `scrapy runspider <fileSider.p>`, esta llamada activará el sistema y se pondrá a realizar la descarga de los contenidos.
+Como el Vademecum es un archivo demasiado grande de medicamentos, se ha optado por descargar letra a letra cada vez que se le llame al script, el número de la letra se decide a través de un fichero de configuración llamado `config.txt` este fichero contiene únicamente el número de letra que se debe descargar, aumenta cada vez que se descarga una letra.
 Para realizar la descarga total de los contenidos por nombres, el sistema consta de dos clases:
 * Post
 * MySpider
 
 ###### Clases
 **MySpider**
-Esta clase, es la clase principal que realiza la mayor parte de la logica del modulo. Consta de una seccion principal en la que se realizan las lecturas y escrituras del fichero `config.txt` y configura el spider.
+Esta clase, es la clase principal que realiza la mayor parte de la lógica del módulo. Consta de una sección principal en la que se realizan las lecturas y escrituras del fichero `config.txt` y configura el spider.
 ``` python
 class mySpider(Spider):
     exit = 1
@@ -1779,7 +1842,7 @@ class mySpider(Spider):
     f.write(str(num))
     f.close()
 ```
-esta clase también contiene un parseador de las urls obtenidas por el spider, este parseador realiza un parseo de los datos y crea un objeto de la clase Post con los datos que esta necesita.
+Esta clase también contiene un parseador de las urls obtenidas por el spider, este parseador realiza un parseo de los datos y crea un objeto de la clase Post con los datos que esta necesita.
 ``` python
 def parse(self, response):
         sel = Selector(response)
@@ -1797,8 +1860,8 @@ def parse(self, response):
 ```
 
 **Post**
-Esta clase auxiliar del modulo es la encargada de realizar la descarga de los contenidos y almacenarlos en documentos.html, para ello utiliza los datos proporcionados por la funcion `parse` de la clase MySpider. Estos datos son:
-* url: necesaria para la descarga
+Esta clase auxiliar del módulo es la encargada de realizar la descarga de los contenidos y almacenarlos en documentos.html, para ello utiliza los datos proporcionados por la funcion `parse` de la clase MySpider. Estos datos son:
+* url: necesaria para la descarga.
 * title: nombre del medicamento a descargar, este nombre es el que tomará el documento .hmtl.
 ``` python
 class Post(Item):
@@ -1829,17 +1892,18 @@ class Post(Item):
 
 * Scrapy
 * Goslate
-##### Vademecum Medicamentos
-Este modulo es distinto a los demás, ya que no es una api a la que llamar para que realize las operaciones, sino que necesita ser llamado como un script a través de la llamada **scrapy**.
-Para poder ejecutar este modulo se necesita realizar el siguiente comando: `scrapy runspider <fileSider.p>`, esta llamada activará el sistema y se pondrá a realizar la descarga de los contenidos.
-Como el vademecum es un archivo demasiado grande de medicamentos, se ha optado por descargar letra a letra cada vez que se le llame al script, el numero de la letra se decide a través de un fichero de configuración llamado `config.txt` este fichero contiene únicamente el numero de letra que se debe descargar, aumenta cada vez que se descarga una letra.
+##### 3.3.3.5.2 Módulo Vademecum medicamentos
+
+Este módulo es distinto a los demás, ya que no es una api a la que llamar para que realize las operaciones, sino que necesita ser llamado como un script a través de la llamada _scrapy_.
+Para poder ejecutar este módulo se necesita realizar el siguiente comando: `scrapy runspider <fileSider.p>`, esta llamada activará el sistema y se pondrá a realizar la descarga de los contenidos.
+Como el Vademecum es un archivo demasiado grande de medicamentos, se ha optado por descargar letra a letra cada vez que se le llame al script, el número de la letra se decide a través de un fichero de configuración llamado `config.txt` este fichero contiene únicamente el número de letra que se debe descargar, aumenta cada vez que se descarga una letra.
 Para realizar la descarga total de los contenidos por nombres, el sistema consta de dos clases:
 * Post
 * MySpider
 
 ###### Clases
 **MySpider**
-Esta clase, es la clase principal que realiza la mayor parte de la logica del modulo. Consta de una seccion principal en la que se realizan las lecturas y escrituras del fichero `config.txt` y configura el spider.
+Esta clase, es la clase principal que realiza la mayor parte de la lógica del módulo. Consta de una sección principal en la que se realizan las lecturas y escrituras del fichero `config.txt` y configura el spider.
 ``` python
 class mySpider(Spider):
     exit = 1
@@ -1863,7 +1927,7 @@ class mySpider(Spider):
     f.write(str(num))
     f.close()
 ```
-esta clase también contiene un parseador de las urls obtenidas por el spider, este parseador realiza un parseo de los datos y crea un objeto de la clase Post con los datos que esta necesita.
+Esta clase también contiene un parseador de las urls obtenidas por el spider, este parseador realiza un parseo de los datos y crea un objeto de la clase Post con los datos que esta necesita.
 ``` python
 def parse(self, response):
         sel = Selector(response)
@@ -1881,8 +1945,8 @@ def parse(self, response):
 ```
 
 **Post**
-Esta clase auxiliar del modulo es la encargada de realizar la descarga de los contenidos y almacenarlos en documentos.html, para ello utiliza los datos proporcionados por la funcion `parse` de la clase MySpider. Estos datos son:
-* url: necesaria para la descarga
+Esta clase auxiliar del módulo es la encargada de realizar la descarga de los contenidos y almacenarlos en documentos.html, para ello utiliza los datos proporcionados por la funcion `parse` de la clase MySpider. Estos datos son:
+* url: necesaria para la descarga.
 * title: nombre del medicamento a descargar, este nombre es el que tomará el documento .hmtl.
 ``` python
 class Post(Item):
@@ -1914,10 +1978,10 @@ class Post(Item):
 * Scrapy
 * Goslate
 <div style="page-break-after: always;"></div>
-# Casos de uso
 
-El modelo de casos de uso especifica la funcionalidad que el sistema debe ofrecer desde la
-perspectiva de los usuarios y cuales son las acciones que los usuarios pueden realizar con el sistema. En este sistema actualmente solo tenemos un tipo de usuario el cual utilizará la aplicación, este tipo de usuario es un usuario no registrado.
+# Capítulo 4: Casos de uso 
+
+El modelo de casos de uso especifica la funcionalidad que el sistema debe ofrecer desde la perspectiva de los usuarios y cuales son las acciones que los usuarios pueden realizar con el sistema. En este sistema actualmente sólo tenemos un tipo de usuario el cual utilizará la aplicación, este tipo de usuario es un usuario no registrado.
 
 ## Usuario
 Este perfil de usuario es que realizará las acciones principales con la aplicación, estas acciones se muestran en el siguiente modelo.
@@ -1925,9 +1989,10 @@ Este perfil de usuario es que realizará las acciones principales con la aplicac
 ### Modelo
 
  <img class="caso_de_uso_modelo" src="http://i.imgur.com/CvVnuX3.png"/>
+ <p class=footer_image>Imagen 16</p>
 
 ### Ejemplo de uso
-Cuando el usuario entra en la aplicación se encuentra con una ventana principal donde se le muestran cuales son los módulos de los cuales puede obtener información, en este momento el usuario puede seleccionar cualquiera de estos módulos simplemente haciendo click sobre los iconos representativos de cada modulo, estos iconos representativos son:
+Cuando el usuario entra en la aplicación se encuentra con una ventana principal donde se le muestran cuales son los módulos de los cuales puede obtener información, en este momento el usuario puede seleccionar cualquiera de estos módulos simplemente haciendo click sobre los iconos representativos de cada módulo, estos iconos representativos son:
 
 * Wikipedia <img class="caso_de_uso" src="http://i.imgur.com/0nqjneh.png" alt="Wikipedia"/>
 * YouTube <img class="caso_de_uso" src="http://i.imgur.com/KQdeyZy.png" alt="YouTube"/>
@@ -1940,8 +2005,9 @@ Si el usuario pulsa sobre el botón de nueva petición, el sistema registrará s
 
 Cuando el proceso este completado, el usuario no tendrá mas que volver al día siguiente y realizar la misma búsqueda, lo cual le reportará los nuevos datos almacenados en el sistema y podrá acceder a la información.
 
-<div style="page-break-after: always;"></div>
-# Conclusiones.
+<div style="page-break-after: always;"></div># Capítulo 5: Conclusiones y repercusiones.
+
+## 5.1 Conclusiones.
 
 El objetivo principal de este proyecto es, tal y como se comentó en la introducción de este documento, proporcionar el acceso a la información y hacer llegar el conocimiento a los lugares que carecen de los recursos necesarios.
 Este proyecto facilitará la vida a todos los habitantes de la zona, ya sea de forma directa al utilizar los servicios de internet proporcionados por el sistema, como de forma indirecta al beneficiarse de que los profesionales médicos y educativos que ejercen en la zona amplíen sus conocimientos y de esta forma, realicen su trabajo de manera más eficiente y beneficiosa para todos.
@@ -1949,7 +2015,7 @@ Este proyecto facilitará la vida a todos los habitantes de la zona, ya sea de f
 Es imprescindible en nuestra condición humana tener acceso a la información para poder aprender, desarrollarnos y aprender sobre lo que nos rodea. Tristemente actualmente este no es un privilegio del que podemos disfrutar todos aunque sea derecho universal, _Mutokamwoyo Cloud_ es un proyecto que intentará brindar ese privilegio a toda persona posible sin importar su condición para poder aplicar todos estos conocimientos en áreas básicas para la convivencia y desarrollo humanos.
 
 
-## Trabajo futuro.
+## 5.2 Trabajo futuro.
 
 La idea principal era llevar Internet a la zona del Congo más concretamente al pueblo de _Ngandanjika_. La creación de nuestro sistema no es más que el primer paso para llevar a cabo este propósito, la siguiente fase sería viajar al Congo para proceder a la implantación física y el despliegue de nuestro de sistema.
 
@@ -1958,9 +2024,9 @@ La idea principal era llevar Internet a la zona del Congo más concretamente al 
 *  **2. Extensión del servicio al hospital y la zona de la escuela.** Una vez el sistema básico este funcionando correctamente planteamos la posibilidad de extender el servicio de forma inalámbrica por medio de antenas _WiFi_ de gran alcance.
 
 
-# Repercusiones.
+## 5.3 Repercusiones.
 
-## Concurso software libre 2017
+### Concurso software libre 2017
 
 ¿Qué es...?
 
@@ -1969,9 +2035,14 @@ Es un concurso de desarrollo de software, hardware y documentación técnica lib
 
 En este concurso se nos fue entregado el premio al mejor proyecto Cloud.
 
+<img class="pag_ppal" src="DocsMCloud/images/cusl.jpg"/>  
+
 <div style="page-break-after: always;"></div>
 
-# Conclusion.
+# Chapter 5: Conclusion && Repercussions
+
+## 5.1 Conclusion
+
 The main goal of this project, as we said in the introduction section of this document, is to provide access to information and be able to carry knowledge to places with limited resources.
 This project will make inhabitants' lifes much easier, in a directly way by using Internet services provided by our system, or in an indirectly way, because doctors and teachers of the area can use it to improve and extend their abilities making their duties more efficient and profitable.
 
@@ -1980,7 +2051,7 @@ Is essential in our human being condition to have access to information in order
 _Mutokamwoyo Cloud_ is a project that tries to offer this privilege to every single person no matter his condition to be able to apply all these knowledge in basic areas in order to improve coexistence and human development.
 
 
-## Future work.
+## 5.2 Future work.
 Be able to carry Internet access to Congo, _Ngandanjika_ village to be more specific, was the main idea of this project.
 Our system creation is just the first step to carry out this purpose, the next phase would be travel to Congo to proceed to the physical implantation and deployment of our system.
 
@@ -1988,43 +2059,258 @@ Our system creation is just the first step to carry out this purpose, the next p
 
 *  **2. Spreading the service to the hospital and school area.** Once the basic system will be working properly we have in mind the possibility of spread the service in a wireless way by using range extender _WiFi_ antennas.
 
-# Discussions
+# 5.3 Repercussions
 
 ## Free Software competition 2017
 
 What is..?
-It is a contest for the development of software, hardware and free technical documentation in which first, second and third cycle university students can participate; As well as students of high school, cycles of average degree and superior; And university (including degree, masters and doctorate) of the Spanish state.
+It is a contest for software development, hardware and free technical documentation in which first, second and third cycle University students can participate; As well as students of high school, cycles of average degree and superior; And university (including degree, masters and doctorate) of the Spanish state.
 
 <p class="footer_image">text of [CUSL](https://www.concursosoftwarelibre.org/1617/)</p>
 
-In this contest we won the prize for the best Cloud project.
+In this contest, we won the prize for the best Cloud project.
+
+<img class="pag_ppal" src="DocsMCloud/images/cusl.jpg"/> 
 
 <div style="page-break-after: always;"></div>
- 
+ ### Sergio Semedi Barranco
+
+#### Investigacion
+
+La primera parte de un sistema software como puede ser MCloud tiene una carga muy pesada de investigación.
+En este difícil comienzo, Sergio y los demás integrantes del grupo tuvieron que hacer un trabajo conjunto a base de reuniones para decidir la primera parte de diseño inicial y ver como se iba a empezar la investigación.
+
+Sergio después de tener claro el diseño de alto nivel se dedico sobre todo a la parte del cliente, su tarea fue la de investigar a grandes rasgos todo lo relacionado con la tecnología backend de la zona cliente, que en este caso fue Node.
+
+En esta parte sobre todo se dedicó al descubrimiento de nuevas librerias escritas en JavaScript y Nodejs que nos sirvieran para integrarlas en MCloud, este tipo de tecnologías son: librerias FTP, librerias de almacenamiento (mongo), librerias de generación de identificadores...
+
+Una de las partes más importantes además fue la dedicación de tiempo a pensar como hacer que interactúen las partes de MCloud juntas, un ejemplo puede ser la forma en la que el frontend se comunica con el backend a través de un proceso corriendo en otro puerto, Sergio también se encargó de hacer la especificación inicial del protocolo de comunicaciones de MCloud que se tradujo en un modelo muy basico de push y pullademas de pensar junto a los demás compañeros de equipo la arquitectura inicial del directorio.
+
+#### Desarrollo
+
+Una vez realizado el trabajo de investigación, Sergio se siguió dedicando en su mayor parte a la Zona cliente y más específicamente el core.
+Sergio se encargó de la parte de diseño del core además de su implementación más basica, construyo entre otras cosas el modelo basico del core: un servidor web que responda peticiones, un planificador que encolaba peticiones basicas de solo un tipo, un envoltorio sobre FTP para conseguir que funcionara el protocolo de comunicaciones, el módulo de almacenamiento y su especificación inicial, que nos permitiría guardar datos de forma permanente en la aplicación.
+
+En la implementación de todas estas clases hubo un arduo trabajo de ingeniería del software y arquitectura sobre el core, Sergio consiguió poner todo lo que había implementado en funcionamiento.
+
+En la parte de proveedor Sergio colaboro con sus compañeros en los primeros bloques de código que se basaban solo en la primera ejecución de Watchdog y Python sobre el sistema de ficheros del sistema operativo, el objetivo era comprobar el funcionamiento de la comunicación del core con la otra parte del sistema.
+
+<div style="page-break-after: always;"></div>
+Para lograr esta parte del desarrollo, Sergio fue el encargado de la parte de Sistemas, a parte de la ya investigada parte FTP tuvo que hacer las pruebas pertinentes para lograr la configuración adecuada del ya nombrado servidor FTP y que todo funcionase correctamente en MCloud.
+
+Después de todo esto Sergio se dedicó a colaborar con el resto de sus compañeros en las demás partes del proyecto, colaborando por ejemplo en la intregacion del frontend final-core junto con su sistema de rutas y la resolución de fallos de forma general en todo el proyecto.
+
+Por último Sergio fue el encargado de desarrollar el script de instalación del proyecto completo.
+
+Resumen:
+
+* Encargado principal del core en la parte cliente
+* Desarrollo de utilidades para MCloud
+* Mantenedor de repositorio
+* Resolución de bugs
+* Script de instalación
+
+
+#### Documentacion
+
+En esta parte, Sergio junto con el mantenimiento del repositorio se dedicó a la construcción de la wiki y su diseño inicial.
+En el inicio de MCloud hubo que decidir la forma de trabajo y el sistema, Sergio se dedicó en esta parte a ser co-mantenedor del repositorio de Github junto con Juan, establecer la arquitectura de ramas y metodología de trabajo además de la redacción de unos tutoriales destinados a todo aquel que quiera colaborar con el proyecto, en ellos se habla de git y de como se trabaja en MCloud.
+Participo junto con el resto de sus compañeros en construir los documentos iniciales del nacimiento del proyecto (Concurso Mutua, Concurso Software libre...).
+
+Sergio al igual que en desarrollo fue el encargado principal de encargarse de la documentación y explicación de la arquitectura del core, redacto un documento por cada clase que mostrara el uso de los componentes en cuestión.
+
+En la ultima fase del proyecto se dedico a construir esquemas que describieran la arquitectura de la aplicacion con su correspondiente redaccion de documentos, su ultima tarea fue la escritura de el manual de usuario de la aplicacion de MCloud.
+
+
+
+
+   
+## Alba Mária Montero Monte
+
+### Investigación
+
+Durante la fase inicial del proyecto, Alba al igual que el resto de sus compañeros, tuvieron que reunirse en varias ocasiones para concretar el diseño inicial del proyecto, al ser un proyecto en el que empezamos desde cero, necesitábamos dejar bien definidas tanto las funcionalidades principales como la arquitectura, una vez hecho esto decidimos dividir la investigación en las dos partes principales que hoy conforman nuestro proyecto, el lado del cliente, y el lado del servidor. 
+
+También tuvimos una reunión con los miembros de la ONG _Project Ditunga_ en la que nos explicaron las características físicas y los medios estructurales de los que disponíasmos, a partir de esto Alba investigó sobre los posibles compoenentes hardware que necesitaríamos para poder cubir las necesidades de la implantación básica del sistema.
+
+Alba junto a su compañero Juan empezaron a investigar la parte correspondiente al front-end, ella se centró en estudiar las posibilidades que ofrecía Angular 2, debido a su popularidad y las funcionalidades que ofrecía gracias a su diseño basado en componentes. Aunque finalmente decidimos optar por ReactJS, (investigado por Juan) ya que la release de Angular 2 habia salido apenas un mes antes y no aún no disponía de mucha documentación para poder trabajar con ella.
+
+Una vez que decidimos que el lenguaje que utilizaríamos sería JavaScript Alba comenzó a investigar Unit Testing (test unitarios) que son pequeñas porciones de código ailados dentro de la aplicación utilizados para asegurar que el código JavaScript de esta funciona correctamente, por ejemplo Jasmine. 
+
+También realizó investigaciones por parte de la zona del servidor, más concretamente sobre Python para poder crear un script que monitorizara cambios en una carpeta perteneciente al explorador de archivos, decidió utilizar Watchdog una API de Phyton que proporcionaba las funcionalidades que necesitabamos.
+
+## Desarrollo
+
+Después de nuestra fase de investigación, y una vez definidas las tecnologías que ibamos a utilizar en el proyecto, Alba comenzó a implementar funcionalidades dentro de la zona del proveedor, diseñando el script WatchDog que utilizaríamos en la zona cliente para detectar cuando se había recibido una petición nueva, también comenzó a desarrollar la idea del manejador encargado de gestionar las peticiones que llegaban a la zona del servidor aunque finalmente pasó esta tarea a su compañero Juan y ella se dedicó por entero a la parte del desarrollo front-end de la aplicación.
+
+Cuando Alba comenzó con el desarrollo de la parte del front-end de la aplicación su compañero Juan ya había implementado la parte que se encargaba de la comunicación back-end con el lado del cliente, así que ella se dedicó a diseñar toda la parte de la interfaz gráfica diviéndola en los 4 módulos que componen el proyecto (Wikipedia, Vademecum, Youtube y el módulo de correo).
+
+La parte más complicada llegó en el momento del routing para definir el flujo de trabajabo de cada módulo, ya que al tratarse de un modelo de SPA, no existen páginas físicas a las que asignar una url y así poder redirigir el contenido si no que, sobre una misma página dependiendo del contenido, la url tenía que ser distinta. 
+
+Para poder llevar a cabo esta fase del desarrollo, Alba decidió instalar varios módulos que proporcionasen las funcionalidades necesarias, en el caso del enrutado react-router fue una pieza fundamental, también se han de destacar los módulos re react-fundation y reac-bootstrap para la creación de tablas y estilos.
+
+Una vez terminado el diseño se encargó de realizar pruebas para comprobar que todo funcionaba correctamente antes de pasar a la fase de documentación.
+
+
+## Documentación
+
+Durante la fase de investigación e implementación Alba recopiló mucha información que después se utilizaría para el desarrollo de la memoria y de la documentación perteneciente a la Wiki del Proyecto. 
+
+Alba fue la encargada de gestionar la participación del proyecto en el concurso de software libre, lo cual le hizo recopilar gran cantidad de información y documentación sobre el proyecto ya que uno de los requisitos era el desarrollo de un blog, (https://mutakamwoyocloud.wordpress.com/) en el que se describieran las características principales del proyecto, motivación, objetivos, tecnologías utilizadas...
+
+Para Alba esto fue muy beneficioso a la hora de ponerse a redactar la memoria del proyecto ya que gran parte del trabajo ya estaba realizado. 
+
+En cuanto a la memoria, se encargó de toda la documentación relacionada con la tecnología utilizada en el front-end y la explicación de la interfaz gráfica de usuario, ya que es la parte del proyecto a la que ha dedicado la fase de implementación. 
+
+Utilizando la información que recopiló anteriormente también realizó la introducción del proyecto, el resumen, las conclusiones, estado del arte, manual de usuario, capturas y diagramas varios, también en colaboración con el resto de compañeros la estructura del documento y aportaciones varias según iban surgiendo necesidades.
+
+## Juan José Montiel Cano
+
+### Investigación
+
+Durante la fase inicial del proyecto, Juan Jose Montiel Cano se encargó de la investigación de las tecnologías frontend que se encontraban actualmente en el "mercado" y seleccionar cual era la que mejor le venia al proyecto y cuales eran los motivos por los que habia escogido la tecnología con la que esta implementada el sistema frontend del cliente.
+
+Durante esta fase se decidió que el lenguaje a utilizar sería Javascript y ,que dentro del gran abanico de librerias y frameworks que estan implementados como JavaScript como imagen, en concreto se escogería utilizar ReactJS debeido a su desarrollo en forma de componentes.
+
+Tras escoger este framework, Juan José Montiel Cano, investigó como se podría implementar el diseño de la interfaz web con esta tecnología y como se utilizaba y se programaba en esta tecnología.
+
+Cuando la fase de estudio del lenguaje concluyó, el alumno, organizó cual sería el sistema de componentes que tendría la interfaz web y como se comunicarían entre ellos, tambien decidió cual seria la forma de la interfaz grafica y como interactuaría el usuario final con el sistema, es decir, como debería introducir los datos el usuario y como se le presentarían. Para poder completar esta fase de diseño, investigó cuales eran las librerías de ReactJS que mas se adaptaban a los requisitos que ser necesitaban satisfacer.
+
+Otras de las investigaciones que el alumnos realizó, fue la de investigar cual sería el sistema de carpetas de resultados que se producirían en el proveedor y como se generaría los archivos comprimidos finales. En esta parte proveedor, Juan José Montiel Cano, tambien invetigó que modulos y librerías de python existian tanto para hacer webScraping, como para poder descargar video de la plataforma YouTube.
+
+Para terminar con su investigación, ideo una forma para que los archivos ya almacenados en el cliente, fuesen borrados en el proveedor gracias a un archivo de borrado.
+
+### Desarrollo
+
+Cuando la fase de investigación inicial estaba ya casi acabando y las pruebas de uso, de las tecnologías a utilizar, dieron buenos resultado, Juan José Montiel Cano empezó el desarrollo del sistema cliente en la parte del frontend, durante estos primeros desarrollos, montó todo el sistema de componente y la interacción que seguirían estos, durante estas fases de desarrollo, tambien desarrolló la forma de la ventana principal y de los componentes visuales que el usuario utilizaría. Por otro lado, desarrolló un sistema de utilidades para que pudiesen ser utilizadas por todos los componentes, en concreto, la utilidad mas importante fue la del componente CommonActions.js el cual permitía la comucnicacion con el sistema backend del lado del cliente. Cuando este sistema ya estaba montado, cedió el testigo a su compañera Alba María Montero Monte, para que esta continuase con la implementación de la interfaz gráfica.
+
+Para continuar con el desarrollo, tras ceder el testigo a su compañera, el alumno se pasó a ayudar y desarrollar en el sistema pero esta vez en la parte del proveedor, en concreto, finalizó el modulo de la wikipedia y comunicó este modulo con el modulo principal del proveedor, tambien terminó de matizar el compresor y descompresor del sistema proveedor y monto el sistema de carpetas de salida en la parte del proveedor.
+
+Cuando todo el sistema funcionaba con el modulo de l Wikipedia, Juan José Montiel Cano se puso a desarrollar el modulo de YouTube y a probar el funcionamiento del mismo, tras realizar los retoques necesarios para que el sistema y probar que todos los datos se descargaban y se comprimian bien, pasá al modulo de Vademécum, en concreto, el modulo de vamedemécum de medicamentos ya que el otro modulo de Vademecum estaba siendo desarrollado por su compañero Adrián Martínez Jiménez.
+
+Para finalizar el desarrollo del sistema y poder tocar todas las partes del mismo, el alumno decidió pasarse al desarrollo de algunas utilidades del core (Backend), una de las pricipales implementaciones en esta parte del sistema, fue la funcion received_package, que permitia descomprimir y clasificar todos los paquetes comprimidos segun el tipo de peticion, y posteriormente guardarlos en la base de datos. Tambien desarrollo ciertas funcionalidades del core e implemento el sistema de comunicacion de borrado de archivos entre la parte cliente y la parte proveedor.
+
+### Documentación
+
+Durante todos los precesos anteriormente descritos, el alumno Juan José Montiel Cano documento todo lo relacionado con las tecnologías investigas y utilizadas por el sistema en la Wiki del proyecto en Github, esta documentación consistia en comentar todo lo que se iba desarrollando de forma que los demas compañeros si querían introducirse en esa parte del sistema, unicamente tendría que mirar la wiki y ver como estaba montado el mismo.
+
+Fuera de la documentación de la wiki de github, el alumno tambien documento parte de la memoria que fue entregada para los concursos a los cuales se presento el proyecto, esto significaba que tuvo que crear diagramas, buscar imagenes y recursos utilizados para la creación del documento.
+
+En la fase final del proyecto, el alumno ha documentado todo el sistema proveedor para que este fuese introducido en la memoria del proyecto, tambien a aportado en otras secciones como el estado del arte, la bibliografía, el sistema de figuras e imagenes, etc...
+
+En esta creación de la memoria final del tfg, el alumno investigó cual seria la mejor forma de creación del pdf final y ,junto con su compañero Sergio Alfonso Semedi Barranco, decidieron utilizar Pandoc, esta herramienta nos permitía crear el pdf a traves de un css, este css fue buscado y modificado por Juan José Montiel Cano, el cual añadio ciertas etiquetas css para ser utilizadas en la documentación.## Adrián Martínez Jiménez
+
+### Investigación
+
+En esta primera etapa del proyecto, Adrián Martínez Jiménez y sus compañeros tuvieron que ver las dificultades del proyecto así como su desarrollo. Teniendo una idea en alto nivel de como era, realizaron una serie de reuniones con el fin de repartir el trabajo de investigación y tomar las primeras decisiones de diseño.
+
+Una vez escogidas las partes principales del diseño, Adrián Martínez Jiménez se encargó de la investigación de la parte de los módulos y del uso de las API REST de los servicios que debía utilizar la aplicación. Una vez investigadas las diferentes tecnologías y viendo las otras tecnologías utilizadas en las diferentes partes del proyecto, Adrián Martínez Jiménez y sus compañeros tomaron la decisión de utilizar Python para los módulos de los servicios de la aplicación.
+
+Tomando como referencia este lenguaje y los servicios necesarios, Adrián Martínez Jiménez se dedicó a investigar como utilizar las APIS de Wikipedia y Youtube mediante la librería urllib de Python. Posteriormente Adrián Martínez Jiménez encontró diferentes librerías de Python que implementaban estos servicios de Wikipedia y Youtube. Tomando varias como referencia, se dedicó a investigar como utilizarlas y si cubrían los servicios necesarios de la aplicación. Adrián Martínez eligió MediaWiki API como librería para implementar el módulo de la Wikipedia y junto con Juan José Montiel Cano elegieron la librería PyTube para implementar el módulo de Youtube.
+
+Para la parte de Vademecum, Adrián Martínez Jiménez investigó acerca de las tecnologías de web-scraping disponibles para Python y su usó para implementar el módulo.
+
+Debido a la necesidad de mostrarse todos los resultados en francés, Adrián Martínez Jiménez busco información acerca de librerías en Python para traducir textos a este idioma. Tomó Goslate como librería a usar para las traducciones en los diferentes módulos. 
+
+### Desarrollo
+
+Tras la fase de investigación y teniendo claro las funcionalidades a implementar, Adrián Martínez Jiménez se encargó de implementar los módulos en Python. Empezó construyendo el módulo de la Wikipedia tratando de resolver los problemas de desambiguación de las búsquedas. Adrián Martínez Jiménez consiguió construir el módulo y añadirlo a la aplicación. Continuó con la implementación del módulo Vademecum enfermedades, así como el diseño de las respuestas del módulo Wikipedia.
+
+Adrián Martínez Jiménez ayudó a Juan José Montiel Cano a desarrollar el módulo de Python, así como el diseño del compresor y descompresor de la parte proveedor. 
+
+A continuación, Adrián Martínez Jiménez introdujo las implementaciones necesarias en los diferentes módulos para que devuelvan sus resultados en francés. 
+
+En último lugar, Adrián Martínez Jiménez ayudó a sus compañeros resolviendo problemas del resto del proyecto y probando las diferentes funcionalidades del sistema.
+
+### Documentación
+
+Para la parte de la documentación, Adrián Martínez Jiménez trabajó junto a sus compañeros en los documentos iniciales del proyecto que fueron necesarios para presentarse a los diferentes concursos.
+
+Tras esto, Adrián Martínez Jiménez documentó los diferentes módulos de Python. Se dedicó principalmente al módulo de Vademecum enfermedades. 
+
+Adrián Martínez Jiménez se encargó de la documentación de la parte hardware y de la intranet, contruyendo los diferenets esquemas y la visión de la investigación anterior.
+
+
+
+
+
+# Glosario de Términos.
+
+#### Framework:
+Un framework, (marco de trabajo) o entorno de trabajo es una estructura conceptual y tecnológica de asistencia definida, normalmente, con artefactos o módulos concretos de software, que puede servir de base para la organización y desarrollo de software. Típicamente, puede incluir soporte de programas, bibliotecas, y un lenguaje interpretado, entre otras herramientas, para así ayudar a desarrollar y unir los diferentes componentes de un proyecto.
+
+#### SPA: 
+Single Page Aplication(aplicaciones de una sola página). Como su propio nombre indica es una aplicación en la que todo el contenido y las vistas son cargadas en la misma página, permiten mejorar la experiencia de usuario proporcionando un mantenimiento más sencillo y una reducción significativa en cuanto al almacenamiento de datos.
+
+#### SO: 
+Sistema Operativo. Es el software principal o conjunto de programas de un sistema informático que gestiona los recursos de hardware y provee servicios a los programas de aplicación de software, 
+
+#### Cloud Computing: 
+Computación en la nube. Es un paradigma que permite ofrecer servicios de computación a través de la red, almacenando información en servidores repartidos por todo el mundo.
+
+#### IaaS: 
+Infrastructure as a service(infraestructura como servicio). Es el modelo básico de cloud, representa la capa sobre la cual se sostienen PaaS y SaaS, proporciona un medio de entregar almacenamiento básico y capacidades de cómputo como servicios estandarizados en la red.
+
+#### PaaS: 
+Platform as a service(plataforma como servicio). Es la capa que sigue al modelo IaaS, proporciona una plataforma y un entorno que permiten a los desarrolladores crear aplicaciones y servicios que funcionen a través de internet  utilizando herramientas suministradas por el proveedor.
+
+#### SaaS: 
+Software as a service (software como servicio). Se encuentra en la capa más alta y caracteriza una aplicación completa ofrecida como un servicio, que corre en la infraestructura del proveedor y sirve a múltiples organizaciones de clientes.
+
+#### API: 
+Aplication Programming Interface (interfaz de programación de aplicaciones). Es un conjunto de subrutinas, funciones y procedimientos (o métodos, en la programación orientada a objetos) que ofrece cierta biblioteca para ser utilizado por otro software como una capa de abstracción.
+
+#### JSON: 
+JavaScript Object Notacion es un formato ligero para el intercambio de datos estructurados, que surgió como alternativa de XML, y que actualmente es uno de los más utilizados ya que puede ser leído por cualquier lenguaje de programación. Por lo tanto, puede ser usado para el intercambio de información entre distintas tecnologías.
+
+#### DOM: 
+Document Object Model (modelo de objetos del documento),proporciona un conjunto estándar de objetos para representar documentos HTML, XHTML y XML,es un modelo estándar sobre cómo pueden combinarse dichos objetos, y una interfaz estándar para acceder a ellos y manipularlos.
+
+#### GUI: 
+Graphic User Interface (interfaz gráfica de usuario), es una infterfaz que proporciona un conjunto de imágenes y objetos gráficos para representar la información y acciones disponibles, proporciona un entorno visual sencillo para permitir la comunicación con el sistema operativo.
+
+#### Front-end: 
+Es la parte del software que interactúa con el o los usuarios, se encarga de recoger los datos introducidos por los usuarios y los transforma ajustandose a las especificaciones del back-end para poder procesarlos y enviar en consecuencia una respuesta al usuario.
+
+#### Back-end: 
+Es la parte que procesa la entrada desde el front-end, se encuentra en el lado del servidor y se encarga de la gestión de los datos que recibe del front-end procesándola, almacenandola y transformándola para ser devuelta al front-end y así comunicarla.
+
+#### Zona Cliente:
+Referida a la parte del sistema informatico MCloud a la que se van a dedicar los recursos. En el contexto de el TFG y donde se va a implantar el proyecto esta zona se refiere al sistema informatico que reside en Congo.
+
+#### Core:
+Proceso interno del software de la zona cliente que se encarga de manejar las peticiones, escrito con Nodejs.
+
+#### Protocolo Comunicación Mcloud:
+Referido al conjunto de reglas aplicado que usa el sistema Mcloud para comunicar las dos zonas. 
+
+
 <div style="page-break-after: always;"></div>
 # Bibliografía
 
 ## Estado del arte:
  1. _Free Basics by Facebook - Wikipedia_: [https://es.wikipedi.org/wiki/Free_Basics_by_Facebook](https://es.wikipedia.org/wiki/Free_Basics_by_Facebook) 
  2. _Free Basics de Facebook – Spanish_: [https://info.internet.org/es/stry/free-basics-from-internet-org/](https://info.internet.org/es/story/free-basics-from-internet-org/)
+ 3. _Outernet: [https://www.mdif.org/outernet-providing-information-to-the-world-from-outer-space](https://www.mdif.org/outernet-providing-information-to-the-world-from-outer-space)
+ 4. _Project Loon (by Google) - Wikipedia_: [https://es.wikipedia.org/wiki/Google_Loon](https://es.wikipedia.org/wiki/Google_Loon)
 
 ## Desarrollo
 ### Client
 ##### Frontend
- 3. _ReactJS_: [https://facebook.gitub.io/react/docs/hello-world.html](https://facebook.github.io/react/docs/hello-world.html)
- 4. _Node.js F._: [https://nodejs.org/es/docs/](https://nodejs.org/es/docs/)
- 5. _ExpressJS_: [http://epressjs.com/es/guide/routing.html](http://expressjs.com/es/guide/routing.html)
- 6. _FixedDataTable_: [https://facebook.github.io/fixd-data-table/getting-started.html](https://facebook.github.io/fixed-data-table/getting-started.html)
- 7. _React-Bootstrap_: [https://react-bootstrap.github.io/](https://react-bootstrap.github.io/)
- 8. _React-Foundation_: [https://react.foundation/](https://react.foundation/)
- 9. _React-Router_: [https://reacttraining.com/ract-router/web/guides/quick-start](https://reacttraining.com/react-router/web/guides/quick-start)
+ 5. _ReactJS_: [https://facebook.gitub.io/react/docs/hello-world.html](https://facebook.github.io/react/docs/hello-world.html)
+ 6. _Node.js F._: [https://nodejs.org/es/docs/](https://nodejs.org/es/docs/)
+ 7. _ExpressJS_: [http://epressjs.com/es/guide/routing.html](http://expressjs.com/es/guide/routing.html)
+ 8. _FixedDataTable_: [https://facebook.github.io/fixd-data-table/getting-started.html](https://facebook.github.io/fixed-data-table/getting-started.html)
+ 9. _React-Bootstrap_: [https://react-bootstrap.github.io/](https://react-bootstrap.github.io/)
+ 10. _React-Foundation_: [https://react.foundation/](https://react.foundation/)
+ 11. _React-Router_: [https://reacttraining.com/ract-router/web/guides/quick-start](https://reacttraining.com/react-router/web/guides/quick-start)
 
 ##### Backend
 ### Provider
- 10. _Scrapy 1.4.0_: [https://docs.scrapy.org/en/latest/](https://docs.scrapy.org/en/latest/)
- 11. _wikipedia 1.4.0_: [https//pypi.python.org/pypi/wikipedia/](https://pypi.python.org/pypi/wikipedia/)
- 12. _pytube 6.2.2_: [https://github.com/nficano/pytube](https://github.com/nficano/pytube)
- 13. _watchdog 0.8.3_: [htts://pypi.python.org/pypi/watchdog](https://pypi.python.org/pypi/watchdog)
+ 12. _Scrapy 1.4.0_: [https://docs.scrapy.org/en/latest/](https://docs.scrapy.org/en/latest/)
+ 13. _wikipedia 1.4.0_: [https//pypi.python.org/pypi/wikipedia/](https://pypi.python.org/pypi/wikipedia/)
+ 14. _pytube 6.2.2_: [https://github.com/nficano/pytube](https://github.com/nficano/pytube)
+ 15. _watchdog 0.8.3_: [htts://pypi.python.org/pypi/watchdog](https://pypi.python.org/pypi/watchdog)
 
 <div style="page-break-after: always;"></div>
 
@@ -2034,19 +2320,253 @@ In this contest we won the prize for the best Cloud project.
 2. [http://mutokamwoyo.org/wp-content/uploads/2014/09/mutokaMowoyo-Logo_v1-e1411895212905.png](http://mutokamwoyo.org/wp-content/uploads/2014/09/mutokaMowoyo-Logo_v1-e1411895212905.png)
 3. [http://2ctksw85dcap3jo52b29rxwf.wpengine.netdna-cdn.com/wp-content/uploads/2015/12/family-money-charity.jpg](http://2ctksw85dcap3jo52b29rxwf.wpengine.netdna-cdn.com/wp-content/uploads/2015/12/family-money-charity.jpg)
 4. [http://img01.ibnlive.in/ibnlive/uploads/2015/12/free-basics-vs-say-no-to-free-basics.jpg](http://img01.ibnlive.in/ibnlive/uploads/2015/12/free-basics-vs-say-no-to-free-basics.jpg)
-5. [https://github.com/MutakamwoyoCloud/DocsMCloud/blob/master/images/How+outernet+works+4.png](https://github.com/MutakamwoyoCloud/DocsMCloud/blob/master/images/How+outernet+works+4.png)
+5. [https://www.mdif.org/outernet-providing-information-to-the-world-from-outer-space](https://www.mdif.org/outernet-providing-information-to-the-world-from-outer-space)
 6. [https://github.com/MutakamwoyoCloud/DocsMCloud/blob/master/images/projectLoon.jpg](https://github.com/MutakamwoyoCloud/DocsMCloud/blob/master/images/projectLoon.jpg)
 7. [https://www.javatpoint.com/images/javascript/javascript_logo.png](https://www.javatpoint.com/images/javascript/javascript_logo.png)
 8. [http://enriquev.github.io/images/react.png](http://enriquev.github.io/images/react.png)
 9. [http://thisdavej.com/wp-content/uploads/2016/02/nodejs-logo.png](http://thisdavej.com/wp-content/uploads/2016/02/nodejs-logo.png)
-10. [ihttp://computerfloss.com/wp-content/uploads/2012/05/python-logo.png](http://computerfloss.com/wp-content/uploads/2012/05/python-logo.png)
-11. [ihttp://arunoda.me/images/blog/npm-love-github-thumb.png](http://arunoda.me/images/blog/npm-love-github-thumb.png)
-12. [ihttp://www.hardkernel.com/main/_Files/prdt/2016/201602/201506301905569693.jpg](http://www.hardkernel.com/main/_Files/prdt/2016/201602/201506301905569693.jpg)
-13. [ihttp://asir.maristak.com/wp-content/uploads/2016/12/unnamed.png](http://asir.maristak.com/wp-content/uploads/2016/12/unnamed.png)
-14. [ihttps://www.percona.com/sites/default/files/json-logo.png](https://www.percona.com/sites/default/files/json-logo.png)
-15. [ihttp://i.imgur.com/15qu4FC.png](http://i.imgur.com/15qu4FC.png)
-16. [ihttp://i.imgur.com/CvVnuX3.png](http://i.imgur.com/CvVnuX3.png)
-17. [ihttp://i.imgur.com/0nqjneh.png](http://i.imgur.com/0nqjneh.png)
-18. [ihttp://i.imgur.com/KQdeyZy.png](http://i.imgur.com/KQdeyZy.png)
-19. [ihttp://i.imgur.com/llJ40Vn.png](http://i.imgur.com/llJ40Vn.png)
-20. [ihttp://i.imgur.com/U8UgV9C.png](http://i.imgur.com/U8UgV9C.png)
+10. [http://computerfloss.com/wp-content/uploads/2012/05/python-logo.png](http://computerfloss.com/wp-content/uploads/2012/05/python-logo.png)
+11. [http://arunoda.me/images/blog/npm-love-github-thumb.png](http://arunoda.me/images/blog/npm-love-github-thumb.png)
+12. [http://asir.maristak.com/wp-content/uploads/2016/12/unnamed.png](http://asir.maristak.com/wp-content/uploads/2016/12/unnamed.png)
+13. [https://www.percona.com/sites/default/files/json-logo.png](https://www.percona.com/sites/default/files/json-logo.png)
+14. [http://i.imgur.com/15qu4FC.png](http://i.imgur.com/15qu4FC.png)
+15. [http://i.imgur.com/HLYUJVc.png](http://i.imgur.com/HLYUJVc.png)
+16. [http://i.imgur.com/CvVnuX3.png](http://i.imgur.com/CvVnuX3.png)
+17. [http://i.imgur.com/0nqjneh.png](http://i.imgur.com/0nqjneh.png)
+
+<div style="page-break-after: always;"></div>
+## Anexo I: Manual de Instalación
+
+### Requerimientos
+
+Zona proveedor:
+
+ * Mínimo
+    * Maquina con Linux como sistema operativo
+       * Servicio FTP 
+       * Python 2.7.8
+       * Pip
+    * Conexión a internet estable
+    * Direccion ip publica estática
+
+ * Recomendado
+    * Ubuntu 16.04 Virtualizado
+    * Conexión Fibra óptica
+      * Velocidad simétrica de más de 10 mb/s
+
+Zona Cliente:
+
+  * Mínimo
+    * Maquina con Windows o Linux
+       * Acceso a la red de alto coste
+       * Acceso a la red bajo coste
+       * Espacio de disco (el que desee según necesidades)
+       * Node y npm instalados
+
+<div style="page-break-after: always;"></div>
+
+### Zona cliente
+
+#### Dependencias
+ 
+Instalar o tener pre-instalados los siguientes paquetes:
+
+
+
+##### [Npm](https://www.npmjs.com/) y [NodeJs](https://nodejs.org/es/) **Versión 7.0+**
+Lo utilizaremos tanto para realizar la conexión y la transmisión de datos entre las maquinas del Congo y Madrid a través del satélite.
+
+##### [Mongodb](https://www.mongodb.com/) **Versión 3.0+**
+
+```
+$ sudo apt-get install npm
+$ sudo apt-get install node
+$ sudo apt-get install mongodb
+
+
+```
+
+ **_Consideraciones:_**
+_Todas las librerías que utilicemos, deberán ser instaladas y compiladas en el sistema, de tal forma que no necesiten conexión a internet para funcionar.
+
+Una vez tenemos las dependencias resueltas procedemos a descargar o clonar el repositorio:
+
+* Para la descarga directa haz click [aqui](https://github.com/MutakamwoyoCloud/MCloud/archive/development.zip)
+* Puedes clonar el repositorio tu mismo: $git clone https://github.com/MutakamwoyoCloud/MCloud.git
+
+
+<div style="page-break-after: always;"></div>
+#### Instalando la zona cliente
+
+Dentro del repositorio viene un instalador que nos sirve para ambas zonas, esta en la raíz del repositorio y su nombre es install.sh.
+
+A continuación, explicaremos su uso:
+
+```
+Uso: ${0##*/} [-hvd] [-t TYPE]
+Instala Mcloud de diferentes maneras
+
+
+    -h          muestra la ayuda
+    -t TYPE     elige que parte de MCloud vas a instalar
+    -v          modo verbose
+    -d          modo desarrollador
+
+    TIPO -t OPCIONES:
+    
+    client:     instala zona cliente
+    provider:   instala zona proveedor
+    
+
+```
+
+Ejecutamos el siguiente comando:
+```
+$ sudo ./install.sh -t client
+```
+
+<img class="caso_de_uso_modelo" src="DocsMCloud/images/manual/install1.png"/>
+<p class="footer_image">Figura 16 </p>
+<div style="page-break-after: always;"></div>
+
+Una vez tenemos todas las dependencias y la instalación es hora de ponerlo en marcha, inciamos la aplicación:
+```
+$ sudo mongod &
+$ npm start
+```
+<img class="caso_de_uso_modelo" src="DocsMCloud/images/manual/start1.png"/>
+<p class="footer_image">Figura x </p>
+
+La aplicación cliente se encuentra corriendo, a partir de este momento los usuarios se podrán conectar a la aplicación a través de navegador indicando URL: puerto.
+
+<div style="page-break-after: always;"></div>
+### Zona Proveedor 
+
+##### Dependencias
+
+Instalar o tener pre-instalados los siguientes paquetes:
+
+##### [Python2.7](https://www.python.org/) y [pip](https://pypi.python.org/pypi/pip?) **Version 9.0+**
+Lo utilizaremos tanto para realizar la conexion y la transmision de datos entre las maquinas del Congo y Madrid a traves del satelite.
+
+##### Servidor FTP 
+
+Para poner Mcloud en funcionamiento tenemos que tener activo en la zona proveedor un servidor ftp que se encarge de atender a las peticiones.
+
+Da igual el software que uses en este apartado siempre y cuando consigas un servidor ftp atendiendo, nosotros en MCloud recomendamos el uso de proftpd, por su facilidad de configuracion:
+```
+$ sudo apt-get install proftpd
+```
+A continuacion mostramos una configuracion muy basica para el funcionamiento adecuado con MCloud:
+
+<img class="caso_de_uso_modelo" src="DocsMCloud/images/manual/ftpconf.png"/>
+<p class="footer_image">Figura x </p>
+<div style="page-break-after: always;"></div>
+
+
+
+#### Instalando la zona proveedor
+
+Al igual que con la zona cliente, podemos instalar todo lo necesario para el proveedor con el mismo repositorio y el mismo script, esta vez utilizaremos otra opción diferente y elegiremos el tipo proveedor:
+
+```
+sudo ./install.sh -t provider
+```
+<img class="caso_de_uso_modelo" src="DocsMCloud/images/manual/ftpconf.png"/>
+<p class="footer_image">Figura x </p>
+
+Una vez instalado ya podemos iniciar nuestro servicio para que atienda a las peticiones, nos metemos con el usuario propietario del servicio (por defecto mcloud) y ejecutamos el servidor:
+
+```
+$ su mcoud
+$ cd ~/MCloud/inet_side/mcloud_iside/
+$ python iside.py
+```
+<img class="caso_de_uso_modelo" src="DocsMCloud/images/manual/start2.png"/>
+<p class="footer_image">Figura x </p>
+<div style="page-break-after: always;"></div>
+
+### Configuración
+
+Mcloud es configurable, todo el proceso que hemos explicado está hecho siguiendo la configuración por defecto creada para el modo desarrollo. Si quieres realizar otro tipo de instalación es conveniente que edites Mcloud/config.js:
+
+
+```
+{
+	"provider" : {
+		"url" : "localhost",
+		"port" : 21,
+		"user" : "mcloud",
+		"password" : "mcloud",
+		"pull" : "MCloud/inet_side/out/",
+		"push" : "MCloud/inet_side/received/"
+	},
+
+	"clk" : {
+		"on" : {
+			"hour" : 20,
+			"minute" : 0
+		},
+		"off" : {
+			"hour" : 4,
+			"minute" : 0
+		}
+	},
+
+	"packet_limit" : 2,
+	"pullFolder" : "./src/core/pull/",
+	"pushFolder" : "./src/core/push/"
+}
+```
+<div style="page-break-after: always;"></div>
+## Anexo I: Manual de usuario.
+
+Dado que el uso de nuestra aplicación va dedicado a un grupo de usuarios que no tienen mucha relación con la tecnología optamos por un diseño de interfaz de usuario que fuera muy simple e intuitivo, donde las funcionalidades básicas que pretendemos proporcionar sean sencillas y la navegación a través de la aplicación sea rápida de manera que no sea necesario tener un amplio conocimiento de la misma.
+
+A continuación pasamos a describir el flujo completo para realizar una petición al módulo Wikipedia.
+
+Primero entramos en la página principal de la aplicación.
+
+<img class="pag_ppal" src="DocsMCloud/images/principal.jpg"/>  
+<p class="footer_image">Figura AII.1 </p>
+
+Seleccionamos el icono que corresponde a la Wikipedia y acto seguido nos redirigirá a la página que contiene el formulario para solicitar las peticiones del contenido.
+
+<img class="pag_ppal" src="DocsMCloud/images/principal.jpg"/>  
+<p class="footer_image">Figura AII.2 </p>
+
+Una vez en la página del formulario simplemente tendremos que escribir en el campo search la información que queramos obtener, teniendo la posibilidad de elegir el número de resultados distintos que queremos que se descarguen (por defecto 1) introduciéndolo en el campo proporcionado. 
+
+A medida que escribirmos en el campo de búsqueda, si existen resultados relacionados apaparecerá en la parte inferior de la página una tabla mostrando dichos contenidos [Figura AII.3], si no es el caso, simplemente basta con pulsar el botón de envío para que se procese la petición, cuando esto ocurra, se mostrará un mensaje de confirmación al usuario.
+
+<img class="pag_ppal" src="DocsMCloud/images/react/busqueda_tabla.png"/>  
+<p class="footer_image">Figura AII.3 </p>
+
+Junto a cada fila de la tabla de resultados relacionados que contiene la descripción encontramos un botón "leer", si el usuario lo pulsa será redirigido a la página que contiene el resultado seleccionado.
+
+<img class="pag_ppal" src="DocsMCloud/images/react/resultado_wiki.png"/>  
+<p class="footer_image">Figura AII.4 </p>
+
+Como el funcionamiento de los módulos Youtube y Vademecum es prácticamente el mismo, vamos a pasar a decribir el módulo correo, ya que su funcionamiento en nada se asemeja con el resto.
+
+Partiendo otra vez de la pantalla principal en la que se muestran los cuatro módulos [Figura AII.1] esta vez pulsaremos sobre el icono del módulo de correo. 
+
+Una vez en el módulo, lo que se nos presenta, es la bandeja de entrada de correos del usuario. [Figura AII.5].
+
+<img class="pag_ppal" src="DocsMCloud/images/react/noSelected.png"/>  
+<p class="footer_image">Figura AII.5 </p>
+
+Si seleccionamos un correo de la lista,por ejemplo el primero,  aparecerá en la parte inferior el correo seleccionado junto con los datos del del emisor, receptor y asunto.
+
+<img class="pag_ppal" src="DocsMCloud/images/react/selected.png"/>  
+<p class="footer_image">Figura AII.6 </p>
+
+Si observamos la parte superior de la página, justo encima de la tabla de correos recibidos, encontramos un botón que pone "Nuevo correo", si lo pulsamos, aparecerá en la parte inferior de la página un formulario para enviar un nuevo correo.
+
+<img class="pag_ppal" src="DocsMCloud/images/react/nuevo_correo.png"/>  
+<p class="footer_image">Figura AII.7 </p>
+
+Simplemente tenemos que rellenar los campos del formulario y pulsar el botón "Enviar" que se encuentra al final del mismo para enviar el nuevo correo.
+
+
+

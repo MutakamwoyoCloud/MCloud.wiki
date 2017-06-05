@@ -22,5 +22,8 @@ cat                                     portada_memoria.md                      
                                                         modulos.md wikipedia.md vademecum_medicamentos.md vademecum_medicamentos.md \
                                                 casos_de_uso.md                                                                     \
                                         repercusiones.md discussions.md                                                             \
+                                        sergio.md AlbaMariaMonteroMonte.md JuanJoseMontielCano.md Adrian.md                         \
+                                        glosario.md                                                                                 \
                                         bibliografia.md                                                                             \
+                                        manual.md uso.md                                                                            \
                                         > total.md   
