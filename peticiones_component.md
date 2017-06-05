@@ -1,4 +1,5 @@
 
+<div style="page-break-after: always;"></div>
 #### 3.3.2.2.1 Módulo Peticiones
 
 Este es el componente principal en el cual se representa el formulario para solicitar las nuevas peticiones de búsqueda y una tabla con los resultados (si los hubiera).
@@ -47,6 +48,7 @@ handleChange(event)
 
 ``` 
 
+<div style="page-break-after: always;"></div>
 ###### render
 
 Este es el método que hace visible el componente, puede apreciarse como se llama al componente _NameForm_ y el componente _Table_ pasándola como atributo los métodos mencionadas anteriormente para que ellos, como componente de forma independiente, realicen las funciones necesarias correspondientes.
@@ -88,6 +90,7 @@ Este es el método que hace visible el componente, puede apreciarse como se llam
 
 
 
+<div style="page-break-after: always;"></div>
 #### Subcomponente NameForm
 Este componente está incluido en el anterior, más concretamente es la parte que corresponde al formulario de búsqueda de nuevas peticiones. Pasamos a analizar los métodos principales que hemos comentado en el apartado anterior.
 
@@ -159,6 +162,7 @@ Pinta el componente teniendo en cuenta, en primer lugar que no se trate del mód
 
 <p class="footer_image">Figura 10: Componente peticiones</p>
 
+<div style="page-break-after: always;"></div>
 #### Subcomponente Table
 
 Este es el otro componente que se incluye en _Peticiones_. Su finalidad es mostrar la tabla con los resultados de búsquedas que ya se han realizado previamente, mostrando en cada una de las filas los distintos contenidos relacionados con la misma.

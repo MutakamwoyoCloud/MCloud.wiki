@@ -33,6 +33,7 @@ Su desarrollo es imprescindible ya que es la manera que tiene el usuario de mand
      
 * **Correo**: Pantalla en la que podemos visualizar la bandeja de correos y enviar uno nuevo.
      
+<div style="page-break-after: always;"></div>
 ##### Componentes externos utilizados
 
 * React-Foundation

@@ -1,5 +1,12 @@
 
+<div style="page-break-after: always;"></div>
 ## Alba Mária Montero Monte
+
+<br>
+<br>
+<br>
+<br>
+<br>
 
 ### Investigación
 
@@ -13,6 +20,10 @@ Una vez que decidimos que el lenguaje que utilizaríamos sería JavaScript Alba 
 
 También realizó investigaciones por parte de la zona del servidor, más concretamente sobre Python para poder crear un script que monitorizara cambios en una carpeta perteneciente al explorador de archivos, decidió utilizar Watchdog una API de Phyton que proporcionaba las funcionalidades que necesitabamos.
 
+<br>
+<br>
+<br>
+
 ## Desarrollo
 
 Después de nuestra fase de investigación, y una vez definidas las tecnologías que ibamos a utilizar en el proyecto, Alba comenzó a implementar funcionalidades dentro de la zona del proveedor, diseñando el script WatchDog que utilizaríamos en la zona cliente para detectar cuando se había recibido una petición nueva, también comenzó a desarrollar la idea del manejador encargado de gestionar las peticiones que llegaban a la zona del servidor aunque finalmente pasó esta tarea a su compañero Juan y ella se dedicó por entero a la parte del desarrollo front-end de la aplicación.
@@ -25,6 +36,11 @@ Para poder llevar a cabo esta fase del desarrollo, Alba decidió instalar varios
 
 Una vez terminado el diseño se encargó de realizar pruebas para comprobar que todo funcionaba correctamente antes de pasar a la fase de documentación.
 
+<br>
+<br>
+<br>
+
+<div style="page-break-after: always;"></div>
 
 ## Documentación
 
@@ -37,3 +53,6 @@ Para Alba esto fue muy beneficioso a la hora de ponerse a redactar la memoria de
 En cuanto a la memoria, se encargó de toda la documentación relacionada con la tecnología utilizada en el front-end y la explicación de la interfaz gráfica de usuario, ya que es la parte del proyecto a la que ha dedicado la fase de implementación. 
 
 Utilizando la información que recopiló anteriormente también realizó la introducción del proyecto, el resumen, las conclusiones, estado del arte, manual de usuario, capturas y diagramas varios, también en colaboración con el resto de compañeros la estructura del documento y aportaciones varias según iban surgiendo necesidades.
+
+
+<div style="page-break-after: always;"></div>

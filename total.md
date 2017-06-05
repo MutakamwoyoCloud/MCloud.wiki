@@ -454,6 +454,7 @@ A continuación presentamos una lista con los componentes _Hardware_ necesarios 
 
 
 
+<div style="page-break-after: always;"></div>
 ### 3.2.2 Intranet
 ![image3]
 <p class="footer_image">Figura 4: Mapa poblado(República democrática del Congo)</p>
@@ -655,6 +656,7 @@ Su desarrollo es imprescindible ya que es la manera que tiene el usuario de mand
      
 * **Correo**: Pantalla en la que podemos visualizar la bandeja de correos y enviar uno nuevo.
      
+<div style="page-break-after: always;"></div>
 ##### Componentes externos utilizados
 
 * React-Foundation
@@ -664,6 +666,8 @@ Su desarrollo es imprescindible ya que es la manera que tiene el usuario de mand
 * React_Notification-System
 * Fixed-data-table
 * jQuery
+
+<div style="page-break-after: always;"></div>
 #### 3.3.2.2.1 Módulo Peticiones
 
 Este es el componente principal en el cual se representa el formulario para solicitar las nuevas peticiones de búsqueda y una tabla con los resultados (si los hubiera).
@@ -712,6 +716,7 @@ handleChange(event)
 
 ``` 
 
+<div style="page-break-after: always;"></div>
 ###### render
 
 Este es el método que hace visible el componente, puede apreciarse como se llama al componente _NameForm_ y el componente _Table_ pasándola como atributo los métodos mencionadas anteriormente para que ellos, como componente de forma independiente, realicen las funciones necesarias correspondientes.
@@ -753,6 +758,7 @@ Este es el método que hace visible el componente, puede apreciarse como se llam
 
 
 
+<div style="page-break-after: always;"></div>
 #### Subcomponente NameForm
 Este componente está incluido en el anterior, más concretamente es la parte que corresponde al formulario de búsqueda de nuevas peticiones. Pasamos a analizar los métodos principales que hemos comentado en el apartado anterior.
 
@@ -824,6 +830,7 @@ Pinta el componente teniendo en cuenta, en primer lugar que no se trate del mód
 
 <p class="footer_image">Figura 10: Componente peticiones</p>
 
+<div style="page-break-after: always;"></div>
 #### Subcomponente Table
 
 Este es el otro componente que se incluye en _Peticiones_. Su finalidad es mostrar la tabla con los resultados de búsquedas que ya se han realizado previamente, mostrando en cada una de las filas los distintos contenidos relacionados con la misma.
@@ -873,6 +880,8 @@ Esta método muestra la tabla de resultados en caso de que los haya, si no, en l
 ``` 
     
 <p class="footer_image">Figura 11: Tabla resultados busqueda</p>
+
+<div style="page-break-after: always;"></div>
 #### 3.3.2.2.2 Módulo Resultados 
 
 Este es el componente más sencillo de todos, podríamos decir que es el componente mínimo que podemos crear en _ReactJS_, ya que su única funcionalidad es mostrar información, los únicos métodos que tiene son el _constructor_ y el _render_ para mostrar la información en formato _HTML_.
@@ -922,6 +931,7 @@ En la [figura 12] se refleja la vista del componente, siguiendo con el ejemplo d
 <p class="footer_image">Figura 11: Muestra datos wikipedia</p>
 
  <div style="page-break-after: always;"></div>
+
 #### 3.3.2.3 Core 
 
 ##### Estructura
@@ -962,6 +972,7 @@ Contiene los métodos necesarios para guardar información con _mongodb_ y tambi
 
 
 
+<div style="page-break-after: always;"></div>
 
 
 
@@ -1022,6 +1033,7 @@ app.get('/api', (req, res) => {
 
 A continuación, vamos a enumerar los distintos puntos que tiene el servidor para contestar a las peticiones: 
 
+<div style="page-break-after: always;"></div>
 ##### Puntos de entrada del servidor:
 ###### Search
 
@@ -2073,24 +2085,34 @@ In this contest, we won the prize for the best Cloud project.
 <img class="pag_ppal" src="DocsMCloud/images/cusl.jpg"/> 
 
 <div style="page-break-after: always;"></div>
- ## División de trabajo
-### Sergio Semedi Barranco
+ 
+<div style="page-break-after: always;"></div>
+# Capítulo 6: División de trabajo
 
-#### Investigacion
+## Sergio Semedi Barranco
+<br>
+<br>
+<br>
+
+### Investigación
 
 La primera parte de un sistema software como puede ser MCloud tiene una carga muy pesada de investigación.
 En este difícil comienzo, Sergio y los demás integrantes del grupo tuvieron que hacer un trabajo conjunto a base de reuniones para decidir la primera parte de diseño inicial y ver como se iba a empezar la investigación.
 
 Sergio después de tener claro el diseño de alto nivel se dedico sobre todo a la parte del cliente, su tarea fue la de investigar a grandes rasgos todo lo relacionado con la tecnología backend de la zona cliente, que en este caso fue Node.
 
-En esta parte sobre todo se dedicó al descubrimiento de nuevas librerias escritas en JavaScript y Nodejs que nos sirvieran para integrarlas en MCloud, este tipo de tecnologías son: librerias FTP, librerias de almacenamiento (mongo), librerias de generación de identificadores...
+En esta parte sobre todo se dedicó al descubrimiento de nuevas librerías escritas en JavaScript y Nodejs que nos sirvieran para integrarlas en MCloud, este tipo de tecnologías son: librerias FTP, librerías de almacenamiento (mongo), librerías de generación de identificadores...
 
-Una de las partes más importantes además fue la dedicación de tiempo a pensar como hacer que interactúen las partes de MCloud juntas, un ejemplo puede ser la forma en la que el frontend se comunica con el backend a través de un proceso corriendo en otro puerto, Sergio también se encargó de hacer la especificación inicial del protocolo de comunicaciones de MCloud que se tradujo en un modelo muy basico de push y pullademas de pensar junto a los demás compañeros de equipo la arquitectura inicial del directorio.
+Una de las partes más importantes además fue la dedicación de tiempo a pensar como hacer que interactúen las partes de MCloud juntas, un ejemplo puede ser la forma en la que el frontend se comunica con el backend a través de un proceso corriendo en otro puerto, Sergio también se encargó de hacer la especificación inicial del protocolo de comunicaciones de MCloud que se tradujo en un modelo muy básico de push y pull ademas de pensar junto a los demás compañeros de equipo la arquitectura inicial del directorio.
 
-#### Desarrollo
+<br>
+<br>
+<br>
+
+### Desarrollo
 
 Una vez realizado el trabajo de investigación, Sergio se siguió dedicando en su mayor parte a la Zona cliente y más específicamente el core.
-Sergio se encargó de la parte de diseño del core además de su implementación más basica, construyo entre otras cosas el modelo basico del core: un servidor web que responda peticiones, un planificador que encolaba peticiones basicas de solo un tipo, un envoltorio sobre FTP para conseguir que funcionara el protocolo de comunicaciones, el módulo de almacenamiento y su especificación inicial, que nos permitiría guardar datos de forma permanente en la aplicación.
+Sergio se encargó de la parte de diseño del core además de su implementación más básica, construyo entre otras cosas el modelo basico del core: un servidor web que responda peticiones, un planificador que encolaba peticiones básicas de solo un tipo, un envoltorio sobre FTP para conseguir que funcionara el protocolo de comunicaciones, el módulo de almacenamiento y su especificación inicial, que nos permitiría guardar datos de forma permanente en la aplicación.
 
 En la implementación de todas estas clases hubo un arduo trabajo de ingeniería del software y arquitectura sobre el core, Sergio consiguió poner todo lo que había implementado en funcionamiento.
 
@@ -2111,8 +2133,11 @@ Resumen:
 * Resolución de bugs
 * Script de instalación
 
+<br>
+<br>
+<br>
 
-#### Documentacion
+### Documentación
 
 En esta parte, Sergio junto con el mantenimiento del repositorio se dedicó a la construcción de la wiki y su diseño inicial.
 En el inicio de MCloud hubo que decidir la forma de trabajo y el sistema, Sergio se dedicó en esta parte a ser co-mantenedor del repositorio de Github junto con Juan, establecer la arquitectura de ramas y metodología de trabajo además de la redacción de unos tutoriales destinados a todo aquel que quiera colaborar con el proyecto, en ellos se habla de git y de como se trabaja en MCloud.
@@ -2120,13 +2145,22 @@ Participo junto con el resto de sus compañeros en construir los documentos inic
 
 Sergio al igual que en desarrollo fue el encargado principal de encargarse de la documentación y explicación de la arquitectura del core, redacto un documento por cada clase que mostrara el uso de los componentes en cuestión.
 
-En la ultima fase del proyecto se dedico a construir esquemas que describieran la arquitectura de la aplicacion con su correspondiente redaccion de documentos, su ultima tarea fue la escritura de el manual de usuario de la aplicacion de MCloud.
+En la ultima fase del proyecto se dedico a construir esquemas que describieran la arquitectura de la aplicación con su correspondiente redacción de documentos, su ultima tarea fue la escritura de el manual de usuario de la aplicación de MCloud.
 
 
 
 
    
+<div style="page-break-after: always;"></div>
+
+<div style="page-break-after: always;"></div>
 ## Alba Mária Montero Monte
+
+<br>
+<br>
+<br>
+<br>
+<br>
 
 ### Investigación
 
@@ -2140,6 +2174,10 @@ Una vez que decidimos que el lenguaje que utilizaríamos sería JavaScript Alba 
 
 También realizó investigaciones por parte de la zona del servidor, más concretamente sobre Python para poder crear un script que monitorizara cambios en una carpeta perteneciente al explorador de archivos, decidió utilizar Watchdog una API de Phyton que proporcionaba las funcionalidades que necesitabamos.
 
+<br>
+<br>
+<br>
+
 ## Desarrollo
 
 Después de nuestra fase de investigación, y una vez definidas las tecnologías que ibamos a utilizar en el proyecto, Alba comenzó a implementar funcionalidades dentro de la zona del proveedor, diseñando el script WatchDog que utilizaríamos en la zona cliente para detectar cuando se había recibido una petición nueva, también comenzó a desarrollar la idea del manejador encargado de gestionar las peticiones que llegaban a la zona del servidor aunque finalmente pasó esta tarea a su compañero Juan y ella se dedicó por entero a la parte del desarrollo front-end de la aplicación.
@@ -2152,6 +2190,11 @@ Para poder llevar a cabo esta fase del desarrollo, Alba decidió instalar varios
 
 Una vez terminado el diseño se encargó de realizar pruebas para comprobar que todo funcionaba correctamente antes de pasar a la fase de documentación.
 
+<br>
+<br>
+<br>
+
+<div style="page-break-after: always;"></div>
 
 ## Documentación
 
@@ -2165,41 +2208,70 @@ En cuanto a la memoria, se encargó de toda la documentación relacionada con la
 
 Utilizando la información que recopiló anteriormente también realizó la introducción del proyecto, el resumen, las conclusiones, estado del arte, manual de usuario, capturas y diagramas varios, también en colaboración con el resto de compañeros la estructura del documento y aportaciones varias según iban surgiendo necesidades.
 
+
+<div style="page-break-after: always;"></div>
+
+<div style="page-break-after: always;"></div>
 ## Juan José Montiel Cano
+
+<br>
+<br>
+<br>
+<br>
 
 ### Investigación
 
-Durante la fase inicial del proyecto, Juan Jose Montiel Cano se encargó de la investigación de las tecnologías frontend que se encontraban actualmente en el "mercado" y seleccionar cual era la que mejor le venia al proyecto y cuales eran los motivos por los que habia escogido la tecnología con la que esta implementada el sistema frontend del cliente.
+Durante la fase inicial del proyecto, Juan Jose Montiel Cano se encargó de la investigación de las tecnologías frontend que se encontraban actualmente en el "mercado" y seleccionar cual era la que mejor le venia al proyecto y cuales eran los motivos por los que había escogido la tecnología con la que esta implementada el sistema frontend del cliente.
 
-Durante esta fase se decidió que el lenguaje a utilizar sería Javascript y ,que dentro del gran abanico de librerias y frameworks que estan implementados como JavaScript como imagen, en concreto se escogería utilizar ReactJS debeido a su desarrollo en forma de componentes.
+Durante esta fase se decidió que el lenguaje a utilizar sería Javascript y ,que dentro del gran abanico de librerias y frameworks que están implementados como JavaScript como imagen, en concreto se escogería utilizar ReactJS debeido a su desarrollo en forma de componentes.
 
 Tras escoger este framework, Juan José Montiel Cano, investigó como se podría implementar el diseño de la interfaz web con esta tecnología y como se utilizaba y se programaba en esta tecnología.
 
-Cuando la fase de estudio del lenguaje concluyó, el alumno, organizó cual sería el sistema de componentes que tendría la interfaz web y como se comunicarían entre ellos, tambien decidió cual seria la forma de la interfaz grafica y como interactuaría el usuario final con el sistema, es decir, como debería introducir los datos el usuario y como se le presentarían. Para poder completar esta fase de diseño, investigó cuales eran las librerías de ReactJS que mas se adaptaban a los requisitos que ser necesitaban satisfacer.
+Cuando la fase de estudio del lenguaje concluyó, el alumno, organizó cual sería el sistema de componentes que tendría la interfaz web y como se comunicarían entre ellos, también decidió cual seria la forma de la interfaz gráfica y como interactuaría el usuario final con el sistema, es decir, como debería introducir los datos el usuario y como se le presentarían. Para poder completar esta fase de diseño, investigó cuales eran las librerías de ReactJS que mas se adaptaban a los requisitos que ser necesitaban satisfacer.
 
-Otras de las investigaciones que el alumnos realizó, fue la de investigar cual sería el sistema de carpetas de resultados que se producirían en el proveedor y como se generaría los archivos comprimidos finales. En esta parte proveedor, Juan José Montiel Cano, tambien invetigó que modulos y librerías de python existian tanto para hacer webScraping, como para poder descargar video de la plataforma YouTube.
+Otras de las investigaciones que el alumnos realizó, fue la de investigar cual sería el sistema de carpetas de resultados que se producirían en el proveedor y como se generaría los archivos comprimidos finales. En esta parte proveedor, Juan José Montiel Cano, también investigó que módulos y librerías de python existían tanto para hacer webScraping, como para poder descargar video de la plataforma YouTube.
 
 Para terminar con su investigación, ideo una forma para que los archivos ya almacenados en el cliente, fuesen borrados en el proveedor gracias a un archivo de borrado.
 
+<br>
+<br>
+<br>
+
 ### Desarrollo
 
-Cuando la fase de investigación inicial estaba ya casi acabando y las pruebas de uso, de las tecnologías a utilizar, dieron buenos resultado, Juan José Montiel Cano empezó el desarrollo del sistema cliente en la parte del frontend, durante estos primeros desarrollos, montó todo el sistema de componente y la interacción que seguirían estos, durante estas fases de desarrollo, tambien desarrolló la forma de la ventana principal y de los componentes visuales que el usuario utilizaría. Por otro lado, desarrolló un sistema de utilidades para que pudiesen ser utilizadas por todos los componentes, en concreto, la utilidad mas importante fue la del componente CommonActions.js el cual permitía la comucnicacion con el sistema backend del lado del cliente. Cuando este sistema ya estaba montado, cedió el testigo a su compañera Alba María Montero Monte, para que esta continuase con la implementación de la interfaz gráfica.
+Cuando la fase de investigación inicial estaba ya casi acabando y las pruebas de uso, de las tecnologías a utilizar, dieron buenos resultado, Juan José Montiel Cano empezó el desarrollo del sistema cliente en la parte del frontend, durante estos primeros desarrollos, montó todo el sistema de componente y la interacción que seguirían estos, durante estas fases de desarrollo, también desarrolló la forma de la ventana principal y de los componentes visuales que el usuario utilizaría. Por otro lado, desarrolló un sistema de utilidades para que pudiesen ser utilizadas por todos los componentes, en concreto, la utilidad mas importante fue la del componente CommonActions.js el cual permitía la comunicación con el sistema backend del lado del cliente. Cuando este sistema ya estaba montado, cedió el testigo a su compañera Alba María Montero Monte, para que esta continuase con la implementación de la interfaz gráfica.
 
-Para continuar con el desarrollo, tras ceder el testigo a su compañera, el alumno se pasó a ayudar y desarrollar en el sistema pero esta vez en la parte del proveedor, en concreto, finalizó el modulo de la wikipedia y comunicó este modulo con el modulo principal del proveedor, tambien terminó de matizar el compresor y descompresor del sistema proveedor y monto el sistema de carpetas de salida en la parte del proveedor.
+Para continuar con el desarrollo, tras ceder el testigo a su compañera, el alumno se pasó a ayudar y desarrollar en el sistema pero esta vez en la parte del proveedor, en concreto, finalizó el modulo de la wikipedia y comunicó este modulo con el modulo principal del proveedor, también terminó de matizar el compresor y descompresor del sistema proveedor y monto el sistema de carpetas de salida en la parte del proveedor.
 
-Cuando todo el sistema funcionaba con el modulo de l Wikipedia, Juan José Montiel Cano se puso a desarrollar el modulo de YouTube y a probar el funcionamiento del mismo, tras realizar los retoques necesarios para que el sistema y probar que todos los datos se descargaban y se comprimian bien, pasá al modulo de Vademécum, en concreto, el modulo de vamedemécum de medicamentos ya que el otro modulo de Vademecum estaba siendo desarrollado por su compañero Adrián Martínez Jiménez.
+Cuando todo el sistema funcionaba con el modulo de l Wikipedia, Juan José Montiel Cano se puso a desarrollar el modulo de YouTube y a probar el funcionamiento del mismo, tras realizar los retoques necesarios para que el sistema y probar que todos los datos se descargaban y se comprimían bien, pasa al modulo de Vademécum, en concreto, el modulo de vademécum de medicamentos ya que el otro modulo de Vademécum estaba siendo desarrollado por su compañero Adrián Martínez Jiménez.
 
-Para finalizar el desarrollo del sistema y poder tocar todas las partes del mismo, el alumno decidió pasarse al desarrollo de algunas utilidades del core (Backend), una de las pricipales implementaciones en esta parte del sistema, fue la funcion received_package, que permitia descomprimir y clasificar todos los paquetes comprimidos segun el tipo de peticion, y posteriormente guardarlos en la base de datos. Tambien desarrollo ciertas funcionalidades del core e implemento el sistema de comunicacion de borrado de archivos entre la parte cliente y la parte proveedor.
+Para finalizar el desarrollo del sistema y poder tocar todas las partes del mismo, el alumno decidió pasarse al desarrollo de algunas utilidades del core (Backend), una de las principales implementaciones en esta parte del sistema, fue la función received_package, que permitía descomprimir y clasificar todos los paquetes comprimidos según el tipo de petición, y posteriormente guardarlos en la base de datos. Tambíen desarrollo ciertas funcionalidades del core e implemento el sistema de comunicación de borrado de archivos entre la parte cliente y la parte proveedor.
+
+<br>
+<br>
+<br>
 
 ### Documentación
 
-Durante todos los precesos anteriormente descritos, el alumno Juan José Montiel Cano documento todo lo relacionado con las tecnologías investigas y utilizadas por el sistema en la Wiki del proyecto en Github, esta documentación consistia en comentar todo lo que se iba desarrollando de forma que los demas compañeros si querían introducirse en esa parte del sistema, unicamente tendría que mirar la wiki y ver como estaba montado el mismo.
+Durante todos los procesos anteriormente descritos, el alumno Juan José Montiel Cano documento todo lo relacionado con las tecnologías investigas y utilizadas por el sistema en la Wiki del proyecto en Github, esta documentación consistía en comentar todo lo que se iba desarrollando de forma que los demás compañeros si querían introducirse en esa parte del sistema, únicamente tendría que mirar la wiki y ver como estaba montado el mismo.
 
-Fuera de la documentación de la wiki de github, el alumno tambien documento parte de la memoria que fue entregada para los concursos a los cuales se presento el proyecto, esto significaba que tuvo que crear diagramas, buscar imagenes y recursos utilizados para la creación del documento.
+Fuera de la documentación de la wiki de github, el alumno también documento parte de la memoria que fue entregada para los concursos a los cuales se presento el proyecto, esto significaba que tuvo que crear diagramas, buscar imágenes y recursos utilizados para la creación del documento.
 
-En la fase final del proyecto, el alumno ha documentado todo el sistema proveedor para que este fuese introducido en la memoria del proyecto, tambien a aportado en otras secciones como el estado del arte, la bibliografía, el sistema de figuras e imagenes, etc...
+En la fase final del proyecto, el alumno ha documentado todo el sistema proveedor para que este fuese introducido en la memoria del proyecto, también a aportado en otras secciones como el estado del arte, la bibliografía, el sistema de figuras e imágenes, etc...
 
-En esta creación de la memoria final del tfg, el alumno investigó cual seria la mejor forma de creación del pdf final y ,junto con su compañero Sergio Alfonso Semedi Barranco, decidieron utilizar Pandoc, esta herramienta nos permitía crear el pdf a traves de un css, este css fue buscado y modificado por Juan José Montiel Cano, el cual añadio ciertas etiquetas css para ser utilizadas en la documentación.## Adrián Martínez Jiménez
+En esta creación de la memoria final del tfg, el alumno investigó cual seria la mejor forma de creación del pdf final y ,junto con su compañero Sergio Alfonso Semedi Barranco, decidieron utilizar Pandoc, esta herramienta nos permitía crear el pdf a través de un css, este css fue buscado y modificado por Juan José Montiel Cano, el cual añadió ciertas etiquetas css para ser utilizadas en la documentación.
+
+
+<div style="page-break-after: always;"></div>
+
+<div style="page-break-after: always;"></div>
+## Adrián Martínez Jiménez
+
+<br>
+<br>
+<br>
+<br>
+<br>
 
 ### Investigación
 
@@ -2213,6 +2285,12 @@ Para la parte de Vademecum, Adrián Martínez Jiménez investigó acerca de las 
 
 Debido a la necesidad de mostrarse todos los resultados en francés, Adrián Martínez Jiménez busco información acerca de librerías en Python para traducir textos a este idioma. Tomó Goslate como librería a usar para las traducciones en los diferentes módulos. 
 
+<br>
+<br>
+<br>
+<br>
+<br>
+
 ### Desarrollo
 
 Tras la fase de investigación y teniendo claro las funcionalidades a implementar, Adrián Martínez Jiménez se encargó de implementar los módulos en Python. Empezó construyendo el módulo de la Wikipedia tratando de resolver los problemas de desambiguación de las búsquedas. Adrián Martínez Jiménez consiguió construir el módulo y añadirlo a la aplicación. Continuó con la implementación del módulo Vademecum enfermedades, así como el diseño de las respuestas del módulo Wikipedia.
@@ -2223,6 +2301,13 @@ A continuación, Adrián Martínez Jiménez introdujo las implementaciones neces
 
 En último lugar, Adrián Martínez Jiménez ayudó a sus compañeros resolviendo problemas del resto del proyecto y probando las diferentes funcionalidades del sistema.
 
+<br>
+<br>
+<br>
+<br>
+<br>
+
+<div style="page-break-after: always;"></div>
 ### Documentación
 
 Para la parte de la documentación, Adrián Martínez Jiménez trabajó junto a sus compañeros en los documentos iniciales del proyecto que fueron necesarios para presentarse a los diferentes concursos.
@@ -2237,6 +2322,7 @@ En último lugar, Adrián Martínez Jiménez corrigió fallos de la documentaci�
 
 
 
+<div style="page-break-after: always;"></div>
 # Glosario de Términos.
 
 #### Framework:

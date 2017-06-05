@@ -1,4 +1,5 @@
 
+<div style="page-break-after: always;"></div>
 #### 3.3.2.2.2 Módulo Resultados 
 
 Este es el componente más sencillo de todos, podríamos decir que es el componente mínimo que podemos crear en _ReactJS_, ya que su única funcionalidad es mostrar información, los únicos métodos que tiene son el _constructor_ y el _render_ para mostrar la información en formato _HTML_.

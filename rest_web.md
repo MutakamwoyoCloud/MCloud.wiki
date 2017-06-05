@@ -54,6 +54,7 @@ app.get('/api', (req, res) => {
 
 A continuación, vamos a enumerar los distintos puntos que tiene el servidor para contestar a las peticiones: 
 
+<div style="page-break-after: always;"></div>
 ##### Puntos de entrada del servidor:
 ###### Search
 

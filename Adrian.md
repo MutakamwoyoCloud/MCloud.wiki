@@ -1,5 +1,12 @@
 
+<div style="page-break-after: always;"></div>
 ## Adrián Martínez Jiménez
+
+<br>
+<br>
+<br>
+<br>
+<br>
 
 ### Investigación
 
@@ -13,6 +20,12 @@ Para la parte de Vademecum, Adrián Martínez Jiménez investigó acerca de las 
 
 Debido a la necesidad de mostrarse todos los resultados en francés, Adrián Martínez Jiménez busco información acerca de librerías en Python para traducir textos a este idioma. Tomó Goslate como librería a usar para las traducciones en los diferentes módulos. 
 
+<br>
+<br>
+<br>
+<br>
+<br>
+
 ### Desarrollo
 
 Tras la fase de investigación y teniendo claro las funcionalidades a implementar, Adrián Martínez Jiménez se encargó de implementar los módulos en Python. Empezó construyendo el módulo de la Wikipedia tratando de resolver los problemas de desambiguación de las búsquedas. Adrián Martínez Jiménez consiguió construir el módulo y añadirlo a la aplicación. Continuó con la implementación del módulo Vademecum enfermedades, así como el diseño de las respuestas del módulo Wikipedia.
@@ -23,6 +36,13 @@ A continuación, Adrián Martínez Jiménez introdujo las implementaciones neces
 
 En último lugar, Adrián Martínez Jiménez ayudó a sus compañeros resolviendo problemas del resto del proyecto y probando las diferentes funcionalidades del sistema.
 
+<br>
+<br>
+<br>
+<br>
+<br>
+
+<div style="page-break-after: always;"></div>
 ### Documentación
 
 Para la parte de la documentación, Adrián Martínez Jiménez trabajó junto a sus compañeros en los documentos iniciales del proyecto que fueron necesarios para presentarse a los diferentes concursos.
@@ -37,3 +57,4 @@ En último lugar, Adrián Martínez Jiménez corrigió fallos de la documentaci�
 
 
 
+<div style="page-break-after: always;"></div>

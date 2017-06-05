@@ -1,7 +1,11 @@
 
+<div style="page-break-after: always;"></div>
 # Capítulo 6: División de trabajo
 
 ## Sergio Semedi Barranco
+<br>
+<br>
+<br>
 
 ### Investigación
 
@@ -13,6 +17,10 @@ Sergio después de tener claro el diseño de alto nivel se dedico sobre todo a l
 En esta parte sobre todo se dedicó al descubrimiento de nuevas librerías escritas en JavaScript y Nodejs que nos sirvieran para integrarlas en MCloud, este tipo de tecnologías son: librerias FTP, librerías de almacenamiento (mongo), librerías de generación de identificadores...
 
 Una de las partes más importantes además fue la dedicación de tiempo a pensar como hacer que interactúen las partes de MCloud juntas, un ejemplo puede ser la forma en la que el frontend se comunica con el backend a través de un proceso corriendo en otro puerto, Sergio también se encargó de hacer la especificación inicial del protocolo de comunicaciones de MCloud que se tradujo en un modelo muy básico de push y pull ademas de pensar junto a los demás compañeros de equipo la arquitectura inicial del directorio.
+
+<br>
+<br>
+<br>
 
 ### Desarrollo
 
@@ -38,6 +46,9 @@ Resumen:
 * Resolución de bugs
 * Script de instalación
 
+<br>
+<br>
+<br>
 
 ### Documentación
 
@@ -53,3 +64,4 @@ En la ultima fase del proyecto se dedico a construir esquemas que describieran l
 
 
    
+<div style="page-break-after: always;"></div>

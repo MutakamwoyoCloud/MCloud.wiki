@@ -1,4 +1,5 @@
 
+<div style="page-break-after: always;"></div>
 ### 3.2.2 Intranet
 ![image3]
 <p class="footer_image">Figura 4: Mapa poblado(República democrática del Congo)</p>
