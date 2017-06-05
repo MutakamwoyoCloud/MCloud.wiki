@@ -1,3 +1,4 @@
+## División de trabajo
 ### Sergio Semedi Barranco
 
 #### Investigacion
