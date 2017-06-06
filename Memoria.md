@@ -2,6 +2,10 @@ LA ESTRUCTURA DE HEADERS DE LA MEMORIA SE PUEDE VER EN EL SIGUIENTE LINK:
 
 [ESTRUCTURA](https://github.com/MutakamwoyoCloud/MCloud/wiki/headers)
 
+PARA LA VERSION FINAL DE LA MEMORIA, MODIFICAR ESTE DOCUMENTO QUE INCLUYE TODOS LOS ANTERIORES EN UNO:
+
+[DOCUMENTO FINAL](https://github.com/MutakamwoyoCloud/MCloud/wiki/total)
+
 # Memoria Mcloud (estructura preferida)
 ## [__Portada__](Portadav2)
 * [Índice](index)
