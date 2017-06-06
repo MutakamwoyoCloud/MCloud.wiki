@@ -24,5 +24,7 @@ pandoc -t html5 --css pandoc_github.css images_and_figures.md                   
                                                         modulos.md wikipedia.md vademecum_medicamentos.md vademecum_medicamentos.md \
                                                 casos_de_uso.md                                                                     \
                                         repercusiones.md discussions.md                                                             \
+                                        sergio.md AlbaMariaMonteroMonte.md JuanJoseMontielCano.md Adrian.md                           \
                                         bibliografia.md                                                                             \
+                                        manual.md                                                                                   \
                                         -s -o memoria.pdf   

@@ -52,9 +52,4 @@ Tras esto, Adrián Martínez Jiménez documentó los diferentes módulos de Pyth
 Adrián Martínez Jiménez se encargó de la documentación de la parte hardware y de la intranet, contruyendo los diferenets esquemas y la visión de la investigación anterior. 
 
 En último lugar, Adrián Martínez Jiménez corrigió fallos de la documentación.
-
-
-
-
-
 <div style="page-break-after: always;"></div>

@@ -48,6 +48,7 @@ Fuera de la documentación de la wiki de github, el alumno también documento pa
 En la fase final del proyecto, el alumno ha documentado todo el sistema proveedor para que este fuese introducido en la memoria del proyecto, también a aportado en otras secciones como el estado del arte, la bibliografía, el sistema de figuras e imágenes, etc...
 
 En esta creación de la memoria final del tfg, el alumno investigó cual seria la mejor forma de creación del pdf final y ,junto con su compañero Sergio Alfonso Semedi Barranco, decidieron utilizar Pandoc, esta herramienta nos permitía crear el pdf a través de un css, este css fue buscado y modificado por Juan José Montiel Cano, el cual añadió ciertas etiquetas css para ser utilizadas en la documentación.
+<<<<<<< 7f86f8ba8dcdb0854f4792a6c61dba6e399ed9d2
 
 
 <div style="page-break-after: always;"></div>

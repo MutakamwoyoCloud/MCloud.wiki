@@ -59,9 +59,5 @@ Participo junto con el resto de sus compañeros en construir los documentos inic
 Sergio al igual que en desarrollo fue el encargado principal de encargarse de la documentación y explicación de la arquitectura del core, redacto un documento por cada clase que mostrara el uso de los componentes en cuestión.
 
 En la ultima fase del proyecto se dedico a construir esquemas que describieran la arquitectura de la aplicación con su correspondiente redacción de documentos, su ultima tarea fue la escritura de el manual de usuario de la aplicación de MCloud.
-
-
-
-
    
 <div style="page-break-after: always;"></div>
