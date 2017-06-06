@@ -228,11 +228,12 @@ Explicado el problema y la situación, el proyecto es el siguiente, dado el gran
 
 ## 2.1 Concepto de _Cloud Computing_
 
-A pesar de ser una concepto que cada vez se está haciendo más popular la idea del _Cloud Computing_ sigue siendo, para algunos, una "tecnología" difícil de comprender. Para dejar claro este concepto empecemos con la definición, _Cloud Computing_ *no es una tecnología*.Es nuevo paradigma informático que permite ofrecer distintos servicios a través de la red. 
+A pesar de ser una concepto que cada vez se está haciendo más popular la idea del _Cloud Computing_ sigue siendo, para algunos, una "tecnología" difícil de comprender. Para dejar claro este concepto empecemos con la definición, _Cloud Computing_ *no es una tecnología* .Es nuevo paradigma informático que permite ofrecer distintos servicios a través de la red. 
 
 _<<There is NO CLOUD, just other people's computers>>_ (No hay nube, sólo ordenadores de otras personas), es una frase que explica muy bien el funcionamiento del _Cloud Computing_. La información se almacena de forma permanente en servidores de Internet repartidos por todo el mundo y son los que se encargan de atender las peticiones en cualquier momento.
 
 Dentro del concepto _Cloud_, podemos distinguir tres tipos según el tipo de servicio que ofrecen: 
+
 * **_SaaS_** (Software as a Service). Por ejemplo _Google Drive_.
 * **_IaaS_** (Infrastructure as a Service). Por ejemplo _Microsoft Azure_.
 * **_PaaS_** (Platform as a Service ). Por ejemplo _ec2_.
@@ -410,7 +411,7 @@ Un servidor alojado en España que se encargaría de realizar las peticiones del
 Debido a las dificultades a las que se tiene que enfrentar el proyecto, como la escasez de electricidad y el bajo presupuesto, optamos por la construcción de la intranet mediante miniordenadores de bajo coste y repetidores tipo Airfiber Wireless.
 
 Para elegir el modelo de miniordenador, buscamos la opción más ajustada en relación potencia-precio del mercado. Elegimos la Odroid-XU4 ya que satisface las necesidades de potencia del proyecto teniendo un precio ajustado.
-Las bondades de la Odroid-XU4 han sido demostradas en numerosos benchmarks como se puede ver en la [Figura 1], donde consigue resultados superiores a la Rapsberry Pi 2 y la Odroid-U3.
+Las bondades de la Odroid-XU4 han sido demostradas en numerosos benchmarks, donde consigue resultados superiores a la Rapsberry Pi 2 y la Odroid-U3.
 ![](http://www.hardkernel.com/main/_Files/prdt/2016/201602/201506301905569693.jpg)
 <p class="footer_image">Figura 1: Benchmarks entre miniordenadores</p>
 
@@ -437,12 +438,12 @@ A la hora de construir cada uno de los servidores utilizaremos 4 Odroid-XU4 por 
 
 
 Distinguimos dos etapas para la implementación _Hardware_:
-1. **Implantación en el cibercafé**: Modelo básico de componentes mostrados en la [Figura 2] con un sólo puesto montado en el cibercafé con todos los servicios disponibles, sin utilizar repetidores ni estar conectado a otro lugar.
+1. **Implantación en el cibercafé**: Modelo básico de componentes mostrados en la [Figura 1] con un sólo puesto montado en el cibercafé con todos los servicios disponibles, sin utilizar repetidores ni estar conectado a otro lugar.
 
 ![image1]
 <p class="footer_image">Figura 2: Presupuesto cibercafé</p>
 
-2. **Extensión del servicio**: Ampliación de la intranet a más lugares, lo que conllevaría el montaje de más mini ordenadores y de repetidores, nombrados en la [Figura 3], en cada uno de los puestos de la intranet. 
+2. **Extensión del servicio**: Ampliación de la intranet a más lugares, lo que conllevaría el montaje de más mini ordenadores y de repetidores, nombrados en la [Figura 2], en cada uno de los puestos de la intranet. 
 A continuación presentamos una lista con los componentes _Hardware_ necesarios para llevar a cabo este despliegue:
 
 ![image2]
@@ -451,12 +452,15 @@ A continuación presentamos una lista con los componentes _Hardware_ necesarios 
 
 
 
+
+
+
 <div style="page-break-after: always;"></div>
 ### 3.2.2 Intranet
 ![image3]
 <p class="footer_image">Figura 4: Mapa poblado(República democrática del Congo)</p>
 
-La intranet inicial estará situada en el cibercafé como podemos ver en el mapa de la [Figura 4], desde donde se podrá acceder a todos los servicios y se dispone de la conexión satélite. 
+La intranet inicial estará situada en el cibercafé como podemos ver en el mapa de la [Figura 3], desde donde se podrá acceder a todos los servicios y se dispone de la conexión satélite. 
 
 En la fase de ampliación se pretende dar mayor cobertura a la zona, para ello se utilizarán repetidores Airfiber colocados según las características del terreno. Mediante estos repetidores se formará una intranet cuyo punto de conexión a internet se encuentre en el cibercafé. Las localizaciones a las que se pretende dar acceso en esta fase son:
 * Cibercafé
@@ -494,10 +498,10 @@ Para desarrollar el software de la zona cliente como ya hemos comentado en el c�
 Esta parte del sistema se instalará en una zona que tenga disponible banda ancha a internet como puede ser ADSL, VDSL o fibra óptica, en nuestro caso la zona proovedor se encontrará en una empresa de Madrid con disponibilidad de internet, el despliegue en fase de producción es recomendable que se haga en una maquina virtual o container para conseguir una capa de abstracción portable de esta parte de la aplicación.
 
 El sistema operativo utilizado será una distribución de GNU/Linux como puede ser Debian o Ubuntu, sobre ella correremos un proceso de Python que se encargará de manejar el acceso real a los recursos solicitados por la zona cliente, aunque la zona cliente tenga una mala conexion y solo pueda acceder a internet a determinadas horas del día, la zona proovedor sin embargo estará activa las 24h y no tendrá ninguna restricción a la hora de acceder al contenido.
-
+<div style="page-break-after: always;"></div>
 ### Funcionamiento
 
-MCloud no solo funciona como un proveedor de internet en sitios donde hay difícil acceso, también gestiona el modo en el que se va a realizar la sincronización como la mostrada en la [Figura 6].
+MCloud no solo funciona como un proveedor de internet en sitios donde hay difícil acceso, también gestiona el modo en el que se va a realizar la sincronización.
 
 Como ya sabemos, el sistema está compuesto por varios módulos, un ejemplo podría ser Wikipedia y YouTube. Las peticiones de Wikipedia entonces al ser de finalidad didáctica deberían tener preferencia sobre las otras, al igual que el módulo Vademécum (medicina) que independientemente de las demás peticiones se actualizara automáticamente para que los usuarios puedan conseguir información sobre los medicamentos.
 
@@ -507,15 +511,14 @@ Como ya sabemos, el sistema está compuesto por varios módulos, un ejemplo podr
 Debido al problema horario y que la descarga solo se efectuara a determinadas horas, MCloud tiene que contar con un sistema de cola que guarde preferencia sobre ciertos tipos de peticiones y como no sobre la hora a la que se pidió o lo que es lo mismo, el orden de prioridad sin contar el tipo lo da la hora en el que la realices. Esto no es suficiente si queremos tener en cuenta que habrá peticiones para el ocio, para la educación y para la medicina.
 
 Para solucionar este problema MCloud tiene un sistema de prioridades. Todas las peticiones se encolaran de igual forma solo que las de medicina (Vademécum) se descargaran automáticamente antes de cualquier otro procesado y las de Wikipedia tendrán prioridad sobre las de YouTube.
-
-
+<div style="page-break-after: always;"></div>
 ### Directorio
-Organizar el directorio de trabajo de este sistema no es tarea fácil como podemos ver en la [figura 7], usamos varios lenguajes y en cada uno tiene que quedar bien separada cada parte correspondiente. Para poder agilizar esta tarea hemos usado la aplicación _Create-React-App_ que nos brinda una arquitectura base para la parte de la _GUI_, está organizado con _Webpack_ y nos permite tener separadas algunas zonas importantes como la carpeta public.
+Organizar el directorio de trabajo de este sistema no es tarea fácil como podemos ver en la [figura 5], usamos varios lenguajes y en cada uno tiene que quedar bien separada cada parte correspondiente. Para poder agilizar esta tarea hemos usado la aplicación _Create-React-App_ que nos brinda una arquitectura base para la parte de la _GUI_, está organizado con _Webpack_ y nos permite tener separadas algunas zonas importantes como la carpeta public.
 
 Una vez teniendo la base, nosotros hemos adaptado nuestra arquitectura creando las carpetas para los demás sistemas que queremos conectar como pueden ser el _back-end_ o la parte proveedor, todo organizado de una forma en la que se intenta que nunca tengas problema en reconocer la zona en la que estas y su código.
 
 ![image5]
-<p class="footer_image">Figura 7: Esquema del directorio</p>
+<p class="footer_image">Figura 6: Esquema del directorio</p>
 <div style="page-break-after: always;"></div>
 
 ### 3.3.1 Comunicación
@@ -543,7 +546,7 @@ _FTP (siglas en inglés de File Transfer Protocol, 'Protocolo de Transferencia d
 Desde que hemos hablado de hacer toda la parte cliente en el lenguaje _JavaScript_ y con _Mongodb_ es evidente que un objeto de encapsulación como puede ser _JSON_ era la respuesta evidente en cuanto a cualquier tipo de planteamiento que haga referencia a la forma de el envío de información.
 
 En MCloud transmitiremos todo a base de _JSON_ con la mínima información necesaria que sea posible. Finalmente para poder enviar la información de la manera mas óptima posible se decidió empaquetar todo en el formato tar.gz, esta decisión de diseño es debida a la escasa subida y bajada del que disponen las zonas clientes de MCloud.
-
+<div style="page-break-after: always;"></div>
 #### Reglas
 
 El conjunto de reglas que define nuestro protocolo es el siguiente:
@@ -576,10 +579,10 @@ Esto nos facilita mucho las cosas, sin embargo existe un **problema**.
 * Nuestra aplicación además de la parte visual de **React**, requiere un gran modelo por detrás (_back-end_) creado con **_Node_**, pero nuestra aplicación ya tiene _Webpack_ por defecto y no habría forma de comunicar las dos partes.
 
 
-Para resolver esto, como podemos ver en la [figura 8] finalmente se ha optado por una arquitectura en la que el usuario al interactuar con el _front-end_ de la aplicación manda proxy requests al sistema _back-end_ funcionando en otro proceso del servidor.
+Para resolver esto, como podemos ver en la [figura 6] finalmente se ha optado por una arquitectura en la que el usuario al interactuar con el _front-end_ de la aplicación manda proxy requests al sistema _back-end_ funcionando en otro proceso del servidor.
 
 ![image6]
-<p class="footer_image">Figura 8: Peticiones Cliente <-> Proveedor</p>
+<p class="footer_image">Figura 7: Peticiones Cliente <-> Proveedor</p>
 
 Una vez solucionada esta parte requeriremos de otro ordenador con banda ancha que pueda recibir peticiones y procesarla entre otras cosas.
 
@@ -590,20 +593,20 @@ Algunos de los aspectos principales del cliente de MCloud son:
   * Para organizar los distintos tipos de peticiones, consultas y almacenamiento de datos se este sistema usa **_Mongodb_**.
   * Es aconsejable que tenga al menos dos tarjetas de red si es un entorno grande.
   * Se crea un protocolo de comunicación MCloud alrededor de _ftp_.
-  * En nuestros esquemas mostrados en la [figura 9] se usa el satélite como el medio de conexión de alto coste y bajo rendimiento.
+  * En nuestros esquemas de la [figura 7] se usa el satélite como el medio de conexión de alto coste y bajo rendimiento.
 
 ![image7]
-<p class="footer_image">Figura 9: Estructura cliente</p>
+<p class="footer_image">Figura 8: Estructura cliente</p>
 
 
 
 
 #### 3.3.2.1 Arquitectura cliente
 
-Como ya hemos comentado, el cliente esta montado sobre _Frameworks_ _JavaScript_ (explicaremos más detalladamente las distintas partes de la zona cliente en las próximas secciones), el siguiente diagrama [figura 10] nos muestra de forma general como funciona el flujo de llamadas y los distintos componentes que lo forman:
+Como ya hemos comentado, el cliente esta montado sobre _Frameworks_ _JavaScript_ (explicaremos más detalladamente las distintas partes de la zona cliente en las próximas secciones), el siguiente diagrama [figura 9] nos muestra de forma general como funciona el flujo de llamadas y los distintos componentes que lo forman:
 
 ![image8]
-<p class="footer_image">Figura 10: Diagrama clases zona cliente</p>
+<p class="footer_image">Figura 9: Diagrama clases zona cliente</p>
 
 En este esquema podemos apreciar:
 
@@ -612,7 +615,7 @@ En este esquema podemos apreciar:
 Proceso (3000) creado con el bundler webpack que actúa como interfaz de la aplicación, los usuarios clientes del sistema cloud podrán lanzar peticiones HTTP (GET) sobre este proceso. En esta parte del código encontramos un router para el proceso 3000 y módulos de interfaz gráfica que desarrollaremos según la necesidad.
 
 Las peticiones recibidas por el puerto _GUI_ 3000 son reenviadas de inmediato para el core o aceptadas en caso de que sea una petición de cambiar de vista a el router (routes.js)
-
+<div style="page-break-after: always;"></div>
 ##### Core
 
 Proceso (3001) corriendo el motor _Nodejs_ que actúa como _back-end_ de la aplicación, recibirá peticiones reenviadas de la GUI o peticiones normales HTTP. El core además de recibir peticiones, tendrá una arquitectura modular con componentes que realizaran la lógica necesaria de la aplicación cloud, pueden ser módulos de cualquier forma (acceso de discos o File system, comunicación, manejo del so...).
@@ -637,23 +640,22 @@ Para poder gestionar el enrutado de paquetes, hemos decidido instalar [_Browseri
 
 La aplicación corre sobre el puerto 3000, React se encarga de dejarnos una arquitectura que nos permite definir módulos visuales para poder representar la interfaz de la aplicación.
 
-Su desarrollo es imprescindible ya que es la manera que tiene el usuario de mandar instrucciones al core de MCloud, como podemos ver en el diagrama que se nos muestra en la [figura 11], hemos escogido un diseño muy básico que satisfaga a pantallas de baja resolución.
+Su desarrollo es imprescindible ya que es la manera que tiene el usuario de mandar instrucciones al core de MCloud, como podemos ver en el diagrama que se nos muestra en la [figura 10], hemos escogido un diseño muy básico que satisfaga a pantallas de baja resolución.
 
 ![image9]
-<p class="footer_image">Figura 11: Estructura Zona cliente</p>
+<p class="footer_image">Figura 10: Estructura Zona cliente</p>
 
 * **Index**: Punto de entrada de la aplicación. (SPA)
 * **Principal**: Pantalla principal donde se encuentran los botones iniciales.
 * **Peticiones**: Pantalla de solicitud de una nueva búsqueda en el sistema o al servidor, esta pantalla esta compuesta de dos componentes:
-  1. **NameForm**: Componente donde se encuentra el formulario de petición de nuevas búsquedas.
+    1. **NameForm**: Componente donde se encuentra el formulario de petición de nuevas búsquedas.
 
-  2. **Table**: Componente que muestra los datos almacenados en el sistema en referencia al elemento que se esta buscando.
+    2. **Table**: Componente que muestra los datos almacenados en el sistema en referencia al elemento que se esta buscando.
      
-  3. **Result**: Pantalla que muestra el contenido de resultado seleccionado de la tabla.
+    3. **Result**: Pantalla que muestra el contenido de resultado seleccionado de la tabla.
      
 * **Correo**: Pantalla en la que podemos visualizar la bandeja de correos y enviar uno nuevo.
      
-<div style="page-break-after: always;"></div>
 ##### Componentes externos utilizados
 
 * React-Foundation
@@ -781,7 +783,7 @@ Este método se encarga de recoger los datos introducidos en el formulario cuand
 
 ###### render
 
-Pinta el componente teniendo en cuenta, en primer lugar que no se trate del módulo vademécum ya que este no tendrá una opción de búsqueda en el que se especifiquen el número de resultados que se desea recibir. El resto del método muestra el formulario que podemos apreciar en la [figura 12].
+Pinta el componente teniendo en cuenta, en primer lugar que no se trate del módulo vademécum ya que este no tendrá una opción de búsqueda en el que se especifiquen el número de resultados que se desea recibir. El resto del método muestra el formulario que podemos apreciar en la [figura 10].
 
 ``` javaScript
    render() {
@@ -824,8 +826,7 @@ Pinta el componente teniendo en cuenta, en primer lugar que no se trate del mód
 ```
 
 ![image10]
-
-<p class="footer_image">Figura 12: Componente peticiones</p>
+<p class="footer_image">Figura 10: Componente peticiones y resultados</p>
 
 <div style="page-break-after: always;"></div>
 #### Subcomponente Table
@@ -870,12 +871,13 @@ Cuando seleccionamos una fila de la tabla, este método nos trae el contenido co
 
 ###### render
 
-Esta método muestra la tabla de resultados en caso de que los haya, si no, en luegar de la tabla simplemente mostrará un texto indicando al usuario que introduzca una nueva búsqueda. 
+Esta método muestra la tabla de resultados (vease [Figura 10]) en caso de que los haya, si no, en luegar de la tabla simplemente mostrará un texto indicando al usuario que introduzca una nueva búsqueda. 
 
 ``` javaScript
     render()
 ``` 
-    
+
+<div style="page-break-after: always;"></div>
 #### 3.3.2.2.2 Módulo Resultados 
 
 Este es el componente más sencillo de todos, podríamos decir que es el componente mínimo que podemos crear en _ReactJS_, ya que su única funcionalidad es mostrar información, los únicos métodos que tiene son el _constructor_ y el _render_ para mostrar la información en formato _HTML_.
@@ -899,7 +901,7 @@ El componente se crea y recibe una array con los datos que deberá mostrar en su
 ###### render
 
 Este método render simplemente muestra el título del contenido que se está visualizando y a continuación el desarrollo del mismo.
-En la [figura 14] se refleja la vista del componente, siguiendo con el ejemplo de la [figura 13] del componente peticiones donde se mostraba una tabla con los resultados de la búsqueda.
+En la [figura 12] se refleja la vista del componente, siguiendo con el ejemplo de la [figura 10] del componente peticiones donde se mostraba una tabla con los resultados de la búsqueda.
 
 ``` javaScript
     render() {
@@ -922,7 +924,7 @@ En la [figura 14] se refleja la vista del componente, siguiendo con el ejemplo d
 ```
 
 ![image11]
-<p class="footer_image">Figura 14: Muestra datos wikipedia</p>
+<p class="footer_image">Figura 11: Muestra datos wikipedia</p>
 
  <div style="page-break-after: always;"></div>
 
@@ -1061,11 +1063,10 @@ También tenemos entradas para probar las funcionalidades de MCloud o arreglar f
 ```
 Son de tipo Get para su acceso a través de URL, sirven para comunicarse con el módulo principal de forma manual.
 
-
-
 ##### 3.3.2.3.2 Módulo principal
 
-Dependencias: 
+Dependencias:
+
 * modulo Archiver.
 * fs de node
 
@@ -1141,7 +1142,7 @@ function create_package(self, type){
 self.data.do();  
 }
 ```
-
+<div style="page-break-after: always;"></div>
 ###### Recepción de paquete
 
 Función privada de la clase que se encarga de descomprimir todo lo que se encuentre en la ./pull/ y almacenar todos los _JSON_ resultantes con los datos en la base de datos. Elimina todos los archivos descargados y descomprimidos cuando estos se han guardado en la base de datos.
@@ -1498,6 +1499,7 @@ El proveedor es una de las partes principales del sistema, este se encargará de
 <p class="footer_image">Figura 15: Esquema principal proveedor</p>
 
 Esta zona del sistema ha sido programada en _python_, creemos que este lenguaje de programación facilita mucho a la hora de crear una _API_, en concreto nos ofrecía una amplia variedad de APIs y librerías para ser usadas y su uso era bastante sencillo, por estos motivos nos hemos decantado por este lenguaje.
+
 #### 3.3.3.1 Arquitectura básica
 
 Como podemos ver en la [Figura 16] todo el sistema proveedor está compuesto por una serie de componentes, los cuales realizan una función específica y se comunican entre ellos de la forma mostrada. En próximas secciones detallaremos cada uno de los componentes que encontraremos en el sistema proveedor.
@@ -2078,6 +2080,7 @@ In this contest, we won the prize for the best Cloud project.
 
 <img class="pag_ppal" src="DocsMCloud/images/cusl.jpg"/> 
 
+<div style="page-break-after: always;"></div>
  
 <div style="page-break-after: always;"></div>
 # Capítulo 6: División de trabajo
@@ -2086,6 +2089,7 @@ In this contest, we won the prize for the best Cloud project.
 <br>
 <br>
 <br>
+
 ### Investigación
 
 La primera parte de un sistema software como puede ser MCloud tiene una carga muy pesada de investigación.
@@ -2138,8 +2142,9 @@ Participo junto con el resto de sus compañeros en construir los documentos inic
 Sergio al igual que en desarrollo fue el encargado principal de encargarse de la documentación y explicación de la arquitectura del core, redacto un documento por cada clase que mostrara el uso de los componentes en cuestión.
 
 En la ultima fase del proyecto se dedico a construir esquemas que describieran la arquitectura de la aplicación con su correspondiente redacción de documentos, su ultima tarea fue la escritura de el manual de usuario de la aplicación de MCloud.
-<div style="page-break-after: always;"></div>
+   
 
+<div style="page-break-after: always;"></div>
 ## Alba Mária Montero Monte
 
 <br>
@@ -2180,8 +2185,6 @@ Una vez terminado el diseño se encargó de realizar pruebas para comprobar que 
 <br>
 <br>
 
-<div style="page-break-after: always;"></div>
-
 ## Documentación
 
 Durante la fase de investigación e implementación Alba recopiló mucha información que después se utilizaría para el desarrollo de la memoria y de la documentación perteneciente a la Wiki del Proyecto. 
@@ -2194,7 +2197,7 @@ En cuanto a la memoria, se encargó de toda la documentación relacionada con la
 
 Utilizando la información que recopiló anteriormente también realizó la introducción del proyecto, el resumen, las conclusiones, estado del arte, manual de usuario, capturas y diagramas varios, también en colaboración con el resto de compañeros la estructura del documento y aportaciones varias según iban surgiendo necesidades.
 
-<div style="page-break-after: always;"></div><div style="page-break-after: always;"></div>
+<div style="page-break-after: always;"></div>
 ## Juan José Montiel Cano
 
 <br>
@@ -2287,7 +2290,6 @@ En último lugar, Adrián Martínez Jiménez ayudó a sus compañeros resolviend
 <br>
 <br>
 
-<div style="page-break-after: always;"></div>
 ### Documentación
 
 Para la parte de la documentación, Adrián Martínez Jiménez trabajó junto a sus compañeros en los documentos iniciales del proyecto que fueron necesarios para presentarse a los diferentes concursos.
@@ -2297,10 +2299,6 @@ Tras esto, Adrián Martínez Jiménez documentó los diferentes módulos de Pyth
 Adrián Martínez Jiménez se encargó de la documentación de la parte hardware y de la intranet, contruyendo los diferenets esquemas y la visión de la investigación anterior. 
 
 En último lugar, Adrián Martínez Jiménez corrigió fallos de la documentación.
-
-
-
-
 
 <div style="page-break-after: always;"></div>
 # Glosario de Términos.
@@ -2495,7 +2493,7 @@ $ sudo ./install.sh -t client
 ```
 
 <img class="caso_de_uso_modelo" src="DocsMCloud/images/manual/install1.png"/>
-<p class="footer_image">Figura 19 </p>
+<p class="footer_image">Figura 16 </p>
 <div style="page-break-after: always;"></div>
 
 Una vez tenemos todas las dependencias y la instalación es hora de ponerlo en marcha, inciamos la aplicación:
@@ -2504,7 +2502,7 @@ $ sudo mongod &
 $ npm start
 ```
 <img class="caso_de_uso_modelo" src="DocsMCloud/images/manual/start1.png"/>
-<p class="footer_image">Figura 20 </p>
+<p class="footer_image">Figura x </p>
 
 La aplicación cliente se encuentra corriendo, a partir de este momento los usuarios se podrán conectar a la aplicación a través de navegador indicando URL: puerto.
 
@@ -2529,7 +2527,7 @@ $ sudo apt-get install proftpd
 A continuacion mostramos una configuracion muy basica para el funcionamiento adecuado con MCloud:
 
 <img class="caso_de_uso_modelo" src="DocsMCloud/images/manual/ftpconf.png"/>
-<p class="footer_image">Figura 21 </p>
+<p class="footer_image">Figura x </p>
 <div style="page-break-after: always;"></div>
 
 
@@ -2542,7 +2540,7 @@ Al igual que con la zona cliente, podemos instalar todo lo necesario para el pro
 sudo ./install.sh -t provider
 ```
 <img class="caso_de_uso_modelo" src="DocsMCloud/images/manual/ftpconf.png"/>
-<p class="footer_image">Figura 22 </p>
+<p class="footer_image">Figura x </p>
 
 Una vez instalado ya podemos iniciar nuestro servicio para que atienda a las peticiones, nos metemos con el usuario propietario del servicio (por defecto mcloud) y ejecutamos el servidor:
 
@@ -2552,7 +2550,7 @@ $ cd ~/MCloud/inet_side/mcloud_iside/
 $ python iside.py
 ```
 <img class="caso_de_uso_modelo" src="DocsMCloud/images/manual/start2.png"/>
-<p class="footer_image">Figura 23 </p>
+<p class="footer_image">Figura x </p>
 <div style="page-break-after: always;"></div>
 
 ### Configuración
