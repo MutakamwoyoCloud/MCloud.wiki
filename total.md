@@ -1802,7 +1802,7 @@ Este módulo realiza la descarga de los medicamentos que encontramos en la pági
 Este módulo realiza la descarga de las enfermedades que encontramos en la pagina de Vademecum.es, como con el otro módulo del vademécum, este también descargará por orden alfabético.
 
 A continuación pasaremos a detallarlos.
-
+<div style="page-break-after: always;"></div>
 ##### 3.3.3.5.1 Módulo Wikipedia
 
 Este es uno de los módulos de acceso a contenidos que tiene el sistema, en concreto, este modulo permite la descarga de información de la Wikipedia, en nuestro caso, debido a las necesidades del proyecto, el modulo esta configurado para realizar las descargas de información en Francés, esto se realiza a través de la llamada `wikipedia.set_lang("fr")`.
@@ -1815,6 +1815,7 @@ Este módulo únicamente tiene una función a la cual debemos llamar a la funci�
 En esta función, el módulo leerá el archivo de entrada, realizará una búsqueda en la Wikipedia del término y por último almacenará los resultados obtenidos en un array de parámetros en los que cada parámetro contiene el nombre de la búsqueda, el contenido de la Wikipedia, la url de la búsqueda y los links asociados.
 
 Modulo externo utilizado: [wikipedia API](https://wikipedia.readthedocs.io/en/latest/code.html)
+
 ##### 3.3.3.5.2 Módulo Vademecum medicamentos
 
 Este módulo es distinto a los demás, ya que no es una api a la que llamar para que realize las operaciones, sino que necesita ser llamado como un script a través de la llamada _scrapy_.
@@ -1900,6 +1901,7 @@ class Post(Item):
 
 * Scrapy
 * Goslate
+
 ##### 3.3.3.5.2 Módulo Vademecum medicamentos
 
 Este módulo es distinto a los demás, ya que no es una api a la que llamar para que realize las operaciones, sino que necesita ser llamado como un script a través de la llamada _scrapy_.
@@ -1980,6 +1982,10 @@ class Post(Item):
             </html>")
         f.close()
 ```
+
+<br>
+<br>
+<br>
 
 ###### librerías externas
 
@@ -2013,7 +2019,9 @@ Si el usuario pulsa sobre el botón de nueva petición, el sistema registrará s
 
 Cuando el proceso este completado, el usuario no tendrá mas que volver al día siguiente y realizar la misma búsqueda, lo cual le reportará los nuevos datos almacenados en el sistema y podrá acceder a la información.
 
-<div style="page-break-after: always;"></div># Capítulo 5: Conclusiones y repercusiones.
+<div style="page-break-after: always;"></div>
+
+# Capítulo 5: Conclusiones y repercusiones.
 
 ## 5.1 Conclusiones.
 
