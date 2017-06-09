@@ -5,11 +5,10 @@ Los abajo firmantes, Sergio Alfonso Semedi Barranco, Alba María Montero Monte, 
 
 <br></br>
 
+### Alumnos
+
                     Sergio Alfonso Semedi Barranco                                     Alba María Montero Monte
 
-<br></br>
-<br></br>
-<br></br>
 <br></br>
 <br></br>
 <br></br>
@@ -19,10 +18,13 @@ Los abajo firmantes, Sergio Alfonso Semedi Barranco, Alba María Montero Monte, 
 <br></br>
 <br></br>
 <br></br>
-<br></br>
-<br></br>
-<br></br>
 
+### Directores
+                    Jose Luis Vazquez Poletti                                           José Manuel Velasco Cabo
+
+<br></br>
+<br></br>
+<br></br>
 
 Madrid, 16 de Junio de 2017
 <div style="page-break-after: always;"></div>
