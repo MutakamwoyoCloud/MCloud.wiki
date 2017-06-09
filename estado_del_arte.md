@@ -8,6 +8,7 @@ A pesar de ser una concepto que cada vez se está haciendo más popular la idea 
 _<<There is NO CLOUD, just other people's computers>>_ (No hay nube, sólo ordenadores de otras personas), es una frase que explica muy bien el funcionamiento del _Cloud Computing_. La información se almacena de forma permanente en servidores de Internet repartidos por todo el mundo y son los que se encargan de atender las peticiones en cualquier momento.
 
 Dentro del concepto _Cloud_, podemos distinguir tres tipos según el tipo de servicio que ofrecen: 
+
 * **_SaaS_** (Software as a Service). Por ejemplo _Google Drive_.
 * **_IaaS_** (Infrastructure as a Service). Por ejemplo _Microsoft Azure_.
 * **_PaaS_** (Platform as a Service ). Por ejemplo _ec2_.

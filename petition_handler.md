@@ -2,6 +2,7 @@
 ##### 3.3.2.3.2 Módulo principal
 
 Dependencias: 
+
 * modulo Archiver.
 * fs de node
 
@@ -18,6 +19,9 @@ packa_size = 3 significa que cada paquete va a tener 3 peticiones.
 _qoldix_ y _qnewidx_ son índices que nos sirven para saber el estado o el número de elementos de nuestra cola, _qstorage_ será la memoria que guarde las que ya están listas en la cola preparadas mientras que _petitions_ se encargará de tener guardadas en memoria las peticiones hasta que se alcance el número de paquetes deseado.
 
 La relación del módulo principal con el módulo de almacenamiento es 1:1 por lo tanto sera también el encargado de crearlo y su control.
+
+<br>
+<br>
 
 ```javascript
 var PH = module.exports = function(package_size){
@@ -133,13 +137,15 @@ Puede almacenar objetos time que sirven entre otras cosas para indicar tiempos d
 La función de _scheduleJob_ es un bloque en el que podemos escribir código que se ejecutará cuando llegue la hora y minutos indicados por el objeto time.
 
 En MCloud gracias a esta interfaz podemos programar que se ejecuten operaciones de tipo push flush o pull a determinadas horas del día, ya que lo único que habría que hacer es llamar a las funciones que activan el módulo FTP.
+
+<br>
+<br>
+
 ```javascript
-
-//att
 object time
-
 schedule.scheduleJob(time, function(){ ... });
 ```
+
 ###### search
 Función a la cual pasamos un dato a buscar, comprueba en el modelo de datos su existencia y la retorna en caso de éxito.
 Nos da la opción de pasar un callback para ejecutar codigo junto con la búsqueda.

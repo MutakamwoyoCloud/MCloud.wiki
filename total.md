@@ -23,11 +23,10 @@ Los abajo firmantes, Sergio Alfonso Semedi Barranco, Alba María Montero Monte, 
 
 <br></br>
 
+### Alumnos
+
                     Sergio Alfonso Semedi Barranco                                     Alba María Montero Monte
 
-<br></br>
-<br></br>
-<br></br>
 <br></br>
 <br></br>
 <br></br>
@@ -37,12 +36,19 @@ Los abajo firmantes, Sergio Alfonso Semedi Barranco, Alba María Montero Monte, 
 <br></br>
 <br></br>
 <br></br>
-<br></br>
-<br></br>
-<br></br>
 
+### Directores
+                    Jose Luis Vazquez Poletti                                           José Manuel Velasco Cabo
+
+<br></br>
+<br></br>
+<br></br>
 
 Madrid, 16 de Junio de 2017
+<div style="page-break-after: always;"></div>    
+<br>
+<br>
+     
 <div style="page-break-after: always;"></div>
 # **Índice**
 ***
@@ -102,7 +108,11 @@ Madrid, 16 de Junio de 2017
 * Glosario de términos                                              <p class="num_pag">1</p>
 * Bibliografía                                                      <p class="num_pag">1</p>
 * Anexo I: Manual de usuario                                        <p class="num_pag">1</p>
-<div style="page-break-after: always;"></div>
+    
+<br>
+<br>
+     
+<div style="page-break-after: always;"></div><div style="page-break-after: always;"></div>
 
 # Agradecimientos
 
@@ -114,6 +124,10 @@ Finalmente, nuestro más sincero agradecimiento a la organización del Concurso 
 
 A todos vosotros gracias, por haber creído en nosotros.
 
+<div style="page-break-after: always;"></div>    
+<br>
+<br>
+     
 <div style="page-break-after: always;"></div>
 # Resumen
 
@@ -158,6 +172,10 @@ _Mutokamwoyo Cloud_ tries to solve these lack of education resources thanks to t
 * Server
 * ASP
 
+<div style="page-break-after: always;"></div>    
+<br>
+<br>
+     
 <div style="page-break-after: always;"></div>
 # Capítulo 1: Introducción
 .![Mutokamwoyo](http://mutokamwoyo.org/wp-content/uploads/2014/09/mutokaMowoyo-Logo_v1-e1411895212905.png)
@@ -228,12 +246,11 @@ Explicado el problema y la situación, el proyecto es el siguiente, dado el gran
 
 ## 2.1 Concepto de _Cloud Computing_
 
-A pesar de ser una concepto que cada vez se está haciendo más popular la idea del _Cloud Computing_ sigue siendo, para algunos, una "tecnología" difícil de comprender. Para dejar claro este concepto empecemos con la definición, _Cloud Computing_ *no es una tecnología* .Es nuevo paradigma informático que permite ofrecer distintos servicios a través de la red. 
+A pesar de ser una concepto que cada vez se está haciendo más popular la idea del _Cloud Computing_ sigue siendo, para algunos, una "tecnología" difícil de comprender. Para dejar claro este concepto empecemos con la definición, _Cloud Computing_ *no es una tecnología*.Es nuevo paradigma informático que permite ofrecer distintos servicios a través de la red. 
 
 _<<There is NO CLOUD, just other people's computers>>_ (No hay nube, sólo ordenadores de otras personas), es una frase que explica muy bien el funcionamiento del _Cloud Computing_. La información se almacena de forma permanente en servidores de Internet repartidos por todo el mundo y son los que se encargan de atender las peticiones en cualquier momento.
 
 Dentro del concepto _Cloud_, podemos distinguir tres tipos según el tipo de servicio que ofrecen: 
-
 * **_SaaS_** (Software as a Service). Por ejemplo _Google Drive_.
 * **_IaaS_** (Infrastructure as a Service). Por ejemplo _Microsoft Azure_.
 * **_PaaS_** (Platform as a Service ). Por ejemplo _ec2_.
@@ -410,7 +427,7 @@ Un servidor alojado en España que se encargaría de realizar las peticiones del
 ### 3.2.1 Material y consideraciones
 Debido a las dificultades a las que se tiene que enfrentar el proyecto, como la escasez de electricidad y el bajo presupuesto, optamos por la construcción de la intranet mediante miniordenadores de bajo coste y repetidores tipo Airfiber Wireless.
 
-Para elegir el modelo de miniordenador, buscamos la opción más ajustada en relación potencia-precio del mercado. Elegimos la Odroid-XU4 ya que satisface las necesidades de potencia del proyecto teniendo un precio ajustado.
+Para elegir el modelo de miniordenador, buscamos la opción más ajustada en relación potencia-precio del mercado (vease [Figura 1]). Elegimos la Odroid-XU4 ya que satisface las necesidades de potencia del proyecto teniendo un precio ajustado.
 Las bondades de la Odroid-XU4 han sido demostradas en numerosos benchmarks, donde consigue resultados superiores a la Rapsberry Pi 2 y la Odroid-U3.
 ![](http://www.hardkernel.com/main/_Files/prdt/2016/201602/201506301905569693.jpg)
 <p class="footer_image">Figura 1: Benchmarks entre miniordenadores</p>
@@ -438,12 +455,12 @@ A la hora de construir cada uno de los servidores utilizaremos 4 Odroid-XU4 por 
 
 
 Distinguimos dos etapas para la implementación _Hardware_:
-1. **Implantación en el cibercafé**: Modelo básico de componentes mostrados en la [Figura 1] con un sólo puesto montado en el cibercafé con todos los servicios disponibles, sin utilizar repetidores ni estar conectado a otro lugar.
+1. **Implantación en el cibercafé**: Modelo básico de componentes mostrados en la [Figura 2] con un sólo puesto montado en el cibercafé con todos los servicios disponibles, sin utilizar repetidores ni estar conectado a otro lugar.
 
 ![image1]
 <p class="footer_image">Figura 2: Presupuesto cibercafé</p>
 
-2. **Extensión del servicio**: Ampliación de la intranet a más lugares, lo que conllevaría el montaje de más mini ordenadores y de repetidores, nombrados en la [Figura 2], en cada uno de los puestos de la intranet. 
+2. **Extensión del servicio**: Ampliación de la intranet a más lugares, lo que conllevaría el montaje de más mini ordenadores y de repetidores, nombrados en la [Figura 3], en cada uno de los puestos de la intranet. 
 A continuación presentamos una lista con los componentes _Hardware_ necesarios para llevar a cabo este despliegue:
 
 ![image2]
@@ -460,7 +477,7 @@ A continuación presentamos una lista con los componentes _Hardware_ necesarios 
 ![image3]
 <p class="footer_image">Figura 4: Mapa poblado(República democrática del Congo)</p>
 
-La intranet inicial estará situada en el cibercafé como podemos ver en el mapa de la [Figura 3], desde donde se podrá acceder a todos los servicios y se dispone de la conexión satélite. 
+La intranet inicial estará situada en el cibercafé como podemos ver en el mapa de la [Figura 4], desde donde se podrá acceder a todos los servicios y se dispone de la conexión satélite. 
 
 En la fase de ampliación se pretende dar mayor cobertura a la zona, para ello se utilizarán repetidores Airfiber colocados según las características del terreno. Mediante estos repetidores se formará una intranet cuyo punto de conexión a internet se encuentre en el cibercafé. Las localizaciones a las que se pretende dar acceso en esta fase son:
 * Cibercafé
@@ -498,27 +515,31 @@ Para desarrollar el software de la zona cliente como ya hemos comentado en el c�
 Esta parte del sistema se instalará en una zona que tenga disponible banda ancha a internet como puede ser ADSL, VDSL o fibra óptica, en nuestro caso la zona proovedor se encontrará en una empresa de Madrid con disponibilidad de internet, el despliegue en fase de producción es recomendable que se haga en una maquina virtual o container para conseguir una capa de abstracción portable de esta parte de la aplicación.
 
 El sistema operativo utilizado será una distribución de GNU/Linux como puede ser Debian o Ubuntu, sobre ella correremos un proceso de Python que se encargará de manejar el acceso real a los recursos solicitados por la zona cliente, aunque la zona cliente tenga una mala conexion y solo pueda acceder a internet a determinadas horas del día, la zona proovedor sin embargo estará activa las 24h y no tendrá ninguna restricción a la hora de acceder al contenido.
+
 <div style="page-break-after: always;"></div>
+
 ### Funcionamiento
 
-MCloud no solo funciona como un proveedor de internet en sitios donde hay difícil acceso, también gestiona el modo en el que se va a realizar la sincronización.
+MCloud no solo funciona como un proveedor de internet en sitios donde hay difícil acceso, también gestiona el modo en el que se va a realizar la sincronización (vease [Figura 6]).
 
 Como ya sabemos, el sistema está compuesto por varios módulos, un ejemplo podría ser Wikipedia y YouTube. Las peticiones de Wikipedia entonces al ser de finalidad didáctica deberían tener preferencia sobre las otras, al igual que el módulo Vademécum (medicina) que independientemente de las demás peticiones se actualizara automáticamente para que los usuarios puedan conseguir información sobre los medicamentos.
 
 <img class="caso_de_uso_modelo" src="DocsMCloud/images/diagrama_completo.png"/>
-<p class="footer_image">Figura 6: Esquema del directorio</p>
+<p class="footer_image">Figura 6: Esquema de funcionamiento del sistema</p>
 
 Debido al problema horario y que la descarga solo se efectuara a determinadas horas, MCloud tiene que contar con un sistema de cola que guarde preferencia sobre ciertos tipos de peticiones y como no sobre la hora a la que se pidió o lo que es lo mismo, el orden de prioridad sin contar el tipo lo da la hora en el que la realices. Esto no es suficiente si queremos tener en cuenta que habrá peticiones para el ocio, para la educación y para la medicina.
 
 Para solucionar este problema MCloud tiene un sistema de prioridades. Todas las peticiones se encolaran de igual forma solo que las de medicina (Vademécum) se descargaran automáticamente antes de cualquier otro procesado y las de Wikipedia tendrán prioridad sobre las de YouTube.
+
 <div style="page-break-after: always;"></div>
+
 ### Directorio
-Organizar el directorio de trabajo de este sistema no es tarea fácil como podemos ver en la [figura 5], usamos varios lenguajes y en cada uno tiene que quedar bien separada cada parte correspondiente. Para poder agilizar esta tarea hemos usado la aplicación _Create-React-App_ que nos brinda una arquitectura base para la parte de la _GUI_, está organizado con _Webpack_ y nos permite tener separadas algunas zonas importantes como la carpeta public.
+Organizar el directorio de trabajo de este sistema no es tarea fácil como podemos ver en la [figura 7], usamos varios lenguajes y en cada uno tiene que quedar bien separada cada parte correspondiente. Para poder agilizar esta tarea hemos usado la aplicación _Create-React-App_ que nos brinda una arquitectura base para la parte de la _GUI_, está organizado con _Webpack_ y nos permite tener separadas algunas zonas importantes como la carpeta public.
 
 Una vez teniendo la base, nosotros hemos adaptado nuestra arquitectura creando las carpetas para los demás sistemas que queremos conectar como pueden ser el _back-end_ o la parte proveedor, todo organizado de una forma en la que se intenta que nunca tengas problema en reconocer la zona en la que estas y su código.
 
 ![image5]
-<p class="footer_image">Figura 6: Esquema del directorio</p>
+<p class="footer_image">Figura 7: Esquema del directorio</p>
 <div style="page-break-after: always;"></div>
 
 ### 3.3.1 Comunicación
@@ -546,7 +567,9 @@ _FTP (siglas en inglés de File Transfer Protocol, 'Protocolo de Transferencia d
 Desde que hemos hablado de hacer toda la parte cliente en el lenguaje _JavaScript_ y con _Mongodb_ es evidente que un objeto de encapsulación como puede ser _JSON_ era la respuesta evidente en cuanto a cualquier tipo de planteamiento que haga referencia a la forma de el envío de información.
 
 En MCloud transmitiremos todo a base de _JSON_ con la mínima información necesaria que sea posible. Finalmente para poder enviar la información de la manera mas óptima posible se decidió empaquetar todo en el formato tar.gz, esta decisión de diseño es debida a la escasa subida y bajada del que disponen las zonas clientes de MCloud.
+
 <div style="page-break-after: always;"></div>
+
 #### Reglas
 
 El conjunto de reglas que define nuestro protocolo es el siguiente:
@@ -579,10 +602,10 @@ Esto nos facilita mucho las cosas, sin embargo existe un **problema**.
 * Nuestra aplicación además de la parte visual de **React**, requiere un gran modelo por detrás (_back-end_) creado con **_Node_**, pero nuestra aplicación ya tiene _Webpack_ por defecto y no habría forma de comunicar las dos partes.
 
 
-Para resolver esto, como podemos ver en la [figura 6] finalmente se ha optado por una arquitectura en la que el usuario al interactuar con el _front-end_ de la aplicación manda proxy requests al sistema _back-end_ funcionando en otro proceso del servidor.
+Para resolver esto, como podemos ver en la [figura 8] finalmente se ha optado por una arquitectura en la que el usuario al interactuar con el _front-end_ de la aplicación manda proxy requests al sistema _back-end_ funcionando en otro proceso del servidor.
 
 ![image6]
-<p class="footer_image">Figura 7: Peticiones Cliente <-> Proveedor</p>
+<p class="footer_image">Figura 8: Peticiones Cliente <-> Proveedor</p>
 
 Una vez solucionada esta parte requeriremos de otro ordenador con banda ancha que pueda recibir peticiones y procesarla entre otras cosas.
 
@@ -593,20 +616,20 @@ Algunos de los aspectos principales del cliente de MCloud son:
   * Para organizar los distintos tipos de peticiones, consultas y almacenamiento de datos se este sistema usa **_Mongodb_**.
   * Es aconsejable que tenga al menos dos tarjetas de red si es un entorno grande.
   * Se crea un protocolo de comunicación MCloud alrededor de _ftp_.
-  * En nuestros esquemas de la [figura 7] se usa el satélite como el medio de conexión de alto coste y bajo rendimiento.
+  * En nuestros esquemas mostrados en la [figura 9] se usa el satélite como el medio de conexión de alto coste y bajo rendimiento.
 
 ![image7]
-<p class="footer_image">Figura 8: Estructura cliente</p>
+<p class="footer_image">Figura 9: Estructura cliente</p>
 
 
 
 
 #### 3.3.2.1 Arquitectura cliente
 
-Como ya hemos comentado, el cliente esta montado sobre _Frameworks_ _JavaScript_ (explicaremos más detalladamente las distintas partes de la zona cliente en las próximas secciones), el siguiente diagrama [figura 9] nos muestra de forma general como funciona el flujo de llamadas y los distintos componentes que lo forman:
+Como ya hemos comentado, el cliente esta montado sobre _Frameworks_ _JavaScript_ (explicaremos más detalladamente las distintas partes de la zona cliente en las próximas secciones), el siguiente diagrama [figura 10] nos muestra de forma general como funciona el flujo de llamadas y los distintos componentes que lo forman:
 
 ![image8]
-<p class="footer_image">Figura 9: Diagrama clases zona cliente</p>
+<p class="footer_image">Figura 10: Diagrama clases zona cliente</p>
 
 En este esquema podemos apreciar:
 
@@ -615,7 +638,7 @@ En este esquema podemos apreciar:
 Proceso (3000) creado con el bundler webpack que actúa como interfaz de la aplicación, los usuarios clientes del sistema cloud podrán lanzar peticiones HTTP (GET) sobre este proceso. En esta parte del código encontramos un router para el proceso 3000 y módulos de interfaz gráfica que desarrollaremos según la necesidad.
 
 Las peticiones recibidas por el puerto _GUI_ 3000 son reenviadas de inmediato para el core o aceptadas en caso de que sea una petición de cambiar de vista a el router (routes.js)
-<div style="page-break-after: always;"></div>
+
 ##### Core
 
 Proceso (3001) corriendo el motor _Nodejs_ que actúa como _back-end_ de la aplicación, recibirá peticiones reenviadas de la GUI o peticiones normales HTTP. El core además de recibir peticiones, tendrá una arquitectura modular con componentes que realizaran la lógica necesaria de la aplicación cloud, pueden ser módulos de cualquier forma (acceso de discos o File system, comunicación, manejo del so...).
@@ -648,14 +671,15 @@ Su desarrollo es imprescindible ya que es la manera que tiene el usuario de mand
 * **Index**: Punto de entrada de la aplicación. (SPA)
 * **Principal**: Pantalla principal donde se encuentran los botones iniciales.
 * **Peticiones**: Pantalla de solicitud de una nueva búsqueda en el sistema o al servidor, esta pantalla esta compuesta de dos componentes:
-    1. **NameForm**: Componente donde se encuentra el formulario de petición de nuevas búsquedas.
+  1. **NameForm**: Componente donde se encuentra el formulario de petición de nuevas búsquedas.
 
-    2. **Table**: Componente que muestra los datos almacenados en el sistema en referencia al elemento que se esta buscando.
+  2. **Table**: Componente que muestra los datos almacenados en el sistema en referencia al elemento que se esta buscando.
      
-    3. **Result**: Pantalla que muestra el contenido de resultado seleccionado de la tabla.
+  3. **Result**: Pantalla que muestra el contenido de resultado seleccionado de la tabla.
      
 * **Correo**: Pantalla en la que podemos visualizar la bandeja de correos y enviar uno nuevo.
      
+<div style="page-break-after: always;"></div>
 ##### Componentes externos utilizados
 
 * React-Foundation
@@ -783,7 +807,7 @@ Este método se encarga de recoger los datos introducidos en el formulario cuand
 
 ###### render
 
-Pinta el componente teniendo en cuenta, en primer lugar que no se trate del módulo vademécum ya que este no tendrá una opción de búsqueda en el que se especifiquen el número de resultados que se desea recibir. El resto del método muestra el formulario que podemos apreciar en la [figura 10].
+Pinta el componente teniendo en cuenta, en primer lugar que no se trate del módulo vademécum ya que este no tendrá una opción de búsqueda en el que se especifiquen el número de resultados que se desea recibir. El resto del método muestra el formulario que podemos apreciar en la [figura 12].
 
 ``` javaScript
    render() {
@@ -826,7 +850,8 @@ Pinta el componente teniendo en cuenta, en primer lugar que no se trate del mód
 ```
 
 ![image10]
-<p class="footer_image">Figura 10: Componente peticiones y resultados</p>
+
+<p class="footer_image">Figura 12: Componente peticiones</p>
 
 <div style="page-break-after: always;"></div>
 #### Subcomponente Table
@@ -871,11 +896,13 @@ Cuando seleccionamos una fila de la tabla, este método nos trae el contenido co
 
 ###### render
 
-Esta método muestra la tabla de resultados (vease [Figura 10]) en caso de que los haya, si no, en luegar de la tabla simplemente mostrará un texto indicando al usuario que introduzca una nueva búsqueda. 
+Esta método muestra la tabla de resultados, como podemos ver en la [Figura 13] en caso de que los haya, si no, en luegar de la tabla simplemente mostrará un texto indicando al usuario que introduzca una nueva búsqueda. 
 
 ``` javaScript
     render()
 ``` 
+    
+<p class="footer_image">Figura 13: Tabla resultados busqueda</p>
 
 <div style="page-break-after: always;"></div>
 #### 3.3.2.2.2 Módulo Resultados 
@@ -901,7 +928,7 @@ El componente se crea y recibe una array con los datos que deberá mostrar en su
 ###### render
 
 Este método render simplemente muestra el título del contenido que se está visualizando y a continuación el desarrollo del mismo.
-En la [figura 12] se refleja la vista del componente, siguiendo con el ejemplo de la [figura 10] del componente peticiones donde se mostraba una tabla con los resultados de la búsqueda.
+En la [figura 14] se refleja la vista del componente, siguiendo con el ejemplo de la [figura 13] del componente peticiones donde se mostraba una tabla con los resultados de la búsqueda.
 
 ``` javaScript
     render() {
@@ -924,9 +951,9 @@ En la [figura 12] se refleja la vista del componente, siguiendo con el ejemplo d
 ```
 
 ![image11]
-<p class="footer_image">Figura 11: Muestra datos wikipedia</p>
+<p class="footer_image">Figura 14: Muestra datos wikipedia</p>
 
- <div style="page-break-after: always;"></div>
+<div style="page-break-after: always;"></div>
 
 #### 3.3.2.3 Core 
 
@@ -1063,10 +1090,11 @@ También tenemos entradas para probar las funcionalidades de MCloud o arreglar f
 ```
 Son de tipo Get para su acceso a través de URL, sirven para comunicarse con el módulo principal de forma manual.
 
+
+
 ##### 3.3.2.3.2 Módulo principal
 
-Dependencias:
-
+Dependencias: 
 * modulo Archiver.
 * fs de node
 
@@ -1142,7 +1170,7 @@ function create_package(self, type){
 self.data.do();  
 }
 ```
-<div style="page-break-after: always;"></div>
+
 ###### Recepción de paquete
 
 Función privada de la clase que se encarga de descomprimir todo lo que se encuentre en la ./pull/ y almacenar todos los _JSON_ resultantes con los datos en la base de datos. Elimina todos los archivos descargados y descomprimidos cuando estos se han guardado en la base de datos.
@@ -1499,7 +1527,6 @@ El proveedor es una de las partes principales del sistema, este se encargará de
 <p class="footer_image">Figura 15: Esquema principal proveedor</p>
 
 Esta zona del sistema ha sido programada en _python_, creemos que este lenguaje de programación facilita mucho a la hora de crear una _API_, en concreto nos ofrecía una amplia variedad de APIs y librerías para ser usadas y su uso era bastante sencillo, por estos motivos nos hemos decantado por este lenguaje.
-
 #### 3.3.3.1 Arquitectura básica
 
 Como podemos ver en la [Figura 16] todo el sistema proveedor está compuesto por una serie de componentes, los cuales realizan una función específica y se comunican entre ellos de la forma mostrada. En próximas secciones detallaremos cada uno de los componentes que encontraremos en el sistema proveedor.
@@ -1802,7 +1829,7 @@ Este módulo realiza la descarga de los medicamentos que encontramos en la pági
 Este módulo realiza la descarga de las enfermedades que encontramos en la pagina de Vademecum.es, como con el otro módulo del vademécum, este también descargará por orden alfabético.
 
 A continuación pasaremos a detallarlos.
-<div style="page-break-after: always;"></div>
+
 ##### 3.3.3.5.1 Módulo Wikipedia
 
 Este es uno de los módulos de acceso a contenidos que tiene el sistema, en concreto, este modulo permite la descarga de información de la Wikipedia, en nuestro caso, debido a las necesidades del proyecto, el modulo esta configurado para realizar las descargas de información en Francés, esto se realiza a través de la llamada `wikipedia.set_lang("fr")`.
@@ -1902,95 +1929,72 @@ class Post(Item):
 * Scrapy
 * Goslate
 
-##### 3.3.3.5.2 Módulo Vademecum medicamentos
+##### 3.3.3.5.3 Módulo Vademecum enfermedades
 
-Este módulo es distinto a los demás, ya que no es una api a la que llamar para que realize las operaciones, sino que necesita ser llamado como un script a través de la llamada _scrapy_.
-Para poder ejecutar este módulo se necesita realizar el siguiente comando: `scrapy runspider <fileSider.p>`, esta llamada activará el sistema y se pondrá a realizar la descarga de los contenidos.
-Como el Vademecum es un archivo demasiado grande de medicamentos, se ha optado por descargar letra a letra cada vez que se le llame al script, el número de la letra se decide a través de un fichero de configuración llamado `config.txt` este fichero contiene únicamente el número de letra que se debe descargar, aumenta cada vez que se descarga una letra.
-Para realizar la descarga total de los contenidos por nombres, el sistema consta de dos clases:
-* Post
-* MySpider
+El siguiente módulo es el encargado de realizar la extracción de datos de las enfermedades registradas en Vademecum. Debido al escaso ancho de banda sólo se descargará una categoría de enfermedades de Vademecum cada vez que se invoque a la función, de esta manera se irán descargando las diferentes categorías periódicamente. Para hacer esto hemos recurrido a la clasificación alfabética que utiliza Vademecum.
 
-###### Clases
-**MySpider**
-Esta clase, es la clase principal que realiza la mayor parte de la lógica del módulo. Consta de una sección principal en la que se realizan las lecturas y escrituras del fichero `config.txt` y configura el spider.
-``` python
-class mySpider(Spider):
-    exit = 1
-    num = 0
-    try:
-        print "mySpider ok"
-        f = open("config.txt", 'r')
-        num = int(f.read())
-        f.close()
-    except IOError:
-        f = open("config.txt", 'w')
-        exit = 0
-    name = 'mySpider'
-    start_urls = ["http://www.vademecum.es/medicamentos-"+ABECEDARIO[num]+"_1"]
-    print (num)
-    num = num + 1
-    if num > 24:
-        num = 0
-    if exit:
-        f = open("config.txt", 'w')
-    f.write(str(num))
-    f.close()
-```
-Esta clase también contiene un parseador de las urls obtenidas por el spider, este parseador realiza un parseo de los datos y crea un objeto de la clase Post con los datos que esta necesita.
-``` python
-def parse(self, response):
-        sel = Selector(response)
-        sites = sel.xpath('//ul[@class="no-bullet"]//li')
-        items = []
+El módulo consta de una función principal llamada enfermedades, que se encarga de toda la carga principal de trabajo y de llamar a las funciones auxiliares necesarias. Esta función obtiene la letra que le corresponda en dicha ejecución, para ello recurre al archivo config.txt. A continuación, obtiene la informacíón de las enfermedades de la página de Vademecum. Y termina con la escritura de esta información en su archivo correspondiente en formato _JSON_.
 
-        for site in sites:
-            post = Post()
-            post['title'] = site.xpath('a/text()').extract()
-            post['url'] = site.xpath('a/@href').extract()
-            items.append(post)
-        for post in items:
-            post.download()
-        return items
-```
+###### Funciones auxiliares
 
-**Post**
-Esta clase auxiliar del módulo es la encargada de realizar la descarga de los contenidos y almacenarlos en documentos.html, para ello utiliza los datos proporcionados por la funcion `parse` de la clase MySpider. Estos datos son:
-* url: necesaria para la descarga.
-* title: nombre del medicamento a descargar, este nombre es el que tomará el documento .hmtl.
-``` python
-class Post(Item):
-    url = Field()
-    title = Field()
+  * getLetter(): Función que obtiene la letra correspondiente del archivo config.txt, y actualiza ese valor para 
+  la siguiente ejecución.
 
-    def download(self):
-        url = 'http://www.vademecum.es'+str(self['url'][0])
-        soup = BeautifulSoup(urlopen(url))
-        div = soup.findAll("div", { "class" : "left" })
-        title = str(self['url'][0]).split('/')
-        #gs = goslate.Goslate()
-        #div = gs.translate(str(div), 'fr')
-        f = open("./vademecum/resultsMedicamentos/"+title[1] +".html", 'w')
-        f.write("<!DOCTYPE html>\
-          <html>\
-          <head>\
-          <meta http-equiv='Content-Type' content='text/html; charset=utf-8'/>\
-          </head>\
-          <body>")
-        f.write(str(div))
-        f.write("</body>\
-            </html>")
-        f.close()
-```
+  * htmlToFile(entradas): Función que recibe las diferentes paginas de las que obtener la información de las 
+  enfermedades, pasa esa información a _JSON_ y la escribe en su archivo correspondiente.
 
-<br>
-<br>
-<br>
+```python
+import goslate
+import requests
+from bs4 import BeautifulSoup
+ABECEDARIO='abcdefghijkmnopqrstuvwxyz'
+url = "http://www.vademecum.es"
+entrada = "/enfermedades-"
+def enfermedades():
+    num = getLetter()
+    req = requests.get(url+entrada+ABECEDARIO[num]+"_1")
+    html = BeautifulSoup(req.text, "html.parser")
+    ref = html.find('ul', {'class': 'no-bullet'})
+    entradas = ref.find_all('a')
+    htmlToFile(entradas)
+``` 
 
-###### librerías externas
-
-* Scrapy
+###### Librerías externas
 * Goslate
+##### 3.3.3.5.4 Módulo Youtube
+
+Este es el módulo encargado de facilitar el acceso a vídeos de la plataforma digital _YouTube_, este módulo nos permite descargar los vídeos a través de la búsqueda de unas palabras clave, como en el módulo de la wikipedia, podemos decidir el número de vídeos que queremos descargar, este número indicará el número de vídeos en la lista de la búsqueda a los que quieres acceder, descargará los videos en orden.
+Como el sistema est´s pensado para una conexión de baja velocidad, este módulo descargará los vídeos en una calidad baja, para que estos sean del menor tamaño posible sin perder mucha calidad de vídeo, las calidades escogidas son:
+* 240p con formato de video 3gp.
+* 480p con formato de video flv.
+
+###### Funciones
+**Search**
+
+Parámetros:
+* name: nombre del archivo a leer en el que se encuentran los términos a buscar.
+* dir: path donde se encuentra el archivo a leer.
+* dirOut: path donde almacenará los resultados.
+* hash: hash de la peticion
+
+Esta función realiza el siguiente proceso, empieza leyendo el archivo proporcionado, a través de este archivo, consigue todos los términos que debe buscar, posteriormente, a través de la url del sistema de búsqueda de la pagina YouTube, recibimos todas las urls de vídeos asociadas a los términos de búsqueda. Seleccionamos sólo las `num` primeras urls de la búsqueda, esta variable `num` nos la proporciona el usuario en la búsqueda.
+Con todas las urls almacenadas, pasamos a crear objectos del tipo YouTube con cada una de las urls, a través de una sistemas de filtros accedemos a la calidad del video que nosotros buscamos, si no existen las dos calidades de video que nosotros queremos, la función no descargará el video. Por último, almacenaremos los videos en la carpeta indicada.
+
+**Finish**
+
+Esta función es llamada cuando la descarga ha sido completada, posteriormente realiza la compresión del archivo y almacena este archivo comprimido en la carpeta `out/`.
+``` python
+def finish(self, path):
+        compress_file = self.hash+"_out.tar.gz"
+        compress([self.name],self.dirOut, self.dirFinish+compress_file)
+        os.chdir(self.path)
+        os.remove(self.dirOut+self.name)
+```
+
+###### Liberías externas
+* Pytube
+
+<div style="page-break-after: always;"></div>
 <div style="page-break-after: always;"></div>
 
 # Capítulo 4: Casos de uso 
@@ -2019,9 +2023,7 @@ Si el usuario pulsa sobre el botón de nueva petición, el sistema registrará s
 
 Cuando el proceso este completado, el usuario no tendrá mas que volver al día siguiente y realizar la misma búsqueda, lo cual le reportará los nuevos datos almacenados en el sistema y podrá acceder a la información.
 
-<div style="page-break-after: always;"></div>
-
-# Capítulo 5: Conclusiones y repercusiones.
+<div style="page-break-after: always;"></div># Capítulo 5: Conclusiones y repercusiones.
 
 ## 5.1 Conclusiones.
 
@@ -2151,6 +2153,7 @@ Sergio al igual que en desarrollo fue el encargado principal de encargarse de la
 
 En la ultima fase del proyecto se dedico a construir esquemas que describieran la arquitectura de la aplicación con su correspondiente redacción de documentos, su ultima tarea fue la escritura de el manual de usuario de la aplicación de MCloud.
    
+<div style="page-break-after: always;"></div>
 
 <div style="page-break-after: always;"></div>
 ## Alba Mária Montero Monte
@@ -2193,6 +2196,8 @@ Una vez terminado el diseño se encargó de realizar pruebas para comprobar que 
 <br>
 <br>
 
+<div style="page-break-after: always;"></div>
+
 ## Documentación
 
 Durante la fase de investigación e implementación Alba recopiló mucha información que después se utilizaría para el desarrollo de la memoria y de la documentación perteneciente a la Wiki del Proyecto. 
@@ -2204,7 +2209,10 @@ Para Alba esto fue muy beneficioso a la hora de ponerse a redactar la memoria de
 En cuanto a la memoria, se encargó de toda la documentación relacionada con la tecnología utilizada en el front-end y la explicación de la interfaz gráfica de usuario, ya que es la parte del proyecto a la que ha dedicado la fase de implementación. 
 
 Utilizando la información que recopiló anteriormente también realizó la introducción del proyecto, el resumen, las conclusiones, estado del arte, manual de usuario, capturas y diagramas varios, también en colaboración con el resto de compañeros la estructura del documento y aportaciones varias según iban surgiendo necesidades.
+<<<<<<< 7f86f8ba8dcdb0854f4792a6c61dba6e399ed9d2
 
+
+<div style="page-break-after: always;"></div>
 <div style="page-break-after: always;"></div>
 ## Juan José Montiel Cano
 
@@ -2254,6 +2262,10 @@ Fuera de la documentación de la wiki de github, el alumno también documento pa
 En la fase final del proyecto, el alumno ha documentado todo el sistema proveedor para que este fuese introducido en la memoria del proyecto, también a aportado en otras secciones como el estado del arte, la bibliografía, el sistema de figuras e imágenes, etc...
 
 En esta creación de la memoria final del tfg, el alumno investigó cual seria la mejor forma de creación del pdf final y ,junto con su compañero Sergio Alfonso Semedi Barranco, decidieron utilizar Pandoc, esta herramienta nos permitía crear el pdf a través de un css, este css fue buscado y modificado por Juan José Montiel Cano, el cual añadió ciertas etiquetas css para ser utilizadas en la documentación.
+<<<<<<< 7f86f8ba8dcdb0854f4792a6c61dba6e399ed9d2
+
+
+<div style="page-break-after: always;"></div>
 
 <div style="page-break-after: always;"></div>
 ## Adrián Martínez Jiménez
@@ -2298,6 +2310,7 @@ En último lugar, Adrián Martínez Jiménez ayudó a sus compañeros resolviend
 <br>
 <br>
 
+<div style="page-break-after: always;"></div>
 ### Documentación
 
 Para la parte de la documentación, Adrián Martínez Jiménez trabajó junto a sus compañeros en los documentos iniciales del proyecto que fueron necesarios para presentarse a los diferentes concursos.
@@ -2307,7 +2320,6 @@ Tras esto, Adrián Martínez Jiménez documentó los diferentes módulos de Pyth
 Adrián Martínez Jiménez se encargó de la documentación de la parte hardware y de la intranet, contruyendo los diferenets esquemas y la visión de la investigación anterior. 
 
 En último lugar, Adrián Martínez Jiménez corrigió fallos de la documentación.
-
 <div style="page-break-after: always;"></div>
 # Glosario de Términos.
 
@@ -2409,6 +2421,10 @@ Referido al conjunto de reglas aplicado que usa el sistema Mcloud para comunicar
 16. [http://i.imgur.com/CvVnuX3.png](http://i.imgur.com/CvVnuX3.png)
 17. [http://i.imgur.com/0nqjneh.png](http://i.imgur.com/0nqjneh.png)
 
+<div style="page-break-after: always;"></div>    
+<br>
+<br>
+     
 <div style="page-break-after: always;"></div>
 ## Anexo I: Manual de Instalación
 
@@ -2495,13 +2511,13 @@ Instala Mcloud de diferentes maneras
 
 ```
 
-Ejecutamos el siguiente comando:
+Ejecutamos el siguiente comando (vease [Figura 19]):
 ```
 $ sudo ./install.sh -t client
 ```
 
 <img class="caso_de_uso_modelo" src="DocsMCloud/images/manual/install1.png"/>
-<p class="footer_image">Figura 16 </p>
+<p class="footer_image">Figura 19 </p>
 <div style="page-break-after: always;"></div>
 
 Una vez tenemos todas las dependencias y la instalación es hora de ponerlo en marcha, inciamos la aplicación:
@@ -2510,9 +2526,9 @@ $ sudo mongod &
 $ npm start
 ```
 <img class="caso_de_uso_modelo" src="DocsMCloud/images/manual/start1.png"/>
-<p class="footer_image">Figura x </p>
+<p class="footer_image">Figura 20 </p>
 
-La aplicación cliente se encuentra corriendo, a partir de este momento los usuarios se podrán conectar a la aplicación a través de navegador indicando URL: puerto.
+La aplicación cliente se encuentra corriendo como podemos ver en la [Figura 20], a partir de este momento los usuarios se podrán conectar a la aplicación a través de navegador indicando URL: puerto.
 
 <div style="page-break-after: always;"></div>
 ### Zona Proveedor 
@@ -2532,25 +2548,25 @@ Da igual el software que uses en este apartado siempre y cuando consigas un serv
 ```
 $ sudo apt-get install proftpd
 ```
-A continuacion mostramos una configuracion muy basica para el funcionamiento adecuado con MCloud:
+A continuacion mostramos una configuracion muy basica (vease [Figura 21]) para el funcionamiento adecuado con MCloud:
 
 <img class="caso_de_uso_modelo" src="DocsMCloud/images/manual/ftpconf.png"/>
-<p class="footer_image">Figura x </p>
+<p class="footer_image">Figura 21 </p>
 <div style="page-break-after: always;"></div>
 
 
 
 #### Instalando la zona proveedor
 
-Al igual que con la zona cliente, podemos instalar todo lo necesario para el proveedor con el mismo repositorio y el mismo script, esta vez utilizaremos otra opción diferente y elegiremos el tipo proveedor:
+Al igual que con la zona cliente, podemos instalar todo lo necesario para el proveedor con el mismo repositorio y el mismo script, esta vez utilizaremos otra opción diferente y elegiremos el tipo proveedor (vease [Figura 22]):
 
 ```
 sudo ./install.sh -t provider
 ```
 <img class="caso_de_uso_modelo" src="DocsMCloud/images/manual/ftpconf.png"/>
-<p class="footer_image">Figura x </p>
+<p class="footer_image">Figura 22 </p>
 
-Una vez instalado ya podemos iniciar nuestro servicio para que atienda a las peticiones, nos metemos con el usuario propietario del servicio (por defecto mcloud) y ejecutamos el servidor:
+Una vez instalado ya podemos iniciar nuestro servicio para que atienda a las peticiones, nos metemos con el usuario propietario del servicio (por defecto mcloud) y ejecutamos el servidor (vease [Figura 23]):
 
 ```
 $ su mcoud
@@ -2558,7 +2574,7 @@ $ cd ~/MCloud/inet_side/mcloud_iside/
 $ python iside.py
 ```
 <img class="caso_de_uso_modelo" src="DocsMCloud/images/manual/start2.png"/>
-<p class="footer_image">Figura x </p>
+<p class="footer_image">Figura 23</p>
 <div style="page-break-after: always;"></div>
 
 ### Configuración
@@ -2594,7 +2610,8 @@ Mcloud es configurable, todo el proceso que hemos explicado está hecho siguiend
 }
 ```
 <div style="page-break-after: always;"></div>
-## Anexo I: Manual de usuario.
+
+## Anexo II: Manual de usuario.
 
 Dado que el uso de nuestra aplicación va dedicado a un grupo de usuarios que no tienen mucha relación con la tecnología optamos por un diseño de interfaz de usuario que fuera muy simple e intuitivo, donde las funcionalidades básicas que pretendemos proporcionar sean sencillas y la navegación a través de la aplicación sea rápida de manera que no sea necesario tener un amplio conocimiento de la misma.
 
@@ -2607,20 +2624,20 @@ Primero entramos en la página principal de la aplicación.
 
 Seleccionamos el icono que corresponde a la Wikipedia y acto seguido nos redirigirá a la página que contiene el formulario para solicitar las peticiones del contenido.
 
-<img class="pag_ppal" src="DocsMCloud/images/principal.jpg"/>  
-<p class="footer_image">Figura AII.2 </p>
+#<img class="pag_ppal" src="DocsMCloud/images/principal.jpg"/>  
+#<p class="footer_image">Figura AII.2 </p>
 
 Una vez en la página del formulario simplemente tendremos que escribir en el campo search la información que queramos obtener, teniendo la posibilidad de elegir el número de resultados distintos que queremos que se descarguen (por defecto 1) introduciéndolo en el campo proporcionado. 
 
 A medida que escribirmos en el campo de búsqueda, si existen resultados relacionados apaparecerá en la parte inferior de la página una tabla mostrando dichos contenidos [Figura AII.3], si no es el caso, simplemente basta con pulsar el botón de envío para que se procese la petición, cuando esto ocurra, se mostrará un mensaje de confirmación al usuario.
 
 <img class="pag_ppal" src="DocsMCloud/images/react/busqueda_tabla.png"/>  
-<p class="footer_image">Figura AII.3 </p>
+<p class="footer_image">Figura AII.2 </p>
 
 Junto a cada fila de la tabla de resultados relacionados que contiene la descripción encontramos un botón "leer", si el usuario lo pulsa será redirigido a la página que contiene el resultado seleccionado.
 
 <img class="pag_ppal" src="DocsMCloud/images/react/resultado_wiki.png"/>  
-<p class="footer_image">Figura AII.4 </p>
+<p class="footer_image">Figura AII.3 </p>
 
 Como el funcionamiento de los módulos Youtube y Vademecum es prácticamente el mismo, vamos a pasar a decribir el módulo correo, ya que su funcionamiento en nada se asemeja con el resto.
 
@@ -2629,17 +2646,17 @@ Partiendo otra vez de la pantalla principal en la que se muestran los cuatro mó
 Una vez en el módulo, lo que se nos presenta, es la bandeja de entrada de correos del usuario. [Figura AII.5].
 
 <img class="pag_ppal" src="DocsMCloud/images/react/noSelected.png"/>  
-<p class="footer_image">Figura AII.5 </p>
+<p class="footer_image">Figura AII.4 </p>
 
 Si seleccionamos un correo de la lista,por ejemplo el primero,  aparecerá en la parte inferior el correo seleccionado junto con los datos del del emisor, receptor y asunto.
 
 <img class="pag_ppal" src="DocsMCloud/images/react/selected.png"/>  
-<p class="footer_image">Figura AII.6 </p>
+<p class="footer_image">Figura AII.5 </p>
 
 Si observamos la parte superior de la página, justo encima de la tabla de correos recibidos, encontramos un botón que pone "Nuevo correo", si lo pulsamos, aparecerá en la parte inferior de la página un formulario para enviar un nuevo correo.
 
 <img class="pag_ppal" src="DocsMCloud/images/react/nuevo_correo.png"/>  
-<p class="footer_image">Figura AII.7 </p>
+<p class="footer_image">Figura AII.6 </p>
 
 Simplemente tenemos que rellenar los campos del formulario y pulsar el botón "Enviar" que se encuentra al final del mismo para enviar el nuevo correo.
 

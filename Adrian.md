@@ -42,7 +42,6 @@ En último lugar, Adrián Martínez Jiménez ayudó a sus compañeros resolviend
 <br>
 <br>
 
-<div style="page-break-after: always;"></div>
 ### Documentación
 
 Para la parte de la documentación, Adrián Martínez Jiménez trabajó junto a sus compañeros en los documentos iniciales del proyecto que fueron necesarios para presentarse a los diferentes concursos.

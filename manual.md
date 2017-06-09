@@ -84,13 +84,13 @@ Instala Mcloud de diferentes maneras
 
 ```
 
-Ejecutamos el siguiente comando:
+Ejecutamos el siguiente comando (vease [Figura AI.1]):
 ```
 $ sudo ./install.sh -t client
 ```
 
 <img class="caso_de_uso_modelo" src="DocsMCloud/images/manual/install1.png"/>
-<p class="footer_image">Figura 16 </p>
+<p class="footer_image">Figura AI.1</p>
 <div style="page-break-after: always;"></div>
 
 Una vez tenemos todas las dependencias y la instalación es hora de ponerlo en marcha, inciamos la aplicación:
@@ -99,9 +99,9 @@ $ sudo mongod &
 $ npm start
 ```
 <img class="caso_de_uso_modelo" src="DocsMCloud/images/manual/start1.png"/>
-<p class="footer_image">Figura x </p>
+<p class="footer_image">Figura AI.2</p>
 
-La aplicación cliente se encuentra corriendo, a partir de este momento los usuarios se podrán conectar a la aplicación a través de navegador indicando URL: puerto.
+La aplicación cliente se encuentra corriendo como podemos ver en la [Figura AI.2], a partir de este momento los usuarios se podrán conectar a la aplicación a través de navegador indicando URL: puerto.
 
 <div style="page-break-after: always;"></div>
 ### Zona Proveedor 
@@ -121,25 +121,25 @@ Da igual el software que uses en este apartado siempre y cuando consigas un serv
 ```
 $ sudo apt-get install proftpd
 ```
-A continuacion mostramos una configuracion muy basica para el funcionamiento adecuado con MCloud:
+A continuacion mostramos una configuracion muy basica (vease [Figura AI.3]) para el funcionamiento adecuado con MCloud:
 
 <img class="caso_de_uso_modelo" src="DocsMCloud/images/manual/ftpconf.png"/>
-<p class="footer_image">Figura x </p>
+<p class="footer_image">Figura AI.3</p>
 <div style="page-break-after: always;"></div>
 
 
 
 #### Instalando la zona proveedor
 
-Al igual que con la zona cliente, podemos instalar todo lo necesario para el proveedor con el mismo repositorio y el mismo script, esta vez utilizaremos otra opción diferente y elegiremos el tipo proveedor:
+Al igual que con la zona cliente, podemos instalar todo lo necesario para el proveedor con el mismo repositorio y el mismo script, esta vez utilizaremos otra opción diferente y elegiremos el tipo proveedor (vease [Figura AI.4]):
 
 ```
 sudo ./install.sh -t provider
 ```
 <img class="caso_de_uso_modelo" src="DocsMCloud/images/manual/ftpconf.png"/>
-<p class="footer_image">Figura x </p>
+<p class="footer_image">Figura AI.4</p>
 
-Una vez instalado ya podemos iniciar nuestro servicio para que atienda a las peticiones, nos metemos con el usuario propietario del servicio (por defecto mcloud) y ejecutamos el servidor:
+Una vez instalado ya podemos iniciar nuestro servicio para que atienda a las peticiones, nos metemos con el usuario propietario del servicio (por defecto mcloud) y ejecutamos el servidor (vease [Figura AI.5]):
 
 ```
 $ su mcoud
@@ -147,7 +147,7 @@ $ cd ~/MCloud/inet_side/mcloud_iside/
 $ python iside.py
 ```
 <img class="caso_de_uso_modelo" src="DocsMCloud/images/manual/start2.png"/>
-<p class="footer_image">Figura x </p>
+<p class="footer_image">Figura AI.5</p>
 <div style="page-break-after: always;"></div>
 
 ### Configuración

@@ -40,7 +40,6 @@ Una vez terminado el diseño se encargó de realizar pruebas para comprobar que 
 <br>
 <br>
 
-<div style="page-break-after: always;"></div>
 
 ## Documentación
 
@@ -53,7 +52,5 @@ Para Alba esto fue muy beneficioso a la hora de ponerse a redactar la memoria de
 En cuanto a la memoria, se encargó de toda la documentación relacionada con la tecnología utilizada en el front-end y la explicación de la interfaz gráfica de usuario, ya que es la parte del proyecto a la que ha dedicado la fase de implementación. 
 
 Utilizando la información que recopiló anteriormente también realizó la introducción del proyecto, el resumen, las conclusiones, estado del arte, manual de usuario, capturas y diagramas varios, también en colaboración con el resto de compañeros la estructura del documento y aportaciones varias según iban surgiendo necesidades.
-<<<<<<< 7f86f8ba8dcdb0854f4792a6c61dba6e399ed9d2
-
 
 <div style="page-break-after: always;"></div>

@@ -26,6 +26,8 @@ Desde que hemos hablado de hacer toda la parte cliente en el lenguaje _JavaScrip
 
 En MCloud transmitiremos todo a base de _JSON_ con la mínima información necesaria que sea posible. Finalmente para poder enviar la información de la manera mas óptima posible se decidió empaquetar todo en el formato tar.gz, esta decisión de diseño es debida a la escasa subida y bajada del que disponen las zonas clientes de MCloud.
 
+<div style="page-break-after: always;"></div>
+
 #### Reglas
 
 El conjunto de reglas que define nuestro protocolo es el siguiente:

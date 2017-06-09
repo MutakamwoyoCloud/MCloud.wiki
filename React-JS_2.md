@@ -25,15 +25,14 @@ Su desarrollo es imprescindible ya que es la manera que tiene el usuario de mand
 * **Index**: Punto de entrada de la aplicación. (SPA)
 * **Principal**: Pantalla principal donde se encuentran los botones iniciales.
 * **Peticiones**: Pantalla de solicitud de una nueva búsqueda en el sistema o al servidor, esta pantalla esta compuesta de dos componentes:
-  1. **NameForm**: Componente donde se encuentra el formulario de petición de nuevas búsquedas.
+	1. **NameForm**: Componente donde se encuentra el formulario de petición de nuevas búsquedas.
 
-  2. **Table**: Componente que muestra los datos almacenados en el sistema en referencia al elemento que se esta buscando.
+	2. **Table**: Componente que muestra los datos almacenados en el sistema en referencia al elemento que se esta buscando.
      
-  3. **Result**: Pantalla que muestra el contenido de resultado seleccionado de la tabla.
+	3. **Result**: Pantalla que muestra el contenido de resultado seleccionado de la tabla.
      
 * **Correo**: Pantalla en la que podemos visualizar la bandeja de correos y enviar uno nuevo.
      
-<div style="page-break-after: always;"></div>
 ##### Componentes externos utilizados
 
 * React-Foundation

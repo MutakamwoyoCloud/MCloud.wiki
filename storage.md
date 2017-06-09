@@ -37,46 +37,48 @@ _Data.prototype.do = function(callback, query, data, emitter, type){
 
 #####  Interfaces de almacenamiento
 
-**operation:**
+###### Operation:
 
 Namespace que almacena los métodos con acceso de escritura en el servicio de almacenamiento, en el encontramos operaciones como insertar, modificar o borrar.
 
 
 Las cabeceras de las funciones de este namespace siguen siempre el mismo patrón:
+
 * db: La base de datos a la que apunta MCloud.
 * query: El objeto hash que contiene las tuplas del criterio de búsqueda.
-* [data]: Dependiendo de lo que haga la función especifica, contiene el objeto de datos con el que se va a realizar la operación.
+* {data}: Dependiendo de lo que haga la función especifica, contiene el objeto de datos con el que se va a realizar la operación.
 * type: El tipo de modelo con el que interactuamos.
 * emitter: Este objeto observador se encarga de avisar al módulo principal de que ha terminado la operación.
 
 Algunas de las funciones principales de este namespace son:
 
-###### Insert
+**Insert**
 Esta función nos permite insertar un objeto _toInsert_ en el _type_ modelo que deseemos.
 ```javascript
     insert: function(db,query, toInsert, type, emitter){ ... }
 ```
 
-######  InsertData
+**InsertData**
 Función homóloga a insert con la diferencia de que nos permite insertar un conjunto de objetos.
 
 ``` javascript
     insertData: function(db,query, toInsert, type, emitter){},
 ```
 
-###### Update
+**Update**
 Este método toma por parametro un objeto quera y otro toModify, modificar en el modelo de un tipo los objetos que coincidan con el parametro query y remplazará lo que dicte toModify.
 ```javascript
     update: function(db, query, toModify, type, emmiter){ ... }
 ```
-###### Remove
+
+**Remove**
 Función que dada una query, buscará el objeto que coincida y lo borrará de el modelo.
 ```javascript
     remove: function(db, query, toModify,type, emmiter){ ... }
 ```
 
 
-**content:**
+###### Content:
 
 Namespace en el que residen los métodos con acceso de lectura a nuestro servicio de almacenamiento. Este conjunto de métodos está dedicado para servir información a la aplicación que lo requiera.
 
@@ -86,18 +88,19 @@ Namespace en el que residen los métodos con acceso de lectura a nuestro servici
 * emitter: Este objeto observador transpasara la información consultada al modulo principal una vez acabada la operación.
 
 Algunas de las funciones principales de este namespace son:
-###### GetAll
+
+**GetAll**
 Nos devuelve todos los objetos almacenados en un modelo.
 ```javascript
     getAll : function(db, query, data, type, emitter){ ... }
 ```
 
-###### GetSome
+**GetSome**
 Nos devuelve un conjunto de objetos que coinciden con un criterio query.
 ```javascript
     getSome : function(db, query, data, type, emitter){ ... }
 ```
-###### Get
+**Get**
 Función que nos retorna un solo objeto que coincida con el criterio query.
 ```javascript
     get : function(db, query, data, type, emitter){ ... }

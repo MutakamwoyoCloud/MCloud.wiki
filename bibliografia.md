@@ -12,19 +12,24 @@
 ### Client
 ##### Frontend
  5. _ReactJS_: [https://facebook.gitub.io/react/docs/hello-world.html](https://facebook.github.io/react/docs/hello-world.html)
- 6. _Node.js F._: [https://nodejs.org/es/docs/](https://nodejs.org/es/docs/)
- 7. _ExpressJS_: [http://epressjs.com/es/guide/routing.html](http://expressjs.com/es/guide/routing.html)
- 8. _FixedDataTable_: [https://facebook.github.io/fixd-data-table/getting-started.html](https://facebook.github.io/fixed-data-table/getting-started.html)
- 9. _React-Bootstrap_: [https://react-bootstrap.github.io/](https://react-bootstrap.github.io/)
- 10. _React-Foundation_: [https://react.foundation/](https://react.foundation/)
- 11. _React-Router_: [https://reacttraining.com/ract-router/web/guides/quick-start](https://reacttraining.com/react-router/web/guides/quick-start)
+ 6. _FixedDataTable_: [https://facebook.github.io/fixd-data-table/getting-started.html](https://facebook.github.io/fixed-data-table/getting-started.html)
+ 7. _React-Bootstrap_: [https://react-bootstrap.github.io/](https://react-bootstrap.github.io/)
+ 8. _React-Foundation_: [https://react.foundation/](https://react.foundation/)
+ 9. _React-Router_: [https://reacttraining.com/ract-router/web/guides/quick-start](https://reacttraining.com/react-router/web/guides/quick-start)
 
 ##### Backend
+ 10. _Node.js F._: [https://nodejs.org/es/docs/](https://nodejs.org/es/docs/)
+ 11. _ExpressJS_: [http://epressjs.com/es/guide/routing.html](http://expressjs.com/es/guide/routing.html)
+
 ### Provider
  12. _Scrapy 1.4.0_: [https://docs.scrapy.org/en/latest/](https://docs.scrapy.org/en/latest/)
  13. _wikipedia 1.4.0_: [https//pypi.python.org/pypi/wikipedia/](https://pypi.python.org/pypi/wikipedia/)
  14. _pytube 6.2.2_: [https://github.com/nficano/pytube](https://github.com/nficano/pytube)
  15. _watchdog 0.8.3_: [htts://pypi.python.org/pypi/watchdog](https://pypi.python.org/pypi/watchdog)
+
+### Gestion de paquetes:
+ 16. _NPM_: [https://www.npmjs.com/](https://www.npmjs.com/)
+ 17. _PIP_: [https://pypi.python.org/pypi/pip](https://pypi.python.org/pypi/pip)
 
 <div style="page-break-after: always;"></div>
 

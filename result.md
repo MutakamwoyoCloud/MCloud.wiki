@@ -23,7 +23,7 @@ El componente se crea y recibe una array con los datos que deberá mostrar en su
 ###### render
 
 Este método render simplemente muestra el título del contenido que se está visualizando y a continuación el desarrollo del mismo.
-En la [figura 12] se refleja la vista del componente, siguiendo con el ejemplo de la [figura 10] del componente peticiones donde se mostraba una tabla con los resultados de la búsqueda.
+En la [figura 14] se refleja la vista del componente, siguiendo con el ejemplo de la [figura 12] del componente peticiones donde se mostraba una tabla con los resultados de la búsqueda.
 
 ``` javaScript
     render() {
@@ -46,6 +46,6 @@ En la [figura 12] se refleja la vista del componente, siguiendo con el ejemplo d
 ```
 
 ![image11]
-<p class="footer_image">Figura 11: Muestra datos wikipedia</p>
+<p class="footer_image">Figura 14: Muestra datos wikipedia</p>
 
- <div style="page-break-after: always;"></div>
+<div style="page-break-after: always;"></div>
