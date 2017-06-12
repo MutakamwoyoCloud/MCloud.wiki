@@ -129,6 +129,8 @@ Esta función se encarga de almacenar una petición en memoria (data) y de crear
 PH.prototype.add_petition= function(data){ ... };
 ```
 
+<br>
+<br>
 
 ###### Seccion Zona horaria
 
@@ -138,8 +140,6 @@ La función de _scheduleJob_ es un bloque en el que podemos escribir código que
 
 En MCloud gracias a esta interfaz podemos programar que se ejecuten operaciones de tipo push flush o pull a determinadas horas del día, ya que lo único que habría que hacer es llamar a las funciones que activan el módulo FTP.
 
-<br>
-<br>
 
 ```javascript
 object time

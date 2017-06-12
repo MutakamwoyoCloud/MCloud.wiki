@@ -1,11 +1,12 @@
 body {
   font-family: Helvetica, arial, sans-serif;
-  font-size: 14px;
+  font-size: 20px;
   line-height: 1.6;
+  padding: 0px;
   padding-top: 10px;
   padding-bottom: 10px;
   background-color: white;
-  padding: 30px;
+  margin: 0px;
   text-align: justify; }
 
 body > *:first-child {
@@ -284,7 +285,7 @@ pre code {
 .highlight pre {
   background-color: #f8f8f8;
   border: 1px solid #cccccc;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 19px;
   overflow: auto;
   padding: 6px 10px;
@@ -313,7 +314,7 @@ p.num_pag{
 pre {
   background-color: #f8f8f8;
   border: 1px solid #cccccc;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 19px;
   overflow: auto;
   padding: 6px 10px;

@@ -29,6 +29,9 @@ En esta sección se comentara los detalles de implementación que tiene el proto
 
 A continuación pasaremos a describir cada bloque de código por separado:
 
+<br>
+<br>
+
 ###### Push
 Este bloque se dedica a iterar sobre todos los paquetes almacenados en la carpeta de push, en cada iteración y a través de un socket FTP envía la información a la zona proveedora.
 ```javascript

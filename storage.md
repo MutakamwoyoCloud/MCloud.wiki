@@ -11,6 +11,9 @@ Contiene una serie de métodos que nos permiten comunicarnos con estancias mongo
 
 El funcionamiento del módulo de almacenamiento es bastante simple, se dedica a ejecutar código sobre una suite de operaciones y llamadas que define este propio módulo para el core de MCloud:
 
+<br>
+<br>
+
 ###### Do operation
 Este método es el encargado de ejecutar operaciones y llamadas en el core de MCloud, a continuación veremos las implementaciones.
 

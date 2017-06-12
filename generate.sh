@@ -34,4 +34,4 @@ pandoc -t html5 --css pandoc_github.css images_and_figures.md                   
                                         bibliografia.md                                                                             \
                                         vacio.md                                                                                    \
                                         manual.md uso.md                                                                            \
-                                        -s -o memoria.pdf   
+                                        -s -o memoria.pdf  
