@@ -44,8 +44,14 @@ In addition, Mutokamwoyo Cloud will be a free code project, in order to create a
 
 Due to the environment conditions, we found at the village of _Ngandanjika_, at the cyber cafe to be more specific we will use the next resources:
 
-* **Internet connection via satellite: 128 a 384 kbps, which makes Internet access and big files downloading very tedious and almost impossible task.
+* **Internet connection via satellite**: 128 a 384 kbps, which makes Internet access and big files downloading very tedious and almost impossible task.
 * **Congo server**: it will manage users petitions in an effective way due to the limitations we have. In order to do that we have designed a server of our own trying to optimize the consumption and the management of the resources we have.
 * **Spain Server**: it will be responsible for receiving and resolving the incoming petitions from the Congo Server, in that way we will optimize the network use and resources.
+
+## 1.5 System operation
+
+Once we have explained the problem and the situation, the project explanation is this, due to the bid deal of the system capability and the network provided by the satellite, the system will be storing, during the day, each petition made by our system users, in that way, all the non-urgent petitions, could be stored and the system won't be overflowed, this will let the network available for urgent petitions. At a determined time of the night when the use of the network and the connection is the fastest, our system will make it best, processing all the petitions that have been made during the day, compressing as much as possible that petitions and throw the satellite a compress package petition will be make send it to the server located in Madrid, where the server that manages the petitions till decompress the package and transforms the petitions into the content requested, after that all that information will be divided by the type of content, and compress it once again to send it back to the server located on Congo. Once the package arrives there, the system will decompress it, divide the content and all those petitions that the users made during the day will become into information. This information will be presented in a system that acts as a repository in which users will be able to manage, read, and access to it depending on the category and the type of content.
+
+<div style="page-break-after: always;"></div>
 
 
