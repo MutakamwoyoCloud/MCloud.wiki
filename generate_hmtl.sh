@@ -1,11 +1,11 @@
 #!/bin/bash
 
 
-pandoc -t html5 -V geometry:"left=3cm, width=10cm" --css pandoc_github.css images_and_figures.md                                                                       \
+pandoc -t html5 -V geometry:"left=3cm, width=10cm" --css pandoc_github.css images_and_figures.md                                    \
                                         portada_memoria.md                                                                          \
                                         autorizacion.md                                                                             \
                                         vacio.md                                                                                    \
-                                        index_html.md                                                                                    \
+                                        index_html.md                                                                               \
                                         vacio.md                                                                                    \
                                         Agradecimientos.md                                                                          \
                                         vacio.md                                                                                    \
