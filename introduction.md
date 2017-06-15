@@ -1,3 +1,5 @@
+<div style="page-break-after: always;"></div>
+
 # Chapter 1: Introduction
 .![Mutokamwoyo](http://mutokamwoyo.org/wp-content/uploads/2014/09/mutokaMowoyo-Logo_v1-e1411895212905.png)
 <p class="footer_image">Image 2</p>
@@ -40,13 +42,16 @@ The main target is the cyber cafe in which we will install our system to provide
 
 In addition, Mutokamwoyo Cloud will be a free code project, in order to create a modern Cloud system that can be re-used for similar situations.
 
-## 1.4 Used Media.
+## 1.4 Used Media
 
 Due to the environment conditions, we found at the village of _Ngandanjika_, at the cyber cafe to be more specific we will use the next resources:
 
 * **Internet connection via satellite**: 128 a 384 kbps, which makes Internet access and big files downloading very tedious and almost impossible task.
 * **Congo server**: it will manage users petitions in an effective way due to the limitations we have. In order to do that we have designed a server of our own trying to optimize the consumption and the management of the resources we have.
 * **Spain Server**: it will be responsible for receiving and resolving the incoming petitions from the Congo Server, in that way we will optimize the network use and resources.
+
+<br>
+<br>
 
 ## 1.5 System operation
 

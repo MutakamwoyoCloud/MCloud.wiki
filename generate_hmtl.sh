@@ -5,13 +5,14 @@ pandoc -t html5 -V geometry:"left=3cm, width=10cm" --css pandoc_github.css image
                                         portada_memoria.md                                                                          \
                                         autorizacion.md                                                                             \
                                         vacio.md                                                                                    \
-                                        index_html.md                                                                               \
+                                        index.md                                                                                    \
                                         vacio.md                                                                                    \
                                         Agradecimientos.md                                                                          \
                                         vacio.md                                                                                    \
                                         Resumen.md Abstract.md                                                                      \
                                         vacio.md                                                                                    \
                                         motivacion_introduccion.md                                                                  \
+                                        introduction.md                                                                             \
                                         estado_del_arte.md                                                                          \
                                         descripcion_mcloud_2.md                                                                     \
                                         software_2.md                                                                               \

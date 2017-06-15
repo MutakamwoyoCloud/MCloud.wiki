@@ -56,4 +56,3 @@
 * Glosario de términos                                              <p class="num_pag">74</p>
 * Bibliografía                                                      <p class="num_pag">76</p>
 * Anexo I: Manual de instalación                                    <p class="num_pag">79</p>
-* Anexo II: Manual de usuario                                        <p class="num_pag">86</p>
